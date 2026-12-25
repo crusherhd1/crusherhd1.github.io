@@ -1,0 +1,2 @@
+# Yeni defter sayfaları: her satıra bir dosya adı yaz (bu klasördeki).
+# Sırayla görünürler. # ile başlayan satırlar okunmaz.
