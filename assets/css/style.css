@@ -1,8 +1,4 @@
-@font-face{font-family:Chorus;font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/chorus.woff) format("woff")}
-@font-face{font-family:Cardo;font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/cardo.woff) format("woff")}
-@font-face{font-family:Cardo;font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/cardo-italic.woff) format("woff")}
-@font-face{font-family:Source;font-weight:200 900;font-style:normal;font-display:swap;src:url(../fonts/source-sans.woff) format("woff")}
-:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .26 0 0 0 0 .12 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+:root{--grain:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27220%27%20height%3D%27220%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.8%27%20numOctaves%3D%273%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20values%3D%270%200%200%200%20.4%200%200%200%200%20.26%200%200%200%200%20.12%200%200%200%20.14%200%27/%3E%3C/filter%3E%3Crect%20width%3D%27220%27%20height%3D%27220%27%20filter%3D%27url%28%23n%29%27/%3E%3C/svg%3E")}
 :root{--desk:#140e0d;--leather:#38202d;--leather2:#22131c;--page:#e9ddbd;--edge:#cdb98c;--ink:#2e1c2c;--soft:#6d566a;--plum:#4a2160;--red:#8b2818;--gilt:#b28f43;--rule:#b9a170;
  --hand:Chorus,"Apple Chancery",cursive;--read:Cardo,Georgia,serif;--ui:Source,sans-serif;--body:var(--hand);--size:1.42rem}
 :root[data-light="candle"]{--desk:#070505;--leather:#24141d;--leather2:#160c12;--page:#c3ac7c;--edge:#9c8558;--ink:#1d0f1c;--soft:#46333f;--plum:#35154a;--red:#671a0d;--rule:#8a7248}
@@ -118,3 +114,8 @@ body.scroll .lined{min-height:320px}
 .pin.flip{flex-direction:row-reverse;transform:translate(calc(-100% + 6px),-50%)}
 @container (max-width:420px){.pin span{display:none}}
 header .name small{font:.8rem var(--ui);color:#bda873;margin-left:8px}
+.flow u{text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:var(--red)}
+.flow .label{font-size:.9em}
+.doodle{display:block;width:min(230px,80%);margin:4px auto 12px;color:var(--ink);break-inside:avoid}
+header .sw{margin-right:auto}
+@media(max-width:700px){header .sw-btn{font-size:1.15rem}}

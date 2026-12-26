@@ -1,579 +1,242 @@
-// Generated from the Obsidian vault.
 const DATA={
  "pages": {
   "g0": {
-   "title": "Bu defteri bulana",
+   "title": "Bulan kişiye",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
-   "html": "<h1>Bu defteri bulana</h1><p class=\"label\">Tarihsiz</p><p>İçinde değer biçme hesapları ve fal notları var. Okumaya değmez.</p>\n<p>Hâlâ okuyorsan: kapat.</p>\n<p>Adım Soren. <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a> bana kim olduğumu hiç sormadı; ne taşıdığımı, kime borçlu olduğumu sordu. Otuz beş yaşındayım, on iki yıldır buradayım. Gündüz yıpranmış eşyalara paha biçer, tüccarların ve kayıkçıların falına bakarım. Elim hızlıdır. Başka bir marifetim yoktur. <s>Büyü</s> Yoktur.</p>\n<p>Annem elf bir hancıydı, öldü. Babam <a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> kayboldu. Geriye ikizim kaldı: <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>.</p>\n",
-   "text": "İçinde değer biçme hesapları ve fal notları var. Okumaya değmez. Hâlâ okuyorsan: kapat. Adım Soren. Gümüşgeçit bana kim olduğumu hiç sormadı; ne taşıdığımı, kime borçlu olduğumu sordu. Otuz beş yaşındayım, on iki yıldır buradayım. Gündüz yıpranmış eşyalara paha biçer, tüccarların ve kayıkçıların falına bakarım. Elim hızlıdır. Başka bir marifetim yoktur. Büyü Yoktur. Annem elf bir hancıydı, öldü. Babam Aldric Vance kayboldu. Geriye ikizim kaldı: Yağız."
+   "label": "tarihsiz",
+   "src": "Fiyat hesapları. Fal notları. Borçlular.\nOkumaya değmez.\n\nHâlâ okuyorsan: **kapat.**\n\n---\n\nSoren. 35.\n12 yıl oldu [[Gümüşgeçit]].\nGündüz: eski eşyaya paha, tüccara fal.\nGece: ~~Kuzgu~~ uyku.\n\nBüyü yok. ~~Bende~~ Hiç yok. Olmadı."
   },
   "g1": {
-   "title": "Atlar, bir altın ve beş kişilik bir masa",
+   "title": "Pazar. Atlar. Bir altın.",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
-   "html": "<h1>Atlar, bir altın ve beş kişilik bir masa</h1><p class=\"label\">315 ZGS, sonbahar. Pazar.</p><p>Pazarda atlar dizginden boşandı. Yük taşıyan <a class=\"wl\" href=\"#/Edgar\">Edgar</a> düşüp başını çarptı, bayıldı. Atlar durdurulurken genç bir adam küçük bir çocuğu ezilmekten kurtardı. Adı Kaine'miş.</p>\n<p>Kargaşa cömert bir şeydir. İri bir kuzeylinin kesesi bir altın hafifledi.</p>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a> peşimi bırakmadı. Ona şehir çapında arama hizmeti sattım.</p>\n<blockquote>\n<p>Hesap: <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'dan 1 altın. <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'den 10 bronz.<br />\nArama hizmeti: 1 altın.</p>\n</blockquote>\n<p>Sonra <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> çıktı karşımıza. Hep birlikte <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'na gittik. <a class=\"wl\" href=\"#/Garren\">Garren</a>'in yeri: kayıkçıların, hamalların, en ucuz yatak. <a class=\"wl\" href=\"#/Salimon\">Salimon</a> her zamanki gibi sarhoştu. Boş masa yoktu. Kuzeyliyle yanındaki ozanın masasına oturduk. Ozan bundan hiç hoşlanmadı. Bir okuldan mezunmuş.</p>\n<p>Derken marangozun çırağı <a class=\"wl\" href=\"#/Elias\">Elias</a> çamur içinde daldı içeri. <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> yönünden perişan bir adam gelmiş, &quot;ormanda bir şey var, birileri takip ediyor&quot; diyormuş. Muhafız başı <a class=\"wl\" href=\"#/Darius\">Darius</a> adamı alıp götürmüş.</p>\n<p>Sonra <a class=\"wl\" href=\"#/Samuel\">Samuel</a> geldi. Ormanda oduncular kayıpmış. Bakmaya <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ı göndermiş. Çoktan dönmesi gerekiyormuş.</p>\n<p>Kardeşime &quot;<a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçme&quot; demiş.</p>\n<p>Yanımıza <a class=\"wl\" href=\"#/Rowan\">Rowan</a> adında bir korucu verdi. Yola çıktık.</p>\n",
-   "text": "Pazarda atlar dizginden boşandı. Yük taşıyan Edgar düşüp başını çarptı, bayıldı. Atlar durdurulurken genç bir adam küçük bir çocuğu ezilmekten kurtardı. Adı Kaine'miş. Kargaşa cömert bir şeydir. İri bir kuzeylinin kesesi bir altın hafifledi. Kaine peşimi bırakmadı. Ona şehir çapında arama hizmeti sattım. Hesap: Logan'dan 1 altın. Kaine'den 10 bronz. Arama hizmeti: 1 altın. Sonra Balthasar çıktı karşımıza. Hep birlikte Nehirsonu Hanı'na gittik. Garren'in yeri: kayıkçıların, hamalların, en ucuz yatak. Salimon her zamanki gibi sarhoştu. Boş masa yoktu. Kuzeyliyle yanındaki ozanın masasına oturduk. Ozan bundan hiç hoşlanmadı. Bir okuldan mezunmuş. Derken marangozun çırağı Elias çamur içinde daldı içeri. Karakoru yönünden perişan bir adam gelmiş, \"ormanda bir şey var, birileri takip ediyor\" diyormuş. Muhafız başı Darius adamı alıp götürmüş. Sonra Samuel geldi. Ormanda oduncular kayıpmış. Bakmaya Yağız'ı göndermiş. Çoktan dönmesi gerekiyormuş. Kardeşime \" Kesim Alanı'nı geçme\" demiş. Yanımıza Rowan adında bir korucu verdi. Yola çıktık."
+   "label": "315 ZGS, sonbahar, pazar",
+   "src": "atlar boşandı. [[Edgar]] düştü, kafasını vurdu, bayıldı\nbiri çocuğu çekti aldı altlarından (adı Kaine)\n\niri kuzeyli, kurt postlu → kesesi 1 altın hafifledi\n\nKaine peşimde. bırakmıyor.\n→ \"şehir çapında arama hizmeti\" sattım\n\n> alınan: 1 altın (kuzeyli, haberi ~~yok~~ VAR)\n> alınan: 10 bronz (Kaine)\n\nsonra bir Archon'lu çıktı. burnu havada. Balthasar.\n\n[[Nehirsonu Hanı]]. [[Garren]]. [[Salimon]] yine sarhoş.\nboş masa yok → kuzeyli ile ozanın yanına oturtulduk\n\nozan: bard bişey mezunu\nArchon'lu: dandik sarraf. metalurji uzmanı.\nozan memnun değil. __ben de.__\n\n^ Boş masa olsaydı bunların hiçbiri olmayacaktı."
   },
   "g2": {
-   "title": "Kuşların sustuğu yer",
+   "title": "Samuel",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
-   "html": "<h1>Kuşların sustuğu yer</h1><p class=\"label\">Aynı gün, Karakoru</p><p><a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>'nın açıklığında kuş sesi yok. Devrilmiş bir el arabası, ağaca saplanmış bir ok, kırık bir fener.</p>\n<p>Ana yoldan ayrıldık. Kamp yerinde bir ayı kapanına bastım. Bunu buraya yazıyorum ki bir daha yere bakmadan yürümeyeyim.</p>\n<p>Karşımıza iki oduncu çıktı, yaylar gergin: <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a>. <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ı görmüşler. Yalnız değilmiş. Kuzeye giden patikayı gösterdiler.</p>\n<p>Ağaçların arasında bir şey görmüşler. İnsana benziyor ama daha uzun, daha zayıf, kambur. Ayağını sürüyor. Bakınca ağacın arkasına saklanmış. Sesi aşağıdan, karnından geliyormuş.</p>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>'nde okuduğu bir şeyi anlattı: ormanda kaybolanlar arkalarında silüet bırakırmış.</p>\n",
-   "text": "Kereste Fabrikası'nın açıklığında kuş sesi yok. Devrilmiş bir el arabası, ağaca saplanmış bir ok, kırık bir fener. Ana yoldan ayrıldık. Kamp yerinde bir ayı kapanına bastım. Bunu buraya yazıyorum ki bir daha yere bakmadan yürümeyeyim. Karşımıza iki oduncu çıktı, yaylar gergin: Harl ve Ovin. Yağız'ı görmüşler. Yalnız değilmiş. Kuzeye giden patikayı gösterdiler. Ağaçların arasında bir şey görmüşler. İnsana benziyor ama daha uzun, daha zayıf, kambur. Ayağını sürüyor. Bakınca ağacın arkasına saklanmış. Sesi aşağıdan, karnından geliyormuş. Balthasar, Archon Akademisi'nde okuduğu bir şeyi anlattı: ormanda kaybolanlar arkalarında silüet bırakırmış."
+   "label": "aynı gün",
+   "src": "[[Elias]] daldı içeri, her yeri çamur:\n[[Karakoru]]'dan bir adam gelmiş. \"ormanda bişey var, birileri takip ediyo\"\nmuhafız başı [[Darius]] alıp götürmüş. ( neden bu kadar çabuk?? )\n\nsonra [[Samuel]] beni buldu.\n\n__[[Yağız]] dönmemiş.__\n\nkayıp oduncular için yollamış onu.\n\"[[Kesim Alanı]]'nı geçme\" demiş.\n→ NEDEN\n\nyanımıza korucu verdi: [[Rowan]]. yola çıktık."
   },
   "g3": {
+   "title": "Orman",
+   "chapter": "I. Günlük",
+   "ribbon": "gunluk",
+   "label": "aynı gün, Karakoru",
+   "src": "kuş sesi yok. hiç.\ndevrik el arabası. ağaçta ok. kırık fener.\n\nana yoldan ayrıldık (3 kişi devam etmiş yoldan)\n\n**AYI KAPANI.** bacağım. yere bak artık.\n\niki oduncu, [[Harl ve Ovin|Harl]] + [[Harl ve Ovin|Ovin]]. Yağız'ı görmüşler.\nYALNIZ DEĞİLMİŞ. kuzey patikası.\n\ngördükleri şey:\n- insan gibi, ama uzun, sıska, kambur\n- ayağını sürüyor\n- bakınca ağacın arkasına saklanmış\n- sesi karnından\n\nArchon'lu: \"kaybolanlar arkada silüet bırakır\" (akademide okumuş)"
+  },
+  "g4": {
    "title": "Bileklik",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
-   "html": "<h1>Bileklik</h1><p class=\"label\">Aynı gün, kuzey patikası</p><p>Kardeşimin bilekliğini buldum. Ayak izleri de onun. O şey de aynı yöne gitmiş, arada bir gün var.</p>\n<p>Yolda devrilmiş bir arabanın altında ölü bir oduncu vardı. Göğsü açılmış. Pençeli, ama hayvan olmayan bir şey, içinden bir şey almak istemiş gibi. Üzerinde aceleyle yazılmış bir kâğıt:</p>\n<blockquote>\n<p>Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum.</p>\n</blockquote>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'a göre büyük ihtimalle yürüyen bir ölü, küçük ihtimalle bu dünyaya ait olmayan bir şey.</p>\n<p>Aşağı indik. İki metreden uzun, kambur duruyor. Derisi kurumuş, soluk. Ağzı olması gerekenden geniş. Bizi tanımaya çalışır gibi baktı. Sonra göğsünden bir ses:</p>\n<p><strong>&quot;Soren!&quot;</strong></p>\n<p>Sislerin içinde kayboldu.</p>\n<p>Adımı nereden biliyor?</p>\n",
-   "text": "Kardeşimin bilekliğini buldum. Ayak izleri de onun. O şey de aynı yöne gitmiş, arada bir gün var. Yolda devrilmiş bir arabanın altında ölü bir oduncu vardı. Göğsü açılmış. Pençeli, ama hayvan olmayan bir şey, içinden bir şey almak istemiş gibi. Üzerinde aceleyle yazılmış bir kâğıt: Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum. Balthasar'a göre büyük ihtimalle yürüyen bir ölü, küçük ihtimalle bu dünyaya ait olmayan bir şey. Aşağı indik. İki metreden uzun, kambur duruyor. Derisi kurumuş, soluk. Ağzı olması gerekenden geniş. Bizi tanımaya çalışır gibi baktı. Sonra göğsünden bir ses: \"Soren!\" Sislerin içinde kayboldu. Adımı nereden biliyor?"
+   "label": "aynı gün, kuzey patikası",
+   "src": "__bilekliği.__ onun.\nayak izleri onun.\no şeyin izi de aynı yöne. 1 gün fark.\n\ndevrik araba altında oduncu. ölü.\nbaktım: göğsü açılmış. pençe. **hayvan değil.** içinden bişey almak istemiş.\n\nnot:\n> onları hâlâ kesim alanının altında tutuyorlar seslerini hâlâ duyabiliyorum\n\naşağı indik. taş kapı. mezbaha gibi.\n\n2 metreden uzun. kambur. deri kuru, soluk. ağız fazla geniş.\n\"gidin gidin\"\nsonra baktı bana. tanımaya çalışır gibi.\n\n**SOREN**\n**SOREN**\n\ngöğsünden. sonra sis. yok oldu.\n\n^ adımı nereden biliyor"
   },
-  "g4": {
+  "g5": {
    "title": "Tünel",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
-   "html": "<h1>Tünel</h1><p class=\"label\">315 ZGS, sonbahar. Pazar akşamı.</p><p><a class=\"wl\" href=\"#/Rowan\">Rowan</a> öldü. O şey üstüne atlayıp parçaladı.</p>\n<p>Sonra bana döndü. &quot;Seni hatırlıyorum,&quot; dedi. Karnında dişli bir ağız açıldı ve <strong>&quot;Sessizlik!&quot;</strong> diye bağırdı. Ses kafamın içini yaktı.</p>\n<p>Kim ne yaptı, unutmayayım: <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> kaçtı. <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in ateşi bizi de yaladı. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> en önde durdu.</p>\n<p>İpin ucunu <s>Büyücü Eli ile</s> el çabukluğuyla yaratığın ayağına doladım. <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'e bağlaması için yalvardım. Yaratık yaralanınca bağırdı: &quot;Henüz değil, <strong>KAPI!</strong>&quot;</p>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a> elinde ne varsa verip ipi bağladı, sonra öldürmek için değil, bayıltmak için vurdu. Bunu gördüm. Takdir ettim.</p>\n",
-   "text": "Rowan öldü. O şey üstüne atlayıp parçaladı. Sonra bana döndü. \"Seni hatırlıyorum,\" dedi. Karnında dişli bir ağız açıldı ve \"Sessizlik!\" diye bağırdı. Ses kafamın içini yaktı. Kim ne yaptı, unutmayayım: Balthasar kaçtı. Kaine'in ateşi bizi de yaladı. Logan en önde durdu. İpin ucunu Büyücü Eli ile el çabukluğuyla yaratığın ayağına doladım. Kaine'e bağlaması için yalvardım. Yaratık yaralanınca bağırdı: \"Henüz değil, KAPI! \" Kaine elinde ne varsa verip ipi bağladı, sonra öldürmek için değil, bayıltmak için vurdu. Bunu gördüm. Takdir ettim."
-  },
-  "g5": {
-   "title": "Solucan olmayan solucanlar",
-   "chapter": "I. Günlük",
-   "ribbon": "gunluk",
-   "html": "<h1>Solucan olmayan solucanlar</h1><p class=\"label\">Aynı akşam</p><p>Dişli şeyler. <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">Sülük</a> diyelim.</p>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a> ateşli yumruğuyla tüneli aydınlattı; ucunda aşağı inen bir çukur var.</p>\n<p>Sülüklerden biri <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın bacağına girdi. Kafasında bir ses duymuş: &quot;Buradan kimsenin geçmesine izin verme, kapıyı koru.&quot; Zehirlendi, ayakta zor kaldı. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> onu tokatlayıp yalvardı, sonra sülüğü rapierinin kabzasıyla ezdi.</p>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> bilimsel görüşünü sundu:</p>\n<blockquote>\n<p>Solucanların dişi olmaz. Bunlar solucan değil.</p>\n</blockquote>\n<p>Birini ben öldürdüm. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ayılır ayılmaz içtiği bütün biraları ozanın üstüne boşalttı. Onu kutuların üstündeki tozu ve çivileri temizleyip oturttum.</p>\n",
-   "text": "Dişli şeyler. Sülük diyelim. Kaine ateşli yumruğuyla tüneli aydınlattı; ucunda aşağı inen bir çukur var. Sülüklerden biri Logan'ın bacağına girdi. Kafasında bir ses duymuş: \"Buradan kimsenin geçmesine izin verme, kapıyı koru.\" Zehirlendi, ayakta zor kaldı. Lucian onu tokatlayıp yalvardı, sonra sülüğü rapierinin kabzasıyla ezdi. Balthasar bilimsel görüşünü sundu: Solucanların dişi olmaz. Bunlar solucan değil. Birini ben öldürdüm. Logan ayılır ayılmaz içtiği bütün biraları ozanın üstüne boşalttı. Onu kutuların üstündeki tozu ve çivileri temizleyip oturttum."
+   "label": "pazar akşamı",
+   "src": "[[Rowan]] öldü.\nüstüne atladı. parçaladı.\n\nbana döndü: \"seni hatırlıyorum\"\nkarnında dişli ağız. **SESSİZLİK** → kafamın içi yandı\n\nkim ne yaptı:\n- Balthasar: KAÇTI\n- Kaine: ateşi bizi de aldı\n- Logan: en önde\n\nipi ayağına doladım (~~büyücü eli~~ el çabukluğu)\nKaine'e yalvardım bağla diye\n\no: \"henüz değil, __KAPI!!!__\"\n\nKaine varını yoğunu verdi. bağladı. öldürmedi, bayılttı. **helal.**"
   },
   "g6": {
-   "title": "Yağız'ın pelerini",
+   "title": "Sülükler",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
-   "html": "<h1>Yağız'ın pelerini</h1><p class=\"label\">Aynı akşam</p><p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, Rowan'ın ipini bana uzattı: &quot;Muhtemelen benden daha iyisinizdir.&quot; Haklı. Baygın olanı güzelce bağladım.</p>\n<p>Oduncu kıyafetli bir insan. Yarım elf değil. <strong>Kardeşim değil.</strong> Göğsünün içi kararmış ama hâlâ canlı yerleri var.</p>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> onu uyandırdı, <a class=\"wl\" href=\"#/Lucian\">Lucian</a> üstüne doğruluk büyüsü okudu. Ben lambayla çukura baktım.</p>\n<p>Okları. Pelerini.</p>\n<p>Bakamadım. &quot;Logan usta, gelin buraya!&quot; diye bağırdım.</p>\n<p><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> geldi ama gelen o değildi. Kolyesini tutuyordu, gözleri boştu. Kulağına &quot;kardeşini öldürecekler&quot; demişler. Kılıcını <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'a savurdu. Bağlı olan da bağırdı. Ozan yere düştü.</p>\n<p>Koşup yarasını sarmaya çalıştım. Elim yarasına girdi, ben de yıkıldım. Sonra çok ağladım, çok yalvardım.</p>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a>, Logan'ı ayakta tutacak kadar toparladı. <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'ın hâlâ nasıl nefes aldığını bilmiyorum.</p>\n",
-   "text": "Balthasar, Rowan'ın ipini bana uzattı: \"Muhtemelen benden daha iyisinizdir.\" Haklı. Baygın olanı güzelce bağladım. Oduncu kıyafetli bir insan. Yarım elf değil. Kardeşim değil. Göğsünün içi kararmış ama hâlâ canlı yerleri var. Balthasar onu uyandırdı, Lucian üstüne doğruluk büyüsü okudu. Ben lambayla çukura baktım. Okları. Pelerini. Bakamadım. \"Logan usta, gelin buraya!\" diye bağırdım. Logan geldi ama gelen o değildi. Kolyesini tutuyordu, gözleri boştu. Kulağına \"kardeşini öldürecekler\" demişler. Kılıcını Lucian'a savurdu. Bağlı olan da bağırdı. Ozan yere düştü. Koşup yarasını sarmaya çalıştım. Elim yarasına girdi, ben de yıkıldım. Sonra çok ağladım, çok yalvardım. Kaine, Logan'ı ayakta tutacak kadar toparladı. Lucian'ın hâlâ nasıl nefes aldığını bilmiyorum."
+   "label": "aynı akşam",
+   "src": "dişli solucanlar. sülük. (Kaine: \"sülük bu\")\n\nKaine'in yumruğu aydınlattı → tünel sonu, aşağı çukur\n\nbiri Logan'ın bacağına. kafasında ses:\n\"burdan kimsenin geçmesine izin verme kapıyı koru\"\nayakta zor. ozan tokatlıyor, yalvarıyor → rapier kabzası → sülük ezildi\n\nbirini öldürdüm. birinin ağzını kapattım (kimse görmedi. umarım)\nlambanın camını açtım: İÇİNE KOY. koymadı.\n\nBalthasar, akademi eğitimli:\n> solucanların dişi olmaz. bunlar solucan değil.\nteşekkürler.\n\nLogan içtiği bütün biraları ozanın üstüne boşalttı.\nkutuları temizledim (toz, çivi), oturttum.\n\nozan çorabıyla pansuman yaptı. Logan fırlattı. ozan peşinden koştu. parmak ucunda."
   },
   "g7": {
+   "title": "Pelerin",
+   "chapter": "I. Günlük",
+   "ribbon": "gunluk",
+   "label": "aynı akşam",
+   "src": "Balthasar ölen Rowan'ın ipini verdi: \"muhtemelen benden daha iyisinizdir\"\ndoğru. güzelce bağladım. (el göğüste. kusursuz.)\n\nbağlanan:\n- oduncu kıyafeti, Karakoru nişanı\n- yarım elf DEĞİL → __o değil__\n- göğsün içi kara ama canlı yerler var\n- yaranın altında koyu çizgiler, damar gibi\n\nuyandırdılar. ozan doğruyu söyletme büyüsü yaptı. ben lambayla çukura baktım\n\n**okları**\n**pelerini**\n\nbakamadım. \"LOGAN USTA GELİN BURAYA\"\n\ngeldi ama gelen o değildi.\nkolyesini tutuyor, gözler boş. \"kardeşini öldürecekler\" demişler ona.\nkılıç → ozan.\n\nyarasını saracaktım. elim yaraya girdi. düştüm.\nağladım. yalvardım. çok.\n\nKaine toparladı. Logan hiçbirini hatırlamıyor."
+  },
+  "g8": {
    "title": "Kapı",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
-   "html": "<h1>Kapı</h1><p class=\"label\">Aynı akşam, gecenin dibi</p><p>İçeride iki beden daha. Biri ölü, biri nefes alıyor. İkisi de <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> değil.</p>\n<p>Ölünün üstünden paslı bir çakı, Karakoru nişanı ve kirli bir not çıktı. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> notu temizledi: &quot;Aşağıdan sesler geliyor.&quot;</p>\n<p>Sağ kalan konuştu: &quot;Önce anlamadık, sonra yardım istediler. Ben de annemin sesini duydum. Gitmeyin oraya.&quot; <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'a paslı bir anahtar verdi. <a class=\"wl\" href=\"#/Kaine\">Kaine</a> onu dışarı çıkardı.</p>\n<p>Taş duvar sandığımız şey bir <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">göz aldanması</a>. Kolumu içine sokup aşağı yukarı salladım. Arkasında bir <a class=\"wl\" href=\"#/Sunak\">Sunak</a> ve bir <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">kapı</a>.</p>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'a kimsenin duymayacağı şekilde fısıldadım: &quot;Aramızda kalır umarım.&quot;</p>\n<p>Kapının anahtar deliği yok. <s>Büyücü Eli</s> Elimle yoklayınca toz döküldü. Herkes gördü.</p>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> merak edip sunağa bir sikke koydu. Zeminde üç daire döndü, biri gecikti. Kapının arkasından üç darbe. Yaşlı bir ses:</p>\n<blockquote>\n<p>Nihayet birileri hatırladı.</p>\n</blockquote>\n<p>Sonra daha yakından:</p>\n<blockquote>\n<p>Ama neden... onu geri getirdiniz?</p>\n</blockquote>\n<p>Sunağın altı çatladı. Karanlıkta iki göz.</p>\n",
-   "text": "İçeride iki beden daha. Biri ölü, biri nefes alıyor. İkisi de Yağız değil. Ölünün üstünden paslı bir çakı, Karakoru nişanı ve kirli bir not çıktı. Balthasar notu temizledi: \"Aşağıdan sesler geliyor.\" Sağ kalan konuştu: \"Önce anlamadık, sonra yardım istediler. Ben de annemin sesini duydum. Gitmeyin oraya.\" Logan'a paslı bir anahtar verdi. Kaine onu dışarı çıkardı. Taş duvar sandığımız şey bir göz aldanması. Kolumu içine sokup aşağı yukarı salladım. Arkasında bir Sunak ve bir kapı. Balthasar'a kimsenin duymayacağı şekilde fısıldadım: \"Aramızda kalır umarım.\" Kapının anahtar deliği yok. Büyücü Eli Elimle yoklayınca toz döküldü. Herkes gördü. Balthasar merak edip sunağa bir sikke koydu. Zeminde üç daire döndü, biri gecikti. Kapının arkasından üç darbe. Yaşlı bir ses: Nihayet birileri hatırladı. Sonra daha yakından: Ama neden... onu geri getirdiniz? Sunağın altı çatladı. Karanlıkta iki göz."
+   "label": "gecenin dibi",
+   "src": "2 beden daha. biri ölü biri nefes alıyor. ikisi de o değil.\n\nölü: paslı çakı, nişan, kirli not → \"aşağıdan sesler geliyor\"\n\nsağ kalan: \"önce anlamadık sonra yardım istediler. ben de __annemin sesini__ duydum. gitmeyin.\"\nLogan'a paslı anahtar verdi. Kaine dışarı çıkardı.\n\nduvar = yalan. kolumu soktum, salladım.\narkada sunak + kapı.\n\nBalthasar'a fısıldadım: aramızda kalır umarım\n\nkapı: anahtar deliği YOK\nyokladım → toz döküldü → herkes gördü\n( dikkat. DİKKAT. )\n\nBalthasar \"merak ediyorum\" → sunağa sikke.\nhalkalar. 3 daire. 1. döndü. 2. döndü. 3. ... bekledi.\ntak. tak. tak.\n\n> Nihayet birileri hatırladı.\n\nsonra daha yakından:\n\n> Ama neden... onu geri getirdiniz?\n\nsunak çatlıyor. karanlıkta iki göz.\n\n{daireler}"
   },
-  "g8": {
-   "title": "Cevabını bulmam gerekenler",
+  "g9": {
+   "title": "Bulmam gerekenler",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
-   "html": "<h1>Cevabını bulmam gerekenler</h1><p class=\"label\">Sayfanın kenarında</p><ul>\n<li><a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> nerede? Yanında kim vardı?</li>\n<li>O şey beni nereden hatırlıyor?</li>\n<li>&quot;Onu geri getirdiniz.&quot; Kimi?</li>\n<li>Paslı anahtar neyi açıyor?</li>\n<li><a class=\"wl\" href=\"#/Darius\">Darius</a>'un götürdüğü adam ne gördü?</li>\n<li><a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in gördüğü mor parıltı neydi?</li>\n<li>Babamın bu işlerle bir ilgisi var mı?</li>\n</ul>\n",
-   "text": "Yağız nerede? Yanında kim vardı? O şey beni nereden hatırlıyor? \"Onu geri getirdiniz.\" Kimi? Paslı anahtar neyi açıyor? Darius'un götürdüğü adam ne gördü? Kaine'in gördüğü mor parıltı neydi? Babamın bu işlerle bir ilgisi var mı?"
+   "label": "sayfa kenarı",
+   "src": "- Yağız nerede\n- yanındaki KİMDİ\n- o şey beni nereden hatırlıyor. __beni mi, onu mu??__ (ikiziz)\n- \"onu geri getirdiniz\" → kimi\n- paslı anahtar → neyi\n- Darius'un götürdüğü adam ne gördü\n- mor parıltı (Kaine görmüş)\n- babam?"
   },
   "Soren Faelor": {
-   "title": "Ben: Soren Faelor",
-   "chapter": "II. Ben ve kardeşim",
-   "ribbon": "ben",
-   "html": "<h1>Ben: Soren Faelor</h1><p class=\"label\">II.1</p><img class=\"paste portrait\" data-img=\"ink:Soren Faelor\" data-full=\"color:Soren Faelor\" alt=\"Soren Faelor, Soren'in karakalemi\"><p>Yarım elf. <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'te fısıltıyla &quot;Kuzgun&quot; derler. Hiçbir lonca, hiçbir taç, hiçbir defter beni sahiplenmiş değil. Bu defter sayılmaz.</p>\n<p>Karanlıkta görürüm. Beni büyülemek kolay değildir. Kilit, kese ve dikkat çalarım. Gündüz değer biçer, fal bakarım; falcılık dinlemek için bahane, unutulmak için kılıftır.</p>\n<p><a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a> bana damga vurmak istedi. Yaldızlı kölelik. Vatandaş değilim, damgam yok. Yaptığım şeye <s>büyü</s> ışık oyunu denir. Bir nefes duman.</p>\n<p>Babam <a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> kayboldu, annem öldü. Geriye <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> kaldı.</p>\n<div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Oyun kaydım: sınıf, yetenekler ve arşiv dosyam.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><img class=\"paste portrait\" data-img=\"Soren.png\" alt=\"Soren Faelor, arşiv dosyası\"><dl class=\"kunye\"><dt>Irk</dt><dd>Yarı elf (ikiz)</dd><dt>Sınıf</dt><dd>Düzenbaz (Rogue), Arkana Hilebazı (Arcane Trickster)</dd><dt>Statü</dt><dd>Vatandaş değil, damgasız büyücü</dd><dt>Görünür kimlik</dt><dd>Eşya değerlendiricisi ve falcı</dd><dt>Oyuncu</dt><dd>Henüz yazılmadı</dd></dl><h2>Geçmiş</h2>\n<ul>\n<li>35 yaşında, 12 yıldır <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'te.</li>\n<li>Babası, Archon büyücüsü <a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a>, kayboldu. Elf hancı annesi öldü.</li>\n<li>Kopmaz tek bağı ikiz kardeşi <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>.</li>\n<li><a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>'nin damgasını &quot;yaldızlı kölelik&quot; sayıp reddetti.</li>\n<li>Gündüz değer biçer ve fal bakar; geceleri &quot;Kuzgun&quot; adlı gölge operatifidir.</li>\n</ul>\n<h2>Yetenekler</h2>\n<ul>\n<li>Karanlık görüş, Fey Soyu.</li>\n<li>Sinsi Saldırı.</li>\n<li>İllüzyon ve efsun ağırlıklı büyü; görünmez Büyücü Eli (Mage Hand). Seanslarda Message da kullandı.</li>\n</ul>\n<h2>Görünüm</h2>\n<p>Koyu mor başlık, mat siyah deri, zifiri dövmeler.</p>\n<h2>Tehlike</h2>\n<ul>\n<li>Lisanssız büyü yapıyor: <a class=\"wl\" href=\"#/B%C3%BCy%C3%BC%20ve%20Yasalar\">Büyü ve Yasalar</a> gereği <a class=\"wl\" href=\"#/Kutsal%20Engizisyon\">Kutsal Engizisyon</a>'un hedefi olabilir.</li>\n<li>Büyüsü inkâr edilebilir olmalı. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'a söylediği &quot;aramızda kalır umarım&quot; büyük olasılıkla bununla ilgili (çıkarım).</li>\n</ul>\n<h2>Olaylar</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/20.12%20-%20Session%200%20%28AI%29\">Session 0</a>: <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'dan 1 altın araklar. <a class=\"wl\" href=\"#/Samuel\">Samuel</a>'den kardeşinin kayıp olduğunu öğrenir. Ayı kapanına basar. <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratık</a> adını haykırır.</li>\n<li><a class=\"wl\" href=\"#/24.12%20-%20Session%201%20%28AI%29\">Session 1</a>: <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratık</a>ın ayağına ip dolar. Bir <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülük</a>ü öldürür. Çukurda <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın oklarını ve pelerinini bulur. <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'yı inceler.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Kaine\">Kaine</a></p>",
-   "text": "Yarım elf. Gümüşgeçit'te fısıltıyla \"Kuzgun\" derler. Hiçbir lonca, hiçbir taç, hiçbir defter beni sahiplenmiş değil. Bu defter sayılmaz. Karanlıkta görürüm. Beni büyülemek kolay değildir. Kilit, kese ve dikkat çalarım. Gündüz değer biçer, fal bakarım; falcılık dinlemek için bahane, unutulmak için kılıftır. Archon Akademisi bana damga vurmak istedi. Yaldızlı kölelik. Vatandaş değilim, damgam yok. Yaptığım şeye büyü ışık oyunu denir. Bir nefes duman. Babam Aldric Vance kayboldu, annem öldü. Geriye Yağız kaldı."
+   "title": "Ben",
+   "chapter": "II. Biz",
+   "ribbon": "biz",
+   "label": "",
+   "src": "{portre:Soren Faelor}\nyarım elf. karanlıkta görürüm. kolay büyülenmem.\n[[Gümüşgeçit]]'te fısıltıyla: Kuzgun.\n\nArchon damga vurmak istedi. **yaldızlı kölelik.** hayır.\nvatandaş değilim. damgam yok.\nyaptığım şey: ışık oyunu. bir nefes duman.\n\nkural:\n- inkâr edemeyeceğin şeyi yapma\n- Engizisyon görürsen odadan ilk sen çık\n- yere bakarak yürü"
   },
   "Yağız": {
    "title": "Yağız",
-   "chapter": "II. Ben ve kardeşim",
-   "ribbon": "ben",
-   "html": "<h1>Yağız</h1><p class=\"label\">II.2, ikizim</p><svg class=\"mono\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"none\" stroke=\"var(--plum)\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"var(--plum)\" stroke-width=\".6\" stroke-dasharray=\"3 3\"/><text x=\"50\" y=\"65\" text-anchor=\"middle\" font-family=\"Chorus,cursive\" font-size=\"46\" fill=\"var(--plum)\">Y</text></svg><p class=\"stamp\">Kayıp</p><p>İkizim. Kopmaz tek bağım.</p>\n<p><a class=\"wl\" href=\"#/Samuel\">Samuel</a> onu kayıp oduncuları aramaya gönderdi. Bilekliğini patikada, oklarını ve pelerinini çukurda buldum. Bulduğumuz bedenlerin hiçbiri o değil.</p>\n<p><strong>Kayıp. Ölü değil, kayıp.</strong></p>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a>, <a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/g0\">Bu defteri bulana</a>, <a class=\"wl\" href=\"#/g8\">Cevabını bulmam gerekenler</a>, <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Göğsünden Bağıran Yaratık</a>, <a class=\"wl\" href=\"#/Harl\">Harl</a>, <a class=\"wl\" href=\"#/g7\">Kapı</a>, <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>, <a class=\"wl\" href=\"#/g2\">Kuşların sustuğu yer</a>, <a class=\"wl\" href=\"#/Samuel\">Samuel</a></p>",
-   "text": "Y Kayıp İkizim. Kopmaz tek bağım. Samuel onu kayıp oduncuları aramaya gönderdi. Bilekliğini patikada, oklarını ve pelerinini çukurda buldum. Bulduğumuz bedenlerin hiçbiri o değil. Kayıp. Ölü değil, kayıp."
+   "chapter": "II. Biz",
+   "ribbon": "biz",
+   "label": "ikizim",
+   "src": "kopmaz tek bağım.\n\n[[Samuel]] yolladı → oduncular → dönmedi\n\nbulduklarım:\n- bileklik (patika)\n- ayak izleri\n- oklar + pelerin (çukur)\n\nbulmadığım: __kendisi.__\n\n**Kayıp. ölü DEĞİL. kayıp.**"
   },
   "Aldric Vance": {
-   "title": "Aldric Vance",
-   "chapter": "II. Ben ve kardeşim",
-   "ribbon": "ben",
-   "html": "<h1>Aldric Vance</h1><p class=\"label\">II.3, aile</p><p class=\"stamp\">Kayıp</p><dl class=\"kunye\"><dt>Rol</dt><dd>Archon büyücüsü; Benim ve <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın babası</dd><dt>Durum</dt><dd>Kayıp</dd></dl><ul>\n<li>Bkz. <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>.</li>\n</ul>\n<p class=\"margin\">Baba.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/g0\">Bu defteri bulana</a></p>",
-   "text": "Kayıp Rol Archon büyücüsü; Benim ve Yağız'ın babası Durum Kayıp Bkz. Archon Akademisi. Baba."
+   "title": "Babam",
+   "chapter": "II. Biz",
+   "ribbon": "biz",
+   "label": "",
+   "src": "[[Aldric Vance]]. Archon büyücüsü.\nkayboldu.\n\nannem (hancı, elf) öldü.\n\ngeriye Yağız.\n\nBalthasar da Archon'dan. __sor.__ (uygun zamanda)"
   },
-  "Logan Bjorn Grimnar": {
-   "title": "Logan Bjorn Grimnar",
-   "chapter": "III. Yol arkadaşları",
-   "ribbon": "yoldas",
-   "html": "<h1>Logan Bjorn Grimnar</h1><p class=\"label\">III.1, yol arkadaşı</p><img class=\"paste portrait\" data-img=\"ink:Logan Bjorn Grimnar\" data-full=\"color:Logan Bjorn Grimnar\" alt=\"Logan Bjorn Grimnar, Soren'in karakalemi\"><p>İri, kır sakallı bir kuzeyli. Sırtında beyaz bir kurt postu, boynunda bir kolye. Bedava içkiye çocuk gibi sevinir. Kesesinden bir altın aldım; fark etti.</p>\n<p>Dövüşte en önde durur. Yanında tıbbi kit taşır ve çorapla pansuman yapılmasına fena sinirlenir.</p>\n<p>Kafasının içine girebiliyorlar. İki kez oldu. İkincisini hatırlamıyor. <strong>Kolyesini tuttuğunda gözüm üstünde olsun.</strong></p>\n<div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Arşiv kaydı mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><img class=\"paste portrait\" data-img=\"Logan.jpg\" alt=\"Logan Bjorn Grimnar, arşiv dosyası\"><dl class=\"kunye\"><dt>Irk</dt><dd>İnsan (Fran)</dd><dt>Sınıf</dt><dd>Barbar, Path of the Berserker (Seviye 3)</dd><dt>Statü</dt><dd>Kiralık muhafız, kervan koruyucusu (asker)</dd><dt>Görünür kimlik</dt><dd><a class=\"wl\" href=\"#/K%C4%B1%C5%9Fkurdu%20Klan%C4%B1\">Kışkurdu Klanı</a> savaşçısı, <a class=\"wl\" href=\"#/Wolfar\">Wolfar</a> avcısı</dd><dt>Yaş</dt><dd>40</dd><dt>Diller</dt><dd>Common, Franari, Gor'Thak</dd><dt>Oyuncu</dt><dd>Henüz yazılmadı</dd></dl><h2>Geçmiş</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Fraza%20Topraklar%C4%B1\">Fraza Toprakları</a>'nın <a class=\"wl\" href=\"#/Wolfar\">Wolfar</a> kırsalında <a class=\"wl\" href=\"#/K%C4%B1%C5%9Fkurdu%20Klan%C4%B1\">Kışkurdu Klanı</a> içinde büyüdü.</li>\n<li>15 yaşında kış avında devasa bir beyaz alfayı öldürdü; postunu hâlâ sırtında taşıyor.</li>\n<li>25 yaşında bir ork baskınında babası <a class=\"wl\" href=\"#/Bj%C3%B8rn\">Bjørn</a> ve kız kardeşi <a class=\"wl\" href=\"#/Astrid\">Astrid</a> öldü. Öfkesine yenilip kardeşini koruyamadığı için kendini suçluyor.</li>\n<li>Şamanın kehanetiyle güneye indi; 15 yıl kervan muhafızlığı yaptı.</li>\n<li><a class=\"wl\" href=\"#/Lucian\">Lucian</a> ile 2 yıldır birlikte seyahat ediyor.</li>\n<li>Aradığı şey: kanından olmayan yeni bir sürü.</li>\n</ul>\n<h2>Kehanet</h2>\n<blockquote>\n<p>&quot;Kuzeyin karı senin kemiklerini örtmeyecek, Kurt Oğlu... Sırtında taşıdığın ölülerin ağırlığı seni nehirlerin güneye aktığı topraklara sürükleyecek.&quot;</p>\n</blockquote>\n<blockquote>\n<p>&quot;Orada kanından olmayan bir sürü bulacaksın; kurdun öfkesiyle değil, ayının pençesiyle ayakta kalırsan borcunu ödersin.&quot;</p>\n</blockquote>\n<p>Kurt: Great Wolf (öfke). Ayı: Ursa (koruma). Bkz. <a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Tanrılar</a>.</p>\n<h2>Yetenekler ve teçhizat</h2>\n<ul>\n<li>Rage, Frenzy, Pervasız Saldırı (Reckless Attack).</li>\n<li>Çift elli büyük balta (Greataxe).</li>\n<li><a class=\"wl\" href=\"#/Astrid\">Astrid</a>'in tahta Ursa muskası (kolye), babasının içki boynuzu, beyaz kurt postu.</li>\n<li>Tıbbi kit.</li>\n</ul>\n<h2>Olaylar</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/20.12%20-%20Session%200%20%28AI%29\">Session 0</a>: Pazardaki kargaşada birini kurtarır, <a class=\"wl\" href=\"#/Robert\">Robert</a>'ın davetiyle <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'na gider.</li>\n<li><a class=\"wl\" href=\"#/24.12%20-%20Session%201%20%28AI%29\">Session 1</a>: Ön safta savaşır. Bir <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülük</a> zihnine &quot;kapıyı koru&quot; emrini fısıldar. Sonra &quot;kardeşini öldürecekler&quot; sesini duyup kolyesini tutarak <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'a saldırır; hiçbirini hatırlamaz. Hayatta kalan oduncudan paslı bir anahtar alır.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">Dişli Sülükler</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>, <a class=\"wl\" href=\"#/g7\">Kapı</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a>, <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>, <a class=\"wl\" href=\"#/Robert\">Robert</a>, <a class=\"wl\" href=\"#/g5\">Solucan olmayan solucanlar</a>, <a class=\"wl\" href=\"#/g4\">Tünel</a>, <a class=\"wl\" href=\"#/g6\">Yağız'ın pelerini</a></p>",
-   "text": "İri, kır sakallı bir kuzeyli. Sırtında beyaz bir kurt postu, boynunda bir kolye. Bedava içkiye çocuk gibi sevinir. Kesesinden bir altın aldım; fark etti. Dövüşte en önde durur. Yanında tıbbi kit taşır ve çorapla pansuman yapılmasına fena sinirlenir. Kafasının içine girebiliyorlar. İki kez oldu. İkincisini hatırlamıyor. Kolyesini tuttuğunda gözüm üstünde olsun."
+  "Logan": {
+   "title": "Logan",
+   "chapter": "III. Yanımdakiler",
+   "ribbon": "yanimdakiler",
+   "label": "\"usta\"",
+   "src": "{portre:Logan Bjorn Grimnar}\nkuzeyli. iri. beyaz kurt postu. boynunda kolye.\nbedava içkiye çocuk gibi seviniyor.\naltınını aldığımı BİLİYOR.\n\nönde dövüşüyor. tıbbi kiti var. çorap pansumanına kızıyor.\n\n__kafasına girebiliyorlar.__ 2 kez. ikincisini hatırlamıyor.\n^ kolyesini tuttuğunda gözüm üstünde olsun"
   },
   "Lucian": {
    "title": "Lucian",
-   "chapter": "III. Yol arkadaşları",
-   "ribbon": "yoldas",
-   "html": "<h1>Lucian</h1><p class=\"label\">III.2, yol arkadaşı</p><img class=\"paste portrait\" data-img=\"ink:Lucian\" data-full=\"color:Lucian\" alt=\"Lucian, Soren'in karakalemi\"><p>Ozan. Banjosu ve rapieri var. Masasına oturmamız hiç hoşuna gitmedi.</p>\n<p>Sülüğü rapier kabzasıyla ezdi. Kirli çoraplarını pansuman diye kuzeylinin ayağına sardı. Uyanan adamın üstüne, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> istemese de, doğruluk büyüsü yaptı. Büyü yaptığını unutmayayım.</p>\n<div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Arşiv kaydı mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><img class=\"paste portrait\" data-img=\"ink:Lucian\" data-full=\"color:Lucian\" alt=\"Lucian, Soren'in karakalemi\"><dl class=\"kunye\"><dt>Irk</dt><dd>İnsan (<a class=\"wl\" href=\"#/Yitik%20Ova\">Yitik Ova</a>)</dd><dt>Sınıf</dt><dd>Ozan (Bard), Yiğitlik Koleji (College of Valor); <a class=\"wl\" href=\"#/Blackthorn%20Koleji\">Blackthorn Koleji</a> mezunu</dd><dt>Statü</dt><dd>Düz insan, halk kahramanı (Folk Hero)</dd><dt>Görünür kimlik</dt><dd>Gezgin banjo virtüözü, Blackthorn nişanlı ozan</dd><dt>Kural seti</dt><dd>5.5e (2024)</dd><dt>Oyuncu</dt><dd>Henüz yazılmadı</dd></dl><h2>Geçmiş</h2>\n<ul>\n<li>At yetiştiricisi eski savaşçı <a class=\"wl\" href=\"#/Henrik\">Henrik</a> ile gezgin ozan <a class=\"wl\" href=\"#/Maren\">Maren</a>'in oğlu.</li>\n<li>Kış fırtınasında ölü doğdu; ocağın son koru küle dönerken nefes aldı. &quot;Ashborn&quot; adı buradan.</li>\n<li>Bir soylunun askerleri babasının harasını ve köyü yaktığında köylüleri kurtardı ve yeniden inşaya önderlik etti.</li>\n<li>Dövmeleri o günden kalan ağır yanık izlerini gizliyor.</li>\n<li><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ile 2 yıldır birlikte seyahat ediyor.</li>\n</ul>\n<h2>Yetenekler</h2>\n<ul>\n<li>Magic Initiate (Cleric): Cure Wounds, Spare the Dying, Resistance.</li>\n<li>Combat Inspiration; orta zırh, kalkan, dövüş silahları; silahı büyü odağı.</li>\n<li>Gümüş kabzalı rapier: +5, 1d8+3.</li>\n<li>5 telli banjo, Akrobasi; Performans ve İçgörü uzmanlığı.</li>\n<li>Seanslarda Zone of Truth kullandı.</li>\n</ul>\n<h2>Görünüm</h2>\n<p>Kısa saç, ince bıyık, çene sakalı, siyah kadife ve brokar. Boynunda alev ve kadın portresi, ellerinde gül-hançer ve alev dövmeleri.</p>\n<h2>Olaylar</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/20.12%20-%20Session%200%20%28AI%29\">Session 0</a>: Pazarda atları durdurur, <a class=\"wl\" href=\"#/Robert\">Robert</a>'ın davetiyle <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'na gider.</li>\n<li><a class=\"wl\" href=\"#/24.12%20-%20Session%201%20%28AI%29\">Session 1</a>: <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'daki <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülük</a>ü rapier kabzasıyla ezer. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın saldırısına uğrar ve ölümün eşiğine gelir. Ölü oduncunun notunu bulur.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a>, <a class=\"wl\" href=\"#/Robert\">Robert</a>, <a class=\"wl\" href=\"#/g5\">Solucan olmayan solucanlar</a>, <a class=\"wl\" href=\"#/g6\">Yağız'ın pelerini</a></p>",
-   "text": "Ozan. Banjosu ve rapieri var. Masasına oturmamız hiç hoşuna gitmedi. Sülüğü rapier kabzasıyla ezdi. Kirli çoraplarını pansuman diye kuzeylinin ayağına sardı. Uyanan adamın üstüne, Balthasar istemese de, doğruluk büyüsü yaptı. Büyü yaptığını unutmayayım."
+   "chapter": "III. Yanımdakiler",
+   "ribbon": "yanimdakiler",
+   "label": "ozan",
+   "src": "{portre:Lucian}\nbanjo + rapier. masasına oturmamız hiç hoşuna gitmedi.\nsülüğü ezdi. çorapla pansuman yaptı (kirli).\nistemeyene rağmen doğruluk büyüsü yaptı.\n\n→ yanında ağzına dikkat."
   },
   "Kaine": {
    "title": "Kaine",
-   "chapter": "III. Yol arkadaşları",
-   "ribbon": "yoldas",
-   "html": "<h1>Kaine</h1><p class=\"label\">III.3, yol arkadaşı</p><svg class=\"mono\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"none\" stroke=\"var(--plum)\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"var(--plum)\" stroke-width=\".6\" stroke-dasharray=\"3 3\"/><text x=\"50\" y=\"65\" text-anchor=\"middle\" font-family=\"Chorus,cursive\" font-size=\"46\" fill=\"var(--plum)\">K</text></svg><p>Çocuğu atların altından çeken adam. Yumrukları alev alıyor. Peşime bir kere takıldı mı bırakmıyor.</p>\n<p>Ateşini nereye attığına pek bakmıyor. Ama ipi bağlarken varını yoğunu verdi, Logan'ı ayakta tuttu, sağ kalan oduncuya matarasını verip dışarıda bekletti. <strong>İyi adam.</strong></p>\n<div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Arşiv kaydı mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><dl class=\"kunye\"><dt>Sınıf</dt><dd>Henüz yazılmadı</dd><dt>Irk</dt><dd>Henüz yazılmadı</dd><dt>Oyuncu</dt><dd>Henüz yazılmadı</dd></dl><h2>Bilinenler</h2>\n<ul>\n<li>Ateşli yumrukla dövüşüyor ve etrafı aydınlatabiliyor.</li>\n<li>Yanında fener taşıyor.</li>\n</ul>\n<h2>Olaylar</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/20.12%20-%20Session%200%20%28AI%29\">Session 0</a>: Pazarda küçük bir çocuğu kurtarır. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e arama hizmeti için para verir. <a class=\"wl\" href=\"#/Ferdi\">Ferdi</a> ile kitap konuşur.</li>\n<li><a class=\"wl\" href=\"#/24.12%20-%20Session%201%20%28AI%29\">Session 1</a>: <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratık</a>ı ipe bağlayıp bayıltmaya çalışır. Çukuru ortaya çıkarır. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı stabilize eder. Hayatta kalan oduncuyu dışarı çıkarır.</li>\n</ul>\n<h2>Açık uçlar</h2>\n<ul>\n<li>Gördüğü mor parıltı neydi?</li>\n<li>&quot;16. cilt, 26. sayfa: arkadaşlarının başına bir şey gelirse bağır.&quot;</li>\n</ul>\n<h2>Eksik</h2>\n<p>Arşiv dosyası henüz yok. Irk, sınıf ve geçmiş için bkz. <a class=\"wl\" href=\"#/Karakter%20Sorular%C4%B1\">Karakter Soruları</a>.</p>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/g8\">Cevabını bulmam gerekenler</a>, <a class=\"wl\" href=\"#/g7\">Kapı</a>, <a class=\"wl\" href=\"#/g5\">Solucan olmayan solucanlar</a>, <a class=\"wl\" href=\"#/g4\">Tünel</a>, <a class=\"wl\" href=\"#/g6\">Yağız'ın pelerini</a></p>",
-   "text": "Çocuğu atların altından çeken adam. Yumrukları alev alıyor. Peşime bir kere takıldı mı bırakmıyor. Ateşini nereye attığına pek bakmıyor. Ama ipi bağlarken varını yoğunu verdi, Logan'ı ayakta tuttu, sağ kalan oduncuya matarasını verip dışarıda bekletti. İyi adam."
+   "chapter": "III. Yanımdakiler",
+   "ribbon": "yanimdakiler",
+   "label": "",
+   "src": "yumrukları alev alıyor.\nçocuğu atların altından aldı.\ntakıldı mı bırakmıyor.\n\nateşini nereye attığına bakmıyor.\nama: ipi bağladı, Logan'ı ayakta tuttu, sağ kalana matarasını verdi.\n\n**iyi adam.** (yüzüne söyleme, fiyat artar)"
   },
-  "Balthasar JFK Aldorf Caladorian": {
-   "title": "Balthasar JFK Aldorf Caladorian",
-   "chapter": "III. Yol arkadaşları",
-   "ribbon": "yoldas",
-   "html": "<h1>Balthasar JFK Aldorf Caladorian</h1><p class=\"label\">III.4, yol arkadaşı</p><svg class=\"mono\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"none\" stroke=\"var(--plum)\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"var(--plum)\" stroke-width=\".6\" stroke-dasharray=\"3 3\"/><text x=\"50\" y=\"65\" text-anchor=\"middle\" font-family=\"Chorus,cursive\" font-size=\"46\" fill=\"var(--plum)\">B</text></svg><p><a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>'nden. Konuşmasından belli.</p>\n<p>Dövüş başlayınca kaçar, sonra not temizler, duvarın arkasına ilk kafasını o sokar. Merakı ona yetmiyor, bize de ödetiyor: sikkeyi o koydu.</p>\n<p>Sırrımın bir kısmını biliyor. Gözümü ondan ayırmayayım.</p>\n<div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Arşiv kaydı mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><dl class=\"kunye\"><dt>Sınıf</dt><dd>Henüz yazılmadı</dd><dt>Irk</dt><dd>Henüz yazılmadı</dd><dt>Oyuncu</dt><dd>Henüz yazılmadı</dd></dl><h2>Bilinenler</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a> geçmişi var. <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'a göre &quot;soylu (yersen)&quot;.</li>\n<li>Büyüler: Shocking Grasp, Dissonant Whispers, Prestidigitation.</li>\n</ul>\n<h2>Olaylar</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/20.12%20-%20Session%200%20%28AI%29\">Session 0</a>: Kaybolanların ardında silüet bıraktığını hatırlar. Tehdidin büyük ihtimalle undead, düşük ihtimalle aberration olduğunu değerlendirir.</li>\n<li><a class=\"wl\" href=\"#/24.12%20-%20Session%201%20%28AI%29\">Session 1</a>: <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülük</a>lerin doğal olmadığını anlar. <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>'ndan ilk o bakar. <a class=\"wl\" href=\"#/Sunak\">Sunak</a>a sikke koyarak mekanizmayı tetikler.</li>\n</ul>\n<h2>Eksik</h2>\n<p>Arşiv dosyası henüz yok. Irk, sınıf ve geçmiş için bkz. <a class=\"wl\" href=\"#/Karakter%20Sorular%C4%B1\">Karakter Soruları</a>.</p>\n<h2>Akademi bağlamı</h2>\n<ul>\n<li>Lisanslı her Archon büyücüsünün boynunda silinmez bir dövme bulunur. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'ın bu dövmeyi taşıyıp taşımadığı notlarda yok.</li>\n<li><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> da Archon büyücüsüydü: sorulmaya değer.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>, <a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/g3\">Bileklik</a>, <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Göğsünden Bağıran Yaratık</a>, <a class=\"wl\" href=\"#/g7\">Kapı</a>, <a class=\"wl\" href=\"#/g2\">Kuşların sustuğu yer</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a>, <a class=\"wl\" href=\"#/Rowan\">Rowan</a>, <a class=\"wl\" href=\"#/g5\">Solucan olmayan solucanlar</a>, <a class=\"wl\" href=\"#/Sunak\">Sunak</a>, <a class=\"wl\" href=\"#/g4\">Tünel</a>, <a class=\"wl\" href=\"#/g6\">Yağız'ın pelerini</a></p>",
-   "text": "Archon Akademisi'nden. Konuşmasından belli. Dövüş başlayınca kaçar, sonra not temizler, duvarın arkasına ilk kafasını o sokar. Merakı ona yetmiyor, bize de ödetiyor: sikkeyi o koydu. Sırrımın bir kısmını biliyor. Gözümü ondan ayırmayayım."
-  },
-  "Darius": {
-   "title": "Darius",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Darius</h1><p class=\"label\">IV.1, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd>Muhafız başı</dd></dl><ul>\n<li><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'dan perişan halde gelen adamı götürdü (<a class=\"wl\" href=\"#/g1\">ilk gün</a>).</li>\n</ul>\n<h2>Açık uçlar</h2>\n<ul>\n<li>Adam nerede, ne gördü?</li>\n</ul>\n<p class=\"margin\">Adamı neden bu kadar çabuk götürdü?</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/g8\">Cevabını bulmam gerekenler</a>, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a></p>",
-   "text": "Rol Muhafız başı Karakoru'dan perişan halde gelen adamı götürdü ( ilk gün ). Açık uçlar Adam nerede, ne gördü? Adamı neden bu kadar çabuk götürdü?"
+  "Balthasar": {
+   "title": "Balthasar",
+   "chapter": "III. Yanımdakiler",
+   "ribbon": "yanimdakiler",
+   "label": "Archon'lu",
+   "src": "dövüş başlayınca kaçıyor.\nsonra: not temizliyor, duvara ilk kafayı o sokuyor, sunağa sikke koyuyor.\n\nmerakı bir gün hepimizi öldürecek.\n\nsırrımın bir kısmını biliyor. __gözüm üstünde.__"
   },
   "Edgar": {
    "title": "Edgar",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Edgar</h1><p class=\"label\">IV.2, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd>Yük taşıyıcı tüccar</dd></dl><ul>\n<li>Tanırım. Atların sürücüsüydü; düşüp başını çarparak bayıldı (<a class=\"wl\" href=\"#/g1\">ilk gün</a>).</li>\n</ul>\n<p class=\"margin\">Başı sağlamdır umarım.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a></p>",
-   "text": "Rol Yük taşıyıcı tüccar Tanırım. Atların sürücüsüydü; düşüp başını çarparak bayıldı ( ilk gün ). Başı sağlamdır umarım."
-  },
-  "Elias": {
-   "title": "Elias",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Elias</h1><p class=\"label\">IV.3, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd>Marangoz çırağı (çocuk)</dd></dl><ul>\n<li>Çamur içinde hana dalıp <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'dan gelen adamın haberini getirdi (<a class=\"wl\" href=\"#/g1\">ilk gün</a>).</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a></p>",
-   "text": "Rol Marangoz çırağı (çocuk) Çamur içinde hana dalıp Karakoru'dan gelen adamın haberini getirdi ( ilk gün )."
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "yük taşır",
+   "src": "tanırım. atların başındaydı. kafasını vurdu."
   },
   "Garren": {
    "title": "Garren",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Garren</h1><p class=\"label\">IV.4, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd><a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'nın sahibi</dd></dl><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>, <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a></p>",
-   "text": "Rol Nehirsonu Hanı'nın sahibi"
-  },
-  "Harl": {
-   "title": "Harl",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Harl</h1><p class=\"label\">IV.5, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> oduncusu</dd></dl><ul>\n<li><a class=\"wl\" href=\"#/Ovin\">Ovin</a> ile <a class=\"wl\" href=\"#/g1\">ilk gün</a>'da karşılaşıldı. Üç arkadaşları kayıptı.</li>\n<li><a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ı görmüşler; ağaçların arasında <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratık</a>ı da görmüşler.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a>, <a class=\"wl\" href=\"#/g2\">Kuşların sustuğu yer</a>, <a class=\"wl\" href=\"#/Ovin\">Ovin</a></p>",
-   "text": "Rol Karakoru oduncusu Ovin ile ilk gün'da karşılaşıldı. Üç arkadaşları kayıptı. Yağız'ı görmüşler; ağaçların arasında yaratık ı da görmüşler."
-  },
-  "Ovin": {
-   "title": "Ovin",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Ovin</h1><p class=\"label\">IV.6, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> oduncusu</dd></dl><ul>\n<li><a class=\"wl\" href=\"#/Harl\">Harl</a> ile <a class=\"wl\" href=\"#/g1\">ilk gün</a>'da karşılaşıldı. Notlarda &quot;Tolin / Obin&quot; diye de geçiyor.</li>\n<li>Kayıp üç arkadaşlarından biri devrilmiş arabanın altında ölü bulundu.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Harl\">Harl</a>, <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a>, <a class=\"wl\" href=\"#/g2\">Kuşların sustuğu yer</a></p>",
-   "text": "Rol Karakoru oduncusu Harl ile ilk gün'da karşılaşıldı. Notlarda \"Tolin / Obin\" diye de geçiyor. Kayıp üç arkadaşlarından biri devrilmiş arabanın altında ölü bulundu."
-  },
-  "Robert": {
-   "title": "Robert",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Robert</h1><p class=\"label\">IV.7, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd>Muhafız</dd></dl><ul>\n<li>Pazardaki yardımları için <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ve <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'u hana davet etti, adını vererek istedikleri kadar içebileceklerini söyledi (<a class=\"wl\" href=\"#/g1\">ilk gün</a>).</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>",
-   "text": "Rol Muhafız Pazardaki yardımları için Logan ve Lucian'u hana davet etti, adını vererek istedikleri kadar içebileceklerini söyledi ( ilk gün )."
-  },
-  "Rowan": {
-   "title": "Rowan",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Rowan</h1><p class=\"label\">IV.8, bir yüz</p><p class=\"stamp\">Öldü</p><dl class=\"kunye\"><dt>Durum</dt><dd>Öldü (<a class=\"wl\" href=\"#/g4\">o akşam</a>)</dd><dt>Rol</dt><dd>Orman korucusu (ranger), <a class=\"wl\" href=\"#/Samuel\">Samuel</a>'in gruba kattığı rehber</dd></dl><ul>\n<li><a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Yaratık</a> tünelde üstüne atlayıp onu parçaladı.</li>\n<li>Üzerinden shortbow, biraz para ve ip çıktı. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> ipi bana verdi.</li>\n</ul>\n<p class=\"margin\">Yayı ve ipi bize kaldı.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/Samuel\">Samuel</a>, <a class=\"wl\" href=\"#/g4\">Tünel</a></p>",
-   "text": "Öldü Durum Öldü ( o akşam ) Rol Orman korucusu (ranger), Samuel'in gruba kattığı rehber Yaratık tünelde üstüne atlayıp onu parçaladı. Üzerinden shortbow, biraz para ve ip çıktı. Balthasar ipi bana verdi. Yayı ve ipi bize kaldı."
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "hancı",
+   "src": "[[Nehirsonu Hanı]] onun. ucuz. soru sormaz."
   },
   "Salimon": {
    "title": "Salimon",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Salimon</h1><p class=\"label\">IV.9, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd><a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a> müdavimi, sarhoş</dd></dl><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>, <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a></p>",
-   "text": "Rol Nehirsonu Hanı müdavimi, sarhoş"
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "",
+   "src": "sarhoş. her zaman."
+  },
+  "Elias": {
+   "title": "Elias",
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "marangozun çırağı",
+   "src": "haberi o getirdi. çamur içinde."
+  },
+  "Darius": {
+   "title": "Darius",
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "muhafız başı",
+   "src": "ormandan gelen adamı alıp götürdü.\n^ adam şimdi nerede"
   },
   "Samuel": {
    "title": "Samuel",
-   "chapter": "IV. Tanıdığım yüzler",
-   "ribbon": "yuz",
-   "html": "<h1>Samuel</h1><p class=\"label\">IV.10, bir yüz</p><dl class=\"kunye\"><dt>Rol</dt><dd>Orman idaresi sorumlusu</dd></dl><ul>\n<li><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'daki kayıp oduncuları araştırmak için <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ı gönderdi ve <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçmemesini söyledi.</li>\n<li><a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> dönmeyince bana ulaştı; <a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ı rehber verdi.</li>\n</ul>\n<h2>Açık uçlar</h2>\n<ul>\n<li>Kesim alanının ötesi için neden uyardı?</li>\n<li><a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ın ölümünden haberi yok.</li>\n</ul>\n<p class=\"margin\">Kardeşimi oraya o yolladı. Döndüğümde konuşacağız.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>, <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>, <a class=\"wl\" href=\"#/Rowan\">Rowan</a>, <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a></p>",
-   "text": "Rol Orman idaresi sorumlusu Karakoru'daki kayıp oduncuları araştırmak için Yağız'ı gönderdi ve Kesim Alanı'nı geçmemesini söyledi. Yağız dönmeyince bana ulaştı; Rowan'ı rehber verdi. Açık uçlar Kesim alanının ötesi için neden uyardı? Rowan'ın ölümünden haberi yok. Kardeşimi oraya o yolladı. Döndüğümde konuşacağız."
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "orman işleri",
+   "src": "kardeşimi oraya o yolladı.\n\"kesim alanını geçme\" demiş. ne biliyordu?\n\n^ dönünce konuşacağız\n\nRowan'dan haberi yok."
   },
-  "harita": {
-   "title": "Harita",
-   "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Harita</h1><p class=\"label\">V.1</p><p>Uçları kıvrılmış bir harita. Büyütmek için üstüne dokun; aşağıdaki adların her biri kendi sayfasını açar.</p><div class=\"map\"><img data-img=\"map\" alt=\"Sürgün Toprakları haritası\"><a class=\"pin\" style=\"left:7.62%;top:12.43%\" href=\"#/Archon%20Akademisi\" aria-label=\"Archon\"><i></i><span>Archon</span></a><a class=\"pin\" style=\"left:54.00%;top:49.45%\" href=\"#/Mermer%20%C5%9Eehir\" aria-label=\"Beyaz Şehir\"><i></i><span>Beyaz Şehir</span></a><a class=\"pin\" style=\"left:31.05%;top:51.66%\" href=\"#/Bat%C4%B1%20Kalkan%C4%B1\" aria-label=\"Batı Kalkanı\"><i></i><span>Batı Kalkanı</span></a><a class=\"pin\" style=\"left:18.36%;top:53.87%\" href=\"#/%C3%96zg%C3%BCr%20Limanlar\" aria-label=\"Pupa\"><i></i><span>Pupa</span></a><a class=\"pin\" style=\"left:4.39%;top:48.34%\" href=\"#/Uzak%20Adalar\" aria-label=\"Uzak Adalar\"><i></i><span>Uzak Adalar</span></a><a class=\"pin\" style=\"left:45.90%;top:69.06%\" href=\"#/Mavi%20Koru\" aria-label=\"Mavi Koru\"><i></i><span>Mavi Koru</span></a><a class=\"pin flip\" style=\"left:75.00%;top:70.17%\" href=\"#/Ak%C5%9Felale\" aria-label=\"Ak Şelale\"><i></i><span>Ak Şelale</span></a><a class=\"pin flip\" style=\"left:79.10%;top:87.98%\" href=\"#/Da%27fat%20Federasyonu\" aria-label=\"Gümüş Köprü\"><i></i><span>Gümüş Köprü</span></a></div><p><a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon</a>, <a class=\"wl\" href=\"#/Mermer%20%C5%9Eehir\">Beyaz Şehir</a>, <a class=\"wl\" href=\"#/Bat%C4%B1%20Kalkan%C4%B1\">Batı Kalkanı</a>, <a class=\"wl\" href=\"#/%C3%96zg%C3%BCr%20Limanlar\">Pupa</a>, <a class=\"wl\" href=\"#/Uzak%20Adalar\">Uzak Adalar</a>, <a class=\"wl\" href=\"#/Mavi%20Koru\">Mavi Koru</a>, <a class=\"wl\" href=\"#/Ak%C5%9Felale\">Ak Şelale</a>, <a class=\"wl\" href=\"#/Da%27fat%20Federasyonu\">Gümüş Köprü</a></p><p class=\"margin\"><a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a> işaretli değil. <a class=\"wl\" href=\"#/Ak%C5%9Felale\">Ak Şelale</a> eyaletinin güneyi.</p>",
-   "text": "Uçları kıvrılmış bir harita. Büyütmek için üstüne dokun; aşağıdaki adların her biri kendi sayfasını açar. Archon Beyaz Şehir Batı Kalkanı Pupa Uzak Adalar Mavi Koru Ak Şelale Gümüş Köprü Archon, Beyaz Şehir, Batı Kalkanı, Pupa, Uzak Adalar, Mavi Koru, Ak Şelale, Gümüş Köprü Gümüşgeçit işaretli değil. Ak Şelale eyaletinin güneyi."
+  "Rowan": {
+   "title": "Rowan",
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "korucu",
+   "src": "~~yol gösteriyordu~~\n\nöldü. tünelde.\nyayı kaldı. ipi bende."
   },
-  "Calinor-dal Nehri": {
-   "title": "Calinor-dal Nehri",
-   "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Calinor-dal Nehri</h1><p class=\"label\">V.2, bir yer</p><ul>\n<li><a class=\"wl\" href=\"#/Mavi%20Koru\">Mavi Koru</a>'nun doğu sınırı boyunca uzanan gizemli nehir.</li>\n<li><a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>'den Mavi Koru'ya uzanan nehir ticaret hattı.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>, <a class=\"wl\" href=\"#/Mavi%20Koru\">Mavi Koru</a></p>",
-   "text": "Mavi Koru'nun doğu sınırı boyunca uzanan gizemli nehir. Akşelale'den Mavi Koru'ya uzanan nehir ticaret hattı."
+  "Harl ve Ovin": {
+   "title": "Harl ve Ovin",
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "oduncular",
+   "src": "Yağız'ı gören onlar.\no şeyi de görmüşler.\nkayıp 3 arkadaş → birini bulduk, araba altında. gözleri doldu."
   },
-  "Da'fat Federasyonu": {
-   "title": "Da'fat Federasyonu",
-   "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Da'fat Federasyonu</h1><p class=\"label\">V.3, bir yer</p><ul>\n<li>Elflerden gelen mal, gezgin ve elçiler Gümüş Köprü üzerinden <a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>'ye geçer.</li>\n<li>Gümüş Köprü İmparatorluk'tan buraya uzanan tek kara geçididir.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>, <a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Elflerden gelen mal, gezgin ve elçiler Gümüş Köprü üzerinden Akşelale'ye geçer. Gümüş Köprü İmparatorluk'tan buraya uzanan tek kara geçididir."
-  },
-  "Fraza Toprakları": {
-   "title": "Fraza Toprakları",
-   "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Fraza Toprakları</h1><p class=\"label\">V.4, bir yer</p><ul>\n<li>Kuzeyde sert, canavarlarla dolu topraklar. Halkı Franlar klanlar hâlinde yaşar; güç ve liyakat esastır.</li>\n<li>Dil: Franari. İnançlar: Fraza ruh tanrıları (<a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Tanrılar</a>).</li>\n<li>Bölge: <a class=\"wl\" href=\"#/Wolfar\">Wolfar</a>.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Da%C4%9F%20Dibi\">Dağ Dibi</a>, <a class=\"wl\" href=\"#/Irklar\">Irklar</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Kuzeyde sert, canavarlarla dolu topraklar. Halkı Franlar klanlar hâlinde yaşar; güç ve liyakat esastır. Dil: Franari. İnançlar: Fraza ruh tanrıları ( Tanrılar ). Bölge: Wolfar."
-  },
-  "Gromkar": {
-   "title": "Gromkar",
-   "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Gromkar</h1><p class=\"label\">V.5, bir yer</p><ul>\n<li><a class=\"wl\" href=\"#/Da%C4%9F%20Dibi\">Dağ Dibi</a>'nin sınır şehri; ticaret ve diplomasi merkezi. House Grett yönetiyor.</li>\n<li>Yöneticiler çocukluktan itibaren cüce eğitmenle yetişir ve kutsal dil Kharguz'u öğrenir.</li>\n<li>Şehrin bir kısmı yeraltında.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Da%C4%9F%20Dibi\">Dağ Dibi</a></p>",
-   "text": "Dağ Dibi'nin sınır şehri; ticaret ve diplomasi merkezi. House Grett yönetiyor. Yöneticiler çocukluktan itibaren cüce eğitmenle yetişir ve kutsal dil Kharguz'u öğrenir. Şehrin bir kısmı yeraltında."
+  "Sağ kalan oduncu": {
+   "title": "Sağ kalan",
+   "chapter": "IV. Yüzler",
+   "ribbon": "yuzler",
+   "label": "adı?",
+   "src": "annesinin sesini duymuş.\n\"gitmeyin oraya\"\nanahtarı Logan'a verdi.\ndışarıda bekliyor (Kaine: \"bizi burada bekle\")"
   },
   "Gümüşgeçit": {
    "title": "Gümüşgeçit",
    "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Gümüşgeçit</h1><p class=\"label\">V.6, bir yer</p><ul>\n<li><a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a> eyaletinin güneyinde, gündelik işler ve tarımla anılan barışçıl bir yerleşim.</li>\n<li>Maceranın başladığı yer (<a class=\"wl\" href=\"#/g1\">ilk gün</a>).</li>\n</ul>\n<h2>Mekanlar</h2>\n<ul>\n<li>Pazar</li>\n<li><a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a></li>\n</ul>\n<h2>Kişiler</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Darius\">Darius</a>, <a class=\"wl\" href=\"#/Robert\">Robert</a>, <a class=\"wl\" href=\"#/Edgar\">Edgar</a>, <a class=\"wl\" href=\"#/Elias\">Elias</a>, <a class=\"wl\" href=\"#/Garren\">Garren</a>, <a class=\"wl\" href=\"#/Salimon\">Salimon</a> ve ben</li>\n</ul>\n<h2>Havası</h2>\n<p>Kim olduğunu değil, ne taşıdığını ve kime borçlu olduğunu soran bir nehir kasabası: sis fenerleri, sayım evleri, arka odalar.</p>\n<p class=\"margin\">On iki yıl. Sis fenerleri yandığında ağzını kapalı tutmayı burada öğrendim.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/g0\">Bu defteri bulana</a>, <a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/Karakter%20Sorular%C4%B1\">Karakter Soruları</a>, <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Akşelale eyaletinin güneyinde, gündelik işler ve tarımla anılan barışçıl bir yerleşim. Maceranın başladığı yer ( ilk gün ). Mekanlar Pazar Nehirsonu Hanı Kişiler Darius, Robert, Edgar, Elias, Garren, Salimon ve ben Havası Kim olduğunu değil, ne taşıdığını ve kime borçlu olduğunu soran bir nehir kasabası: sis fenerleri, sayım evleri, arka odalar. On iki yıl. Sis fenerleri yandığında ağzını kapalı tutmayı burada öğrendim."
-  },
-  "Karakoru": {
-   "title": "Karakoru",
-   "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Karakoru</h1><p class=\"label\">V.7, bir yer</p><ul>\n<li>Oduncuların kaybolduğu orman.</li>\n<li>İdare sorumlusu: <a class=\"wl\" href=\"#/Samuel\">Samuel</a>. Bkz. <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a>.</li>\n</ul>\n<h2>Bölgeler</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a> ve <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a></li>\n<li>Oduncu kampı (ayı kapanları var)</li>\n<li>Kuzey patikası</li>\n</ul>\n<h2>Belirtiler</h2>\n<ul>\n<li>Açıklıkta kuş sesleri kesiliyor.</li>\n<li>Devrilmiş arabalar, ağaçta ok, kırık fener.</li>\n</ul>\n<p class=\"margin\">Kuş sesi kesildiyse geri dön. Dönemiyorsan yavaş yürü.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/Darius\">Darius</a>, <a class=\"wl\" href=\"#/Elias\">Elias</a>, <a class=\"wl\" href=\"#/Harl\">Harl</a>, <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a>, <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>, <a class=\"wl\" href=\"#/Ovin\">Ovin</a>, <a class=\"wl\" href=\"#/Samuel\">Samuel</a></p>",
-   "text": "Oduncuların kaybolduğu orman. İdare sorumlusu: Samuel. Bkz. Karakoru Ormancıları. Bölgeler Kereste Fabrikası ve Kesim Alanı Oduncu kampı (ayı kapanları var) Kuzey patikası Belirtiler Açıklıkta kuş sesleri kesiliyor. Devrilmiş arabalar, ağaçta ok, kırık fener. Kuş sesi kesildiyse geri dön. Dönemiyorsan yavaş yürü."
-  },
-  "Kereste Fabrikası": {
-   "title": "Kereste Fabrikası",
-   "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Kereste Fabrikası</h1><p class=\"label\">V.8, bir yer</p><ul>\n<li><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> içinde, terk edilmiş görünen ama yakın zamanda kullanılmış tesis.</li>\n<li>Yanındaki <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'ndan yer altı mahzenine ve tünele iniliyor.</li>\n</ul>\n<h2>Yer altı sırası</h2>\n<ol>\n<li>Taş mahzen girişi</li>\n<li>Tünel ve çukur (<a class=\"wl\" href=\"#/g4\">o akşam</a>)</li>\n<li><a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a></li>\n<li><a class=\"wl\" href=\"#/Sunak\">Sunak</a> ve <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a></li>\n</ol>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>, <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>, <a class=\"wl\" href=\"#/Kutsal%20Engizisyon\">Kutsal Engizisyon</a>, <a class=\"wl\" href=\"#/g2\">Kuşların sustuğu yer</a>, <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a></p>",
-   "text": "Karakoru içinde, terk edilmiş görünen ama yakın zamanda kullanılmış tesis. Yanındaki Kesim Alanı'ndan yer altı mahzenine ve tünele iniliyor. Yer altı sırası Taş mahzen girişi Tünel ve çukur ( o akşam ) İllüzyon Duvarı Sunak ve Mühürlü Kapı"
-  },
-  "Kesim Alanı": {
-   "title": "Kesim Alanı",
-   "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Kesim Alanı</h1><p class=\"label\">V.9, bir yer</p><ul>\n<li><a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>'nın bulunduğu açıklık.</li>\n<li><a class=\"wl\" href=\"#/Samuel\">Samuel</a>, <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'a burayı geçmemesini söylemişti.</li>\n<li>Eski kesim binasının yanındaki taş kapıdan mahzene iniliyor.</li>\n<li>Ölü oduncunun notu: &quot;Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum.&quot;</li>\n</ul>\n<p class=\"margin\">Samuel burayı geçme demiş. Neden?</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>, <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>, <a class=\"wl\" href=\"#/Samuel\">Samuel</a></p>",
-   "text": "Kereste Fabrikası'nın bulunduğu açıklık. Samuel, Yağız'a burayı geçmemesini söylemişti. Eski kesim binasının yanındaki taş kapıdan mahzene iniliyor. Ölü oduncunun notu: \"Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum.\" Samuel burayı geçme demiş. Neden?"
+   "ribbon": "yerler",
+   "label": "",
+   "src": "12 yıl.\nsis fenerleri, sayım evleri, arka odalar.\nkimsin diye sormaz. ne taşıyorsun, kime borçlusun diye sorar.\n\niyi."
   },
   "Nehirsonu Hanı": {
    "title": "Nehirsonu Hanı",
    "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Nehirsonu Hanı</h1><p class=\"label\">V.10, bir yer</p><ul>\n<li><a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'teki en ucuz han; kayıkçı, hamal ve liman çalışanlarının uğrağı.</li>\n<li>Sahibi: <a class=\"wl\" href=\"#/Garren\">Garren</a>. Müdavim: <a class=\"wl\" href=\"#/Salimon\">Salimon</a>.</li>\n<li>Grup ilk kez burada aynı masaya oturdu (<a class=\"wl\" href=\"#/g1\">ilk gün</a>).</li>\n</ul>\n<p class=\"margin\">Boş masa olsaydı bunların hiçbiri başıma gelmeyecekti.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/g1\">Atlar, bir altın ve beş kişilik bir masa</a>, <a class=\"wl\" href=\"#/Garren\">Garren</a>, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a>, <a class=\"wl\" href=\"#/Salimon\">Salimon</a></p>",
-   "text": "Gümüşgeçit'teki en ucuz han; kayıkçı, hamal ve liman çalışanlarının uğrağı. Sahibi: Garren. Müdavim: Salimon. Grup ilk kez burada aynı masaya oturdu ( ilk gün ). Boş masa olsaydı bunların hiçbiri başıma gelmeyecekti."
+   "ribbon": "yerler",
+   "label": "",
+   "src": "en ucuzu. kayıkçı, hamal, liman işçisi.\nGarren + Salimon."
   },
-  "Özgür Limanlar": {
-   "title": "Özgür Limanlar",
+  "Karakoru": {
+   "title": "Karakoru",
    "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Özgür Limanlar</h1><p class=\"label\">V.11, bir yer</p><ul>\n<li>Batı kıyısındaki şehir devletleri: Pupa, Pruva, Neptune.</li>\n<li>Sakinlerine &quot;özgür halk&quot; denir; İmparatorluk gözünde kanun kaçağı sayılabilirler.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/Irklar\">Irklar</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Batı kıyısındaki şehir devletleri: Pupa, Pruva, Neptune. Sakinlerine \"özgür halk\" denir; İmparatorluk gözünde kanun kaçağı sayılabilirler."
+   "ribbon": "yerler",
+   "label": "orman",
+   "src": "kuş sesi kesildiyse dön.\ndönemiyorsan yavaş yürü.\n\nkamp: kapanlı.\nkuzey patikası → bileklik."
   },
-  "Uzak Adalar": {
-   "title": "Uzak Adalar",
+  "Kesim Alanı": {
+   "title": "Kesim alanı",
    "chapter": "V. Yerler",
-   "ribbon": "yer",
-   "html": "<h1>Uzak Adalar</h1><p class=\"label\">V.12, bir yer</p><ul>\n<li>Büyük Batı Denizi'ndeki adalar. Halkı (Farianlar) usta denizci. Dil: Farish.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/Irklar\">Irklar</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Büyük Batı Denizi'ndeki adalar. Halkı (Farianlar) usta denizci. Dil: Farish."
+   "ribbon": "yerler",
+   "label": "kerestehane",
+   "src": "Samuel'in \"geçme\" dediği yer.\nkerestehane terk edilmiş ~~gibi~~ DEĞİL. yeni kullanılmış.\nyanında taş kapı → aşağı."
   },
-  "İllüzyon Duvarı": {
-   "title": "İllüzyon Duvarı",
-   "chapter": "VI. Sırlar ve yaratıklar",
-   "ribbon": "sir",
-   "html": "<h1>İllüzyon Duvarı</h1><p class=\"label\">VI.1, bir sır</p><dl class=\"kunye\"><dt>Yer</dt><dd><a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a> altındaki tünel (<a class=\"wl\" href=\"#/g4\">o akşam</a>)</dd></dl><ul>\n<li>Taş duvar gibi görünüyor; avantajlı arama ve Arcana kontrolüyle illüzyon olduğu anlaşıldı.</li>\n<li>İçinden geçilebiliyor. Arkasında <a class=\"wl\" href=\"#/Sunak\">Sunak</a> ve <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a> var.</li>\n</ul>\n<h2>Açık uçlar</h2>\n<ul>\n<li>İllüzyonu kim, neden koydu?</li>\n</ul>\n<p class=\"margin\">Göz aldanmasından anlayan biri yapmış.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/g7\">Kapı</a>, <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>, <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>, <a class=\"wl\" href=\"#/Sunak\">Sunak</a></p>",
-   "text": "Yer Kereste Fabrikası altındaki tünel ( o akşam ) Taş duvar gibi görünüyor; avantajlı arama ve Arcana kontrolüyle illüzyon olduğu anlaşıldı. İçinden geçilebiliyor. Arkasında Sunak ve Mühürlü Kapı var. Açık uçlar İllüzyonu kim, neden koydu? Göz aldanmasından anlayan biri yapmış."
+  "Tünel": {
+   "title": "Aşağısı",
+   "chapter": "V. Yerler",
+   "ribbon": "yerler",
+   "label": "",
+   "src": "mahzen → tünel → çukur → yalan duvar → sunak → kapı\n\nçukurda oklar + pelerin.\n^ aşağısı nereye iniyor"
   },
-  "Mühürlü Kapı": {
-   "title": "Mühürlü Kapı",
-   "chapter": "VI. Sırlar ve yaratıklar",
-   "ribbon": "sir",
-   "html": "<h1>Mühürlü Kapı</h1><p class=\"label\">VI.2, bir sır</p><dl class=\"kunye\"><dt>Yer</dt><dd><a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>'nın arkası (<a class=\"wl\" href=\"#/g4\">o akşam</a>)</dd><dt>Durum</dt><dd>Mekanizma tetiklendi; kapının açılıp açılmadığı bilinmiyor.</dd></dl><ul>\n<li>Anahtar deliği yok.</li>\n<li>Altındaki zeminde üç daire var; üçü de döndü (sonuncusu gecikmeyle).</li>\n<li>Arkasından üç darbe ve sesler geldi:\n<ul>\n<li>Yaşlı, insani ses: &quot;Nihayet birileri hatırladı.&quot;</li>\n<li>Daha yakından: &quot;Ama neden... onu geri getirdiniz?&quot;</li>\n</ul>\n</li>\n<li>Son görülen: karanlıkta iki göz.</li>\n</ul>\n<h2>Uyarılar</h2>\n<ul>\n<li>Hayatta kalan oduncu: &quot;Kapıyı açmamamızı söylediler... gitmeyin oraya.&quot;</li>\n<li><a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Yaratık</a>: &quot;Henüz değil, KAPI!!!&quot;</li>\n<li><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın duyduğu ses: &quot;Buradan kimsenin geçmesine izin verme, kapıyı koru.&quot;</li>\n</ul>\n<h2>Açık uçlar</h2>\n<ul>\n<li>&quot;Onu&quot; kim? Kim geri getirildi?</li>\n</ul>\n<p class=\"margin\">\"Onu geri getirdiniz.\" Bunu aklımdan çıkaramıyorum.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/g7\">Kapı</a>, <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>, <a class=\"wl\" href=\"#/Sunak\">Sunak</a>, <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a></p>",
-   "text": "Yer İllüzyon Duvarı'nın arkası ( o akşam ) Durum Mekanizma tetiklendi; kapının açılıp açılmadığı bilinmiyor. Anahtar deliği yok. Altındaki zeminde üç daire var; üçü de döndü (sonuncusu gecikmeyle). Arkasından üç darbe ve sesler geldi: Yaşlı, insani ses: \"Nihayet birileri hatırladı.\" Daha yakından: \"Ama neden... onu geri getirdiniz?\" Son görülen: karanlıkta iki göz. Uyarılar Hayatta kalan oduncu: \"Kapıyı açmamamızı söylediler... gitmeyin oraya.\" Yaratık : \"Henüz değil, KAPI!!!\" Logan'ın duyduğu ses: \"Buradan kimsenin geçmesine izin verme, kapıyı koru.\" Açık uçlar \"Onu\" kim? Kim geri getirildi? \"Onu geri getirdiniz.\" Bunu aklımdan çıkaramıyorum."
+  "Göğsünden bağıran şey": {
+   "title": "Bağıran şey",
+   "chapter": "VI. Gördüklerim",
+   "ribbon": "gorduklerim",
+   "label": "",
+   "src": "uzun. kambur. ayağını sürüyor.\nsesi karnından. karnında diş.\n\nyürüyen ölü? (Balthasar: büyük ihtimal)\nbu dünyadan olmayan bişey? (küçük ihtimal)\n\nbeni tanıyor. __ben onu tanımıyorum.__\nHenüz."
   },
-  "Sunak": {
-   "title": "Sunak",
-   "chapter": "VI. Sırlar ve yaratıklar",
-   "ribbon": "sir",
-   "html": "<h1>Sunak</h1><p class=\"label\">VI.3, bir sır</p><dl class=\"kunye\"><dt>Yer</dt><dd><a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>'nın arkası (<a class=\"wl\" href=\"#/g4\">o akşam</a>)</dd></dl><ul>\n<li>Büyülü, ama büyünün niteliği anlaşılamadı.</li>\n<li>Kapıya ait değil. Bilinen <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a> mimarisinden farklı; tanıdık tanrı sembolü yok.</li>\n</ul>\n<h2>Tetiklenme</h2>\n<ol>\n<li><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> sunağa bir sikke koydu.</li>\n<li>Halkalar giderek hızlanarak zeminden <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'ya ilerledi.</li>\n<li>Yer sarsıldı ve sunağın altı çatlamaya başladı.</li>\n</ol>\n<p class=\"margin\">Balthasar sikkeyi koymadan önce bize sorsaydı.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/g7\">Kapı</a>, <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>, <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Yer İllüzyon Duvarı'nın arkası ( o akşam ) Büyülü, ama büyünün niteliği anlaşılamadı. Kapıya ait değil. Bilinen İmparatorluk mimarisinden farklı; tanıdık tanrı sembolü yok. Tetiklenme Balthasar sunağa bir sikke koydu. Halkalar giderek hızlanarak zeminden Mühürlü Kapı'ya ilerledi. Yer sarsıldı ve sunağın altı çatlamaya başladı. Balthasar sikkeyi koymadan önce bize sorsaydı."
+  "Sülükler": {
+   "title": "Sülükler",
+   "chapter": "VI. Gördüklerim",
+   "ribbon": "gorduklerim",
+   "label": "",
+   "src": "dişli. ısırınca kafanın içine konuşuyor.\nezince ölüyor.\n\neldivensiz bir daha ASLA."
   },
-  "Dişli Sülükler": {
-   "title": "Dişli Sülükler",
-   "chapter": "VI. Sırlar ve yaratıklar",
-   "ribbon": "sir",
-   "html": "<h1>Dişli Sülükler</h1><p class=\"label\">VI.4, bir sır</p><ul>\n<li>Dişli, doğal olmayan parazitler (<a class=\"wl\" href=\"#/g4\">o akşam</a>).</li>\n<li>Isırık: delici hasar; CON save, ardından WIS save.</li>\n<li>Zihne emir fısıldıyor: &quot;Buradan kimsenin geçmesine izin verme, kapıyı koru.&quot;</li>\n<li><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'da 10 zehir hasarına yol açtı.</li>\n<li>Rapier kabzasıyla ezilerek öldürülebildi.</li>\n</ul>\n<p class=\"margin\">Elime eldiven almadan bir daha asla.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a>, <a class=\"wl\" href=\"#/g5\">Solucan olmayan solucanlar</a></p>",
-   "text": "Dişli, doğal olmayan parazitler ( o akşam ). Isırık: delici hasar; CON save, ardından WIS save. Zihne emir fısıldıyor: \"Buradan kimsenin geçmesine izin verme, kapıyı koru.\" Logan'da 10 zehir hasarına yol açtı. Rapier kabzasıyla ezilerek öldürülebildi. Elime eldiven almadan bir daha asla."
-  },
-  "Göğsünden Bağıran Yaratık": {
-   "title": "Göğsünden Bağıran Yaratık",
-   "chapter": "VI. Sırlar ve yaratıklar",
-   "ribbon": "sir",
-   "html": "<h1>Göğsünden Bağıran Yaratık</h1><p class=\"label\">VI.5, bir sır</p><ul>\n<li>Yaklaşık 2.10 m (kambur duruşla 1.80); soluk, kurumuş deri; aşırı geniş ağız; bacağını sürüyor.</li>\n<li>Sesi karnından/göğsünden geliyor. Karnında dişli bir ağız beliriyor.</li>\n<li>&quot;Sessizlik!&quot; çığlığı: CON save, psişik hasar.</li>\n<li>&quot;Soren!&quot; diye bağırdı; &quot;Seni hatırlıyorum&quot; dedi.</li>\n<li>Muhtemelen undead, daha düşük ihtimalle aberration (<a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>).</li>\n</ul>\n<h2>Açık uçlar</h2>\n<ul>\n<li>Tünelde bağlanan oduncu bu yaratıkla aynı varlık mı? Üzerinde <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a> nişanı ve hâlâ canlı dokular vardı. Yarı elf olmadığı için <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> değildi.</li>\n</ul>\n<p class=\"margin\">Beni tanıyor. Ben onu tanımıyorum. Henüz.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/Harl\">Harl</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>, <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>, <a class=\"wl\" href=\"#/Rowan\">Rowan</a></p>",
-   "text": "Yaklaşık 2.10 m (kambur duruşla 1.80); soluk, kurumuş deri; aşırı geniş ağız; bacağını sürüyor. Sesi karnından/göğsünden geliyor. Karnında dişli bir ağız beliriyor. \"Sessizlik!\" çığlığı: CON save, psişik hasar. \"Soren!\" diye bağırdı; \"Seni hatırlıyorum\" dedi. Muhtemelen undead, daha düşük ihtimalle aberration ( Balthasar ). Açık uçlar Tünelde bağlanan oduncu bu yaratıkla aynı varlık mı? Üzerinde Karakoru Ormancıları nişanı ve hâlâ canlı dokular vardı. Yarı elf olmadığı için Yağız değildi. Beni tanıyor. Ben onu tanımıyorum. Henüz."
-  },
-  "Askeri Yapı": {
-   "title": "Askeri Yapı",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Askeri Yapı</h1><p class=\"label\">VII.1, kopyalanmış</p><ul>\n<li><a class=\"wl\" href=\"#/Lejyon\">Lejyon</a>: yalnızca İmparator'a bağlı elit ordu.</li>\n<li><strong>Eyalet orduları:</strong> Sovereign komutasında küçük daimî ordu; barışta yol, şehir ve karakol güvenliği. Rütbeler: komutan, mareşal, yüzbaşı, çavuş.</li>\n<li><strong>Hanedan orduları:</strong> yalnızca bazı soylu evlerde.</li>\n<li><strong>Milis:</strong> her erkek mızrak ve ok kullanmayı bilmelidir; uzak köyler milise dayanır.</li>\n</ul>\n<blockquote>\n<p>&quot;İmparatorlukta doğan her bebek önce selam verir, sonra ağlar.&quot;</p>\n</blockquote>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Teneris\">Teneris</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Lejyon : yalnızca İmparator'a bağlı elit ordu. Eyalet orduları: Sovereign komutasında küçük daimî ordu; barışta yol, şehir ve karakol güvenliği. Rütbeler: komutan, mareşal, yüzbaşı, çavuş. Hanedan orduları: yalnızca bazı soylu evlerde. Milis: her erkek mızrak ve ok kullanmayı bilmelidir; uzak köyler milise dayanır. \"İmparatorlukta doğan her bebek önce selam verir, sonra ağlar.\""
-  },
-  "Büyü ve Yasalar": {
-   "title": "Büyü ve Yasalar",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Büyü ve Yasalar</h1><p class=\"label\">VII.2, kopyalanmış</p><ul>\n<li>Ölümsüz Büyücüler Savaşı ve ardından gelen <strong>Yaptırım Fermanı</strong> büyücülere karşı derin güvensizlik yarattı.</li>\n<li>Büyü yeteneği olanların genç yaşta <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>'ne katılıp lisans alması beklenir.</li>\n<li>Lisanssız büyü yapanlar cadı avcılarının (<a class=\"wl\" href=\"#/Kutsal%20Engizisyon\">Kutsal Engizisyon</a>) hedefidir; yargısız idam riski vardır.</li>\n<li><a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>'de büyü korkusu daha azdır.</li>\n</ul>\n<p class=\"margin\">Işık oyunu, bir nefes duman. İnkâr edilemeyen hiçbir şey yapma.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Ölümsüz Büyücüler Savaşı ve ardından gelen Yaptırım Fermanı büyücülere karşı derin güvensizlik yarattı. Büyü yeteneği olanların genç yaşta Archon Akademisi'ne katılıp lisans alması beklenir. Lisanssız büyü yapanlar cadı avcılarının ( Kutsal Engizisyon ) hedefidir; yargısız idam riski vardır. Akşelale'de büyü korkusu daha azdır. Işık oyunu, bir nefes duman. İnkâr edilemeyen hiçbir şey yapma."
-  },
-  "Diller": {
-   "title": "Diller",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Diller</h1><p class=\"label\">VII.3, kopyalanmış</p><p>Halk ortak dili (Empirian / Common) konuşur; bilgin ve soylular Lingua Imperium okur yazar.</p>\n<table>\n<thead>\n<tr>\n<th>Dil</th>\n<th>Konuşan</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Common</td>\n<td>İnsanlar</td>\n</tr>\n<tr>\n<td>Lingua Imperium</td>\n<td>Eski İmparatorluk dili</td>\n</tr>\n<tr>\n<td>Franari</td>\n<td>Franlar</td>\n</tr>\n<tr>\n<td>Kharguz</td>\n<td>Cüceler</td>\n</tr>\n<tr>\n<td>Elvish</td>\n<td>Elfler</td>\n</tr>\n<tr>\n<td>Gnomish</td>\n<td>Gnomelar</td>\n</tr>\n<tr>\n<td>Kudukian</td>\n<td>Buçukluklar</td>\n</tr>\n<tr>\n<td>Gor'Thak</td>\n<td>Orklar</td>\n</tr>\n<tr>\n<td>Ghobari</td>\n<td>Goblinler</td>\n</tr>\n<tr>\n<td>Hellish</td>\n<td>Tieflingler</td>\n</tr>\n<tr>\n<td>Draconic</td>\n<td>Ejderler</td>\n</tr>\n<tr>\n<td>Farish</td>\n<td>Uzak Adalar</td>\n</tr>\n<tr>\n<td>Undercommon</td>\n<td>Karanlık altı</td>\n</tr>\n</tbody>\n</table>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Halk ortak dili (Empirian / Common) konuşur; bilgin ve soylular Lingua Imperium okur yazar. Dil Konuşan Common İnsanlar Lingua Imperium Eski İmparatorluk dili Franari Franlar Kharguz Cüceler Elvish Elfler Gnomish Gnomelar Kudukian Buçukluklar Gor'Thak Orklar Ghobari Goblinler Hellish Tieflingler Draconic Ejderler Farish Uzak Adalar Undercommon Karanlık altı"
-  },
-  "Ekonomi ve Para": {
-   "title": "Ekonomi ve Para",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Ekonomi ve Para</h1><p class=\"label\">VII.4, kopyalanmış</p><h2>Para</h2>\n<p>Halk arasında &quot;kartal&quot; veya &quot;aquila&quot;.</p>\n<table>\n<thead>\n<tr>\n<th>Birim</th>\n<th>Değer</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1 gümüş (sp)</td>\n<td>10 bakır (cp)</td>\n</tr>\n<tr>\n<td>1 altın (gp)</td>\n<td>10 gümüş</td>\n</tr>\n<tr>\n<td>1 altın külçe</td>\n<td>100 altın</td>\n</tr>\n</tbody>\n</table>\n<h2>Ticaret</h2>\n<ul>\n<li>Kervanlar ve nehir taşımacılığı. Mal uzaklaştıkça pahalanır.</li>\n<li>Fiyatları tüccarlar ve loncalar belirler; taht pek karışmaz.</li>\n<li>Köylüler takas yapar, vergiyi ürünle öder.</li>\n<li>Büyük işlemlerde külçe, kredi mektubu veya <a class=\"wl\" href=\"#/%C4%B0mparatorluk%20Bankas%C4%B1\">İmparatorluk Bankası</a> senedi kullanılır.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Teneris\">Teneris</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Para Halk arasında \"kartal\" veya \"aquila\". Birim Değer 1 gümüş (sp) 10 bakır (cp) 1 altın (gp) 10 gümüş 1 altın külçe 100 altın Ticaret Kervanlar ve nehir taşımacılığı. Mal uzaklaştıkça pahalanır. Fiyatları tüccarlar ve loncalar belirler; taht pek karışmaz. Köylüler takas yapar, vergiyi ürünle öder. Büyük işlemlerde külçe, kredi mektubu veya İmparatorluk Bankası senedi kullanılır."
-  },
-  "Irklar": {
-   "title": "Irklar",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Irklar</h1><p class=\"label\">VII.5, kopyalanmış</p><ul>\n<li><strong>Cüceler:</strong> çok saygı görür; büyük şehirlerde yaygın.</li>\n<li><strong>Elfler:</strong> şehirlerde nadir, merakla karşılanır; uzun ömürleri kıskançlık doğurabilir.</li>\n<li><strong>Farianlar:</strong> <a class=\"wl\" href=\"#/Uzak%20Adalar\">Uzak Adalar</a>'ın denizcileri.</li>\n<li><strong>Franlar:</strong> <a class=\"wl\" href=\"#/Fraza%20Topraklar%C4%B1\">Fraza Toprakları</a>'nın klan halkı.</li>\n<li><strong>Özgür Halk:</strong> <a class=\"wl\" href=\"#/%C3%96zg%C3%BCr%20Limanlar\">Özgür Limanlar</a>'da yaşayanlar.</li>\n<li><strong>Buçukluklar:</strong> her yerde; hırsız şakalarına maruz kalır.</li>\n<li><strong>Ejderdoğumlular:</strong> nadir ve saygın.</li>\n<li><strong>Gnomelar:</strong> cüce şehirleri ve bürokraside.</li>\n<li><strong>Orklar:</strong> batıda seyrek; doğu ve kuzeydoğu ormanlarında yoğun.</li>\n<li><strong>Tieflingler:</strong> korku uyandırır, kırsalda iblis sanılır.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Cüceler: çok saygı görür; büyük şehirlerde yaygın. Elfler: şehirlerde nadir, merakla karşılanır; uzun ömürleri kıskançlık doğurabilir. Farianlar: Uzak Adalar'ın denizcileri. Franlar: Fraza Toprakları'nın klan halkı. Özgür Halk: Özgür Limanlar'da yaşayanlar. Buçukluklar: her yerde; hırsız şakalarına maruz kalır. Ejderdoğumlular: nadir ve saygın. Gnomelar: cüce şehirleri ve bürokraside. Orklar: batıda seyrek; doğu ve kuzeydoğu ormanlarında yoğun. Tieflingler: korku uyandırır, kırsalda iblis sanılır."
-  },
-  "Siyaset ve Soyluluk": {
-   "title": "Siyaset ve Soyluluk",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Siyaset ve Soyluluk</h1><p class=\"label\">VII.6, kopyalanmış</p><h2>Hiyerarşi</h2>\n<ol>\n<li>İmparator: sözü kanundur.</li>\n<li>Sovereign: eyaleti yönetir, geniş özerkliği vardır.</li>\n<li>Dük (nadir), Kont, Baron, Lord.</li>\n<li>Şövalye: en alt soyluluk; topraksız olabilir.</li>\n</ol>\n<ul>\n<li>Soy kırılırsa yeni İmparatoru Sovereign'lar seçer; Yüce Kilise'nin Baş Patriği de oy kullanır.</li>\n<li>Mermer Şehir'deki Senato'nun gerçek siyasi yetkisi yoktur; üyeleri İmparator atar.</li>\n<li>Her eyalette bir genel vali (viceroy) ve bir askeri vali vardır; vergi ve asker toplarlar.</li>\n</ul>\n<h2>Toplum</h2>\n<ul>\n<li>Vatandaşlık yalnızca büyük eyalet başkentlerinde doğanlara verilir.</li>\n<li>Alt sınıfların hakları sınırlı; kanun önünde eşitlik yok.</li>\n<li>Cüceler saygı görür, elfler müttefiktir; diğer ırklar zorlanır.</li>\n<li>Din adamları, memurlar ve askerler saygındır.</li>\n<li>Kadınların yönetmesi yasak değil ama zor; yapı erkek egemen.</li>\n<li>Liyakat önemlidir, soy bağı da asla göz ardı edilmez.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Teneris\">Teneris</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Hiyerarşi İmparator: sözü kanundur. Sovereign: eyaleti yönetir, geniş özerkliği vardır. Dük (nadir), Kont, Baron, Lord. Şövalye: en alt soyluluk; topraksız olabilir. Soy kırılırsa yeni İmparatoru Sovereign'lar seçer; Yüce Kilise'nin Baş Patriği de oy kullanır. Mermer Şehir'deki Senato'nun gerçek siyasi yetkisi yoktur; üyeleri İmparator atar. Her eyalette bir genel vali (viceroy) ve bir askeri vali vardır; vergi ve asker toplarlar. Toplum Vatandaşlık yalnızca büyük eyalet başkentlerinde doğanlara verilir. Alt sınıfların hakları sınırlı; kanun önünde eşitlik yok. Cüceler saygı görür, elfler müttefiktir; diğer ırklar zorlanır. Din adamları, memurlar ve askerler saygındır. Kadınların yönetmesi yasak değil ama zor; yapı erkek egemen. Liyakat önemlidir, soy bağı da asla göz ardı edilmez."
-  },
-  "Tanrılar": {
-   "title": "Tanrılar",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Tanrılar</h1><p class=\"label\">VII.7, kopyalanmış</p><h2>Ana panteon</h2>\n<table>\n<thead>\n<tr>\n<th>Tanrı</th>\n<th>Alan</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Alarath</td>\n<td>Savaş, adalet</td>\n</tr>\n<tr>\n<td>Amarath</td>\n<td>Yuva, merhamet</td>\n</tr>\n<tr>\n<td>Apathe</td>\n<td>Kırık kader</td>\n</tr>\n<tr>\n<td>Aquaron</td>\n<td>Deniz, nehirler</td>\n</tr>\n<tr>\n<td>Korhak</td>\n<td>Güç, şiddet</td>\n</tr>\n<tr>\n<td>Malachar</td>\n<td>Şans, dışlanmışlar</td>\n</tr>\n<tr>\n<td>Volkan</td>\n<td>Zanaatkârlar</td>\n</tr>\n<tr>\n<td>Rakash</td>\n<td>Ölüm</td>\n</tr>\n<tr>\n<td>Viridia</td>\n<td>Doğa</td>\n</tr>\n<tr>\n<td>Zeolet</td>\n<td>Büyü</td>\n</tr>\n<tr>\n<td>Zyndalybob</td>\n<td>Macera, barış</td>\n</tr>\n</tbody>\n</table>\n<h2>Ejder tanrıları</h2>\n<table>\n<thead>\n<tr>\n<th>Tanrı</th>\n<th>Alan</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Arcaneus</td>\n<td>Zaman</td>\n</tr>\n<tr>\n<td>Praxaclas</td>\n<td>Ejdersoylar</td>\n</tr>\n<tr>\n<td>Tyrboxl</td>\n<td>Uyum, değişim</td>\n</tr>\n</tbody>\n</table>\n<h2>Fraza ruh tanrıları</h2>\n<table>\n<thead>\n<tr>\n<th>Tanrı</th>\n<th>Alan</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Great Wolf</td>\n<td>Öfke</td>\n</tr>\n<tr>\n<td>Skadri</td>\n<td>Kış</td>\n</tr>\n<tr>\n<td>Stagdal</td>\n<td>Dayanıklılık</td>\n</tr>\n<tr>\n<td>Ursa</td>\n<td>Koruma</td>\n</tr>\n<tr>\n<td>Yrmoghl</td>\n<td>Donmuş deniz</td>\n</tr>\n</tbody>\n</table>\n<h2>Geron'un eski tanrıları</h2>\n<table>\n<thead>\n<tr>\n<th>Tanrı</th>\n<th>Alan</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The Father</td>\n<td>Şehirler, koruma</td>\n</tr>\n<tr>\n<td>The Mother</td>\n<td>Yaban, doğa</td>\n</tr>\n<tr>\n<td>The Daughter</td>\n<td>Bilgi, arkana</td>\n</tr>\n<tr>\n<td>The Traveler</td>\n<td>Şans, talihsizlik</td>\n</tr>\n<tr>\n<td>The Tailor</td>\n<td>Kader, ölüm</td>\n</tr>\n<tr>\n<td>The Seer</td>\n<td>Güneş, yıldızlar</td>\n</tr>\n</tbody>\n</table>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Fraza%20Topraklar%C4%B1\">Fraza Toprakları</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Ana panteon Tanrı Alan Alarath Savaş, adalet Amarath Yuva, merhamet Apathe Kırık kader Aquaron Deniz, nehirler Korhak Güç, şiddet Malachar Şans, dışlanmışlar Volkan Zanaatkârlar Rakash Ölüm Viridia Doğa Zeolet Büyü Zyndalybob Macera, barış Ejder tanrıları Tanrı Alan Arcaneus Zaman Praxaclas Ejdersoylar Tyrboxl Uyum, değişim Fraza ruh tanrıları Tanrı Alan Great Wolf Öfke Skadri Kış Stagdal Dayanıklılık Ursa Koruma Yrmoghl Donmuş deniz Geron'un eski tanrıları Tanrı Alan The Father Şehirler, koruma The Mother Yaban, doğa The Daughter Bilgi, arkana The Traveler Şans, talihsizlik The Tailor Kader, ölüm The Seer Güneş, yıldızlar"
-  },
-  "Teneris": {
-   "title": "Teneris",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Teneris</h1><p class=\"label\">VII.8, kopyalanmış</p><h2>Teneris: Sürgün Toprakları</h2>\n<blockquote>\n<p>&quot;Dünya kimseye merhamet borçlu değildir. Hayatta kalmak, bazen yalnızca bir sonraki günü görebilmektir.&quot;</p>\n</blockquote>\n<img class=\"paste\" data-img=\"map\" alt=\"Dünya Haritası\">\n<h2>Kampanya</h2>\n<ul>\n<li>Karanlık fantezi. Yıl: 315 ZGS (Zafer Günü Sonrası).</li>\n<li>Başlangıç: <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>, <a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>'nin güneyi. Başlangıç seviyesi: 3.</li>\n</ul>\n<h2>Dünya</h2>\n<ul>\n<li>Tanrıların ölümlüler arasında yürüdüğü çağlar geride kaldı. İnsanlar çoğunlukta.</li>\n<li>Anılan olaylar: Yıkım (Desolation), Ölümsüz Büyücüler Savaşı, Yaptırım Fermanı, Zafer Günü.</li>\n</ul>\n<h2>Rehber</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a> · <a class=\"wl\" href=\"#/Siyaset%20ve%20Soyluluk\">Siyaset ve Soyluluk</a> · <a class=\"wl\" href=\"#/Ekonomi%20ve%20Para\">Ekonomi ve Para</a> · <a class=\"wl\" href=\"#/Askeri%20Yap%C4%B1\">Askeri Yapı</a></li>\n<li><a class=\"wl\" href=\"#/B%C3%BCy%C3%BC%20ve%20Yasalar\">Büyü ve Yasalar</a> · <a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Tanrılar</a> · <a class=\"wl\" href=\"#/Irklar\">Irklar</a> · <a class=\"wl\" href=\"#/Diller\">Diller</a></li>\n</ul>\n<h2>İmparatorluk dışı</h2>\n<p><a class=\"wl\" href=\"#/Fraza%20Topraklar%C4%B1\">Fraza Toprakları</a> · <a class=\"wl\" href=\"#/Uzak%20Adalar\">Uzak Adalar</a> · <a class=\"wl\" href=\"#/%C3%96zg%C3%BCr%20Limanlar\">Özgür Limanlar</a> · <a class=\"wl\" href=\"#/Da%27fat%20Federasyonu\">Da'fat Federasyonu</a></p>\n",
-   "text": "Teneris: Sürgün Toprakları \"Dünya kimseye merhamet borçlu değildir. Hayatta kalmak, bazen yalnızca bir sonraki günü görebilmektir.\" Kampanya Karanlık fantezi. Yıl: 315 ZGS (Zafer Günü Sonrası). Başlangıç: Gümüşgeçit, Akşelale'nin güneyi. Başlangıç seviyesi: 3. Dünya Tanrıların ölümlüler arasında yürüdüğü çağlar geride kaldı. İnsanlar çoğunlukta. Anılan olaylar: Yıkım (Desolation), Ölümsüz Büyücüler Savaşı, Yaptırım Fermanı, Zafer Günü. Rehber İmparatorluk · Siyaset ve Soyluluk · Ekonomi ve Para · Askeri Yapı Büyü ve Yasalar · Tanrılar · Irklar · Diller İmparatorluk dışı Fraza Toprakları · Uzak Adalar · Özgür Limanlar · Da'fat Federasyonu"
-  },
-  "Akşelale": {
-   "title": "Akşelale",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Akşelale</h1><p class=\"label\">VII.9, kopyalanmış</p><img class=\"paste crest\" data-img=\"Arma Ak Şelale.png\" alt=\"Akşelale arması\"><ul>\n<li><a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a> bu eyaletin güneyinde.</li>\n<li>Güneyde güçlü elf etkisi; insan-elf aileleri yaygın, büyüye karşı korku daha az.</li>\n<li><a class=\"wl\" href=\"#/Da%27fat%20Federasyonu\">Da'fat Federasyonu</a>'na tek kara geçidi Gümüş Köprü'nün kuzey ucu.</li>\n<li>Yıldız gözlemi ve falcılık popüler.</li>\n<li>En iyi atlar: &quot;ashari koşucusu&quot; (Lord Fangol Silvarel'in Kont Valigrant Welsh'e hediye ettiği kısraktan).</li>\n<li><a class=\"wl\" href=\"#/Calinor-dal%20Nehri\">Calinor-dal Nehri</a> boyunca tekne ticareti.</li>\n</ul>\n<p class=\"margin\">Büyüden daha az korkan bir yer. Not et.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/B%C3%BCy%C3%BC%20ve%20Yasalar\">Büyü ve Yasalar</a>, <a class=\"wl\" href=\"#/Calinor-dal%20Nehri\">Calinor-dal Nehri</a>, <a class=\"wl\" href=\"#/Da%27fat%20Federasyonu\">Da'fat Federasyonu</a>, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>, <a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Gümüşgeçit bu eyaletin güneyinde. Güneyde güçlü elf etkisi; insan-elf aileleri yaygın, büyüye karşı korku daha az. Da'fat Federasyonu'na tek kara geçidi Gümüş Köprü'nün kuzey ucu. Yıldız gözlemi ve falcılık popüler. En iyi atlar: \"ashari koşucusu\" (Lord Fangol Silvarel'in Kont Valigrant Welsh'e hediye ettiği kısraktan). Calinor-dal Nehri boyunca tekne ticareti. Büyüden daha az korkan bir yer. Not et."
-  },
-  "Batı Kalkanı": {
-   "title": "Batı Kalkanı",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Batı Kalkanı</h1><p class=\"label\">VII.10, kopyalanmış</p><img class=\"paste crest\" data-img=\"Arma Batı Kalkanı.png\" alt=\"Batı Kalkanı arması\"><ul>\n<li>En zengin ve ikinci en kalabalık merkez; batısı dev bir dağa yaslanır, gölgede kalan mahalleler yoksuldur.</li>\n<li>Kuzeyde maden yatakları; dökümhaneler, matbaalar, Mühendislik Enstitüsü ve Kraliyet Mühendislik Okulu.</li>\n<li>Okuryazarlık yüksek. Seçkin soylular &quot;Von&quot; ön ekini kullanır.</li>\n<li>Aşırı düello yüzünden soylulara düello yasaklandı.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "En zengin ve ikinci en kalabalık merkez; batısı dev bir dağa yaslanır, gölgede kalan mahalleler yoksuldur. Kuzeyde maden yatakları; dökümhaneler, matbaalar, Mühendislik Enstitüsü ve Kraliyet Mühendislik Okulu. Okuryazarlık yüksek. Seçkin soylular \"Von\" ön ekini kullanır. Aşırı düello yüzünden soylulara düello yasaklandı."
-  },
-  "Dağ Dibi": {
-   "title": "Dağ Dibi",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Dağ Dibi</h1><p class=\"label\">VII.11, kopyalanmış</p><img class=\"paste crest\" data-img=\"Arma Dağ Dibi.png\" alt=\"Dağ Dibi arması\"><ul>\n<li><a class=\"wl\" href=\"#/Fraza%20Topraklar%C4%B1\">Fraza Toprakları</a> ve cüce krallıklarına komşu; cüce etkisi en güçlü eyalet.</li>\n<li>Binaların altında genellikle kat kat yeraltı yapısı var.</li>\n<li>Cüce yapımı silah, zırh ve mücevher ticareti.</li>\n<li>Başlıca şehir: <a class=\"wl\" href=\"#/Gromkar\">Gromkar</a>.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Gromkar\">Gromkar</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Fraza Toprakları ve cüce krallıklarına komşu; cüce etkisi en güçlü eyalet. Binaların altında genellikle kat kat yeraltı yapısı var. Cüce yapımı silah, zırh ve mücevher ticareti. Başlıca şehir: Gromkar."
-  },
-  "Mavi Koru": {
-   "title": "Mavi Koru",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Mavi Koru</h1><p class=\"label\">VII.12, kopyalanmış</p><img class=\"paste crest\" data-img=\"Arma Mavi Koru.png\" alt=\"Mavi Koru arması\"><ul>\n<li>Yaprakları mavimsi; doğu sınırında <a class=\"wl\" href=\"#/Calinor-dal%20Nehri\">Calinor-dal Nehri</a>.</li>\n<li>Gıda, kereste ve şarapta (Bluma, Oxana, Dragondew White, Golden Touch) lider.</li>\n<li>Ormancılık yüzünden ağaç elfi k'releriyle çatışmalar.</li>\n<li><a class=\"wl\" href=\"#/Fasbarn%20Koleji\">Fasbarn Koleji</a> gibi sanat okulları.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Calinor-dal%20Nehri\">Calinor-dal Nehri</a>, <a class=\"wl\" href=\"#/Fasbarn%20Koleji\">Fasbarn Koleji</a>, <a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Yaprakları mavimsi; doğu sınırında Calinor-dal Nehri. Gıda, kereste ve şarapta (Bluma, Oxana, Dragondew White, Golden Touch) lider. Ormancılık yüzünden ağaç elfi k'releriyle çatışmalar. Fasbarn Koleji gibi sanat okulları."
-  },
-  "Mermer Şehir": {
-   "title": "Mermer Şehir",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Mermer Şehir</h1><p class=\"label\">VII.13, kopyalanmış</p><img class=\"paste crest\" data-img=\"Arma Mermer Taht.png\" alt=\"Mermer Şehir arması\"><p>Başkent ve Mermer Taht eyaleti. En küçük ama en önemli bölge.</p>\n<img class=\"paste\" data-img=\"Mermer Şehir Manzarası.png\" alt=\"Mermer Şehir Manzarası\">\n<ul>\n<li>Kraliyet ailesi, üst düzey yöneticiler ve en zengin tüccarlar burada.</li>\n<li>Mermer surlar, kütüphaneler, elçilikler. En pahalı yaşam.</li>\n<li>Şehri taht varisi yönetir (reşit olana dek naip).</li>\n<li>Varis, Gladio Heredite süvari birliğine komuta eder.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Başkent ve Mermer Taht eyaleti. En küçük ama en önemli bölge. Kraliyet ailesi, üst düzey yöneticiler ve en zengin tüccarlar burada. Mermer surlar, kütüphaneler, elçilikler. En pahalı yaşam. Şehri taht varisi yönetir (reşit olana dek naip). Varis, Gladio Heredite süvari birliğine komuta eder."
-  },
-  "Archon Akademisi": {
-   "title": "Archon Akademisi",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Archon Akademisi</h1><p class=\"label\">VII.14, kopyalanmış</p><ul>\n<li>Diyarın en güçlü büyü okulu; Sürgün Toprakları'nın kuzeybatısında, denizin üstünde yüzen bir adada. Ölümsüz Büyücüler Savaşı'ndan sonra oraya izole edildi.</li>\n<li>Büyü yeteneği olanların katılımı zorunlu; hem okul hem bir tür hapishane.</li>\n<li>Her büyücünün boynunda silinmez dövme vardır ve kanı Archon'a bağlanır.</li>\n<li>İmparator Falkred bağlı eğitim kulelerine izin verdi; Engizisyon protesto etti.</li>\n</ul>\n<h2>Grupla bağlantı</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'ın geçmişi. Buradan bilinen: ormanda kaybolanlar arkalarında silüet bırakır.</li>\n<li><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> Archon büyücüsüydü.</li>\n<li>Damgayı reddettim.</li>\n</ul>\n<p class=\"margin\">Yaldızlı kölelik.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a>, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/B%C3%BCy%C3%BC%20ve%20Yasalar\">Büyü ve Yasalar</a>, <a class=\"wl\" href=\"#/harita\">Harita</a>, <a class=\"wl\" href=\"#/g2\">Kuşların sustuğu yer</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Diyarın en güçlü büyü okulu; Sürgün Toprakları'nın kuzeybatısında, denizin üstünde yüzen bir adada. Ölümsüz Büyücüler Savaşı'ndan sonra oraya izole edildi. Büyü yeteneği olanların katılımı zorunlu; hem okul hem bir tür hapishane. Her büyücünün boynunda silinmez dövme vardır ve kanı Archon'a bağlanır. İmparator Falkred bağlı eğitim kulelerine izin verdi; Engizisyon protesto etti. Grupla bağlantı Balthasar'ın geçmişi. Buradan bilinen: ormanda kaybolanlar arkalarında silüet bırakır. Aldric Vance Archon büyücüsüydü. Damgayı reddettim. Yaldızlı kölelik."
-  },
-  "Aydınlanma Koalisyonu": {
-   "title": "Aydınlanma Koalisyonu",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Aydınlanma Koalisyonu</h1><p class=\"label\">VII.15, kopyalanmış</p><ul>\n<li>Lidersiz bilim insanları topluluğu.</li>\n<li>Hedef: büyü yerine teknoloji, bilimin bağımsız bir güç olması.</li>\n<li>Bilinen isimler: Prof. Maverick Galevan (Galevan Yasası); Dr. Gilderoy Von Rossca (trol etiyle deneyler; Engizisyon tarafından idam edildi).</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Lidersiz bilim insanları topluluğu. Hedef: büyü yerine teknoloji, bilimin bağımsız bir güç olması. Bilinen isimler: Prof. Maverick Galevan (Galevan Yasası); Dr. Gilderoy Von Rossca (trol etiyle deneyler; Engizisyon tarafından idam edildi)."
-  },
-  "Eski Dünya Çemberi": {
-   "title": "Eski Dünya Çemberi",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Eski Dünya Çemberi</h1><p class=\"label\">VII.16, kopyalanmış</p><ul>\n<li>Diyarın dört bir yanından druidler ve k're üyeleri; amaçları doğayı ve Teneris'i korumak.</li>\n<li>Yüce Kilise tanımaz; kırsalda çok saygı görürler.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Diyarın dört bir yanından druidler ve k're üyeleri; amaçları doğayı ve Teneris'i korumak. Yüce Kilise tanımaz; kırsalda çok saygı görürler."
-  },
-  "Fasbarn Koleji": {
-   "title": "Fasbarn Koleji",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Fasbarn Koleji</h1><p class=\"label\">VII.17, kopyalanmış</p><ul>\n<li>En prestijli sanat okulu; <a class=\"wl\" href=\"#/Mavi%20Koru\">Mavi Koru</a>'da.</li>\n<li>Adı efsanevi ozan Fasbarn the Cunning'den.</li>\n<li>Mezunlara verilen nişan para ve şöhret getirir.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Mavi%20Koru\">Mavi Koru</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "En prestijli sanat okulu; Mavi Koru'da. Adı efsanevi ozan Fasbarn the Cunning'den. Mezunlara verilen nişan para ve şöhret getirir."
-  },
-  "İmparatorluk": {
-   "title": "İmparatorluk",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>İmparatorluk</h1><p class=\"label\">VII.18, kopyalanmış</p><dl class=\"kunye\"><dt>Simge</dt><dd>Kızıl Kartal. <strong>Başkent:</strong> <a class=\"wl\" href=\"#/Mermer%20%C5%9Eehir\">Mermer Şehir</a>.</dd></dl><ul>\n<li>Mutlak monarşi. İmparator hem dünyevi güçtür hem de <a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Alarath</a>'ın yeryüzündeki temsilcisi.</li>\n<li>Kızıl Kartal soyu hiç kırılmadı.</li>\n<li><a class=\"wl\" href=\"#/Sunak\">Sunak</a> bilinen İmparatorluk mimarisine ve tanrılarına benzemiyor.</li>\n</ul>\n<h2>Beş eyalet</h2>\n<p><a class=\"wl\" href=\"#/Mermer%20%C5%9Eehir\">Mermer Şehir</a> · <a class=\"wl\" href=\"#/Bat%C4%B1%20Kalkan%C4%B1\">Batı Kalkanı</a> · <a class=\"wl\" href=\"#/Mavi%20Koru\">Mavi Koru</a> · <a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a> · <a class=\"wl\" href=\"#/Da%C4%9F%20Dibi\">Dağ Dibi</a></p>\n<h2>Kurumlar</h2>\n<p><a class=\"wl\" href=\"#/Y%C3%BCce%20Kilise\">Yüce Kilise</a> · <a class=\"wl\" href=\"#/Kutsal%20Engizisyon\">Kutsal Engizisyon</a> · <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a> · <a class=\"wl\" href=\"#/Lejyon\">Lejyon</a> · <a class=\"wl\" href=\"#/%C4%B0mparatorluk%20Bankas%C4%B1\">İmparatorluk Bankası</a> · <a class=\"wl\" href=\"#/Fasbarn%20Koleji\">Fasbarn Koleji</a> · <a class=\"wl\" href=\"#/Ayd%C4%B1nlanma%20Koalisyonu\">Aydınlanma Koalisyonu</a> · <a class=\"wl\" href=\"#/Eski%20D%C3%BCnya%20%C3%87emberi\">Eski Dünya Çemberi</a></p>\n<p>Ayrıntılar: <a class=\"wl\" href=\"#/Siyaset%20ve%20Soyluluk\">Siyaset ve Soyluluk</a>, <a class=\"wl\" href=\"#/Askeri%20Yap%C4%B1\">Askeri Yapı</a>, <a class=\"wl\" href=\"#/Ekonomi%20ve%20Para\">Ekonomi ve Para</a></p>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Sunak\">Sunak</a>, <a class=\"wl\" href=\"#/Teneris\">Teneris</a></p>",
-   "text": "Simge Kızıl Kartal. Başkent: Mermer Şehir. Mutlak monarşi. İmparator hem dünyevi güçtür hem de Alarath'ın yeryüzündeki temsilcisi. Kızıl Kartal soyu hiç kırılmadı. Sunak bilinen İmparatorluk mimarisine ve tanrılarına benzemiyor. Beş eyalet Mermer Şehir · Batı Kalkanı · Mavi Koru · Akşelale · Dağ Dibi Kurumlar Yüce Kilise · Kutsal Engizisyon · Archon Akademisi · Lejyon · İmparatorluk Bankası · Fasbarn Koleji · Aydınlanma Koalisyonu · Eski Dünya Çemberi Ayrıntılar: Siyaset ve Soyluluk, Askeri Yapı, Ekonomi ve Para"
-  },
-  "İmparatorluk Bankası": {
-   "title": "İmparatorluk Bankası",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>İmparatorluk Bankası</h1><p class=\"label\">VII.19, kopyalanmış</p><ul>\n<li>Tüm büyük şehirlerde şubesi var.</li>\n<li>Vatandaşa hesap ücretsiz; vatandaş olmayana 100 altın.</li>\n<li>Kasa kiralanabilir. Borç verir (örneğin yıllık %25 faiz).</li>\n<li>Vatandaş değilim: hesap açmam 100 altın tutar.</li>\n</ul>\n<p class=\"margin\">Yüz altın. Paramı kendim saklarım.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Ekonomi%20ve%20Para\">Ekonomi ve Para</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Tüm büyük şehirlerde şubesi var. Vatandaşa hesap ücretsiz; vatandaş olmayana 100 altın. Kasa kiralanabilir. Borç verir (örneğin yıllık %25 faiz). Vatandaş değilim: hesap açmam 100 altın tutar. Yüz altın. Paramı kendim saklarım."
-  },
-  "Karakoru Ormancıları": {
-   "title": "Karakoru Ormancıları",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Karakoru Ormancıları</h1><p class=\"label\">VII.20, kopyalanmış</p><ul>\n<li><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'da çalışan oduncular; nişan taşıyorlar.</li>\n</ul>\n<h2>Bilinen üyeler</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Harl\">Harl</a>, <a class=\"wl\" href=\"#/Ovin\">Ovin</a></li>\n</ul>\n<h2>Kayıp ve ölüler</h2>\n<ul>\n<li>Devrilmiş arabanın altında bir ölü (<a class=\"wl\" href=\"#/g1\">ilk gün</a>).</li>\n<li>Tünelde bağlanan, göğsünde kara dokular olan bir oduncu (<a class=\"wl\" href=\"#/g4\">o akşam</a>).</li>\n<li>İllüzyon duvarı öncesinde bir ölü ve bir sağ kalan (<a class=\"wl\" href=\"#/g4\">o akşam</a>).</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Göğsünden Bağıran Yaratık</a>, <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a></p>",
-   "text": "Karakoru'da çalışan oduncular; nişan taşıyorlar. Bilinen üyeler Harl, Ovin Kayıp ve ölüler Devrilmiş arabanın altında bir ölü ( ilk gün ). Tünelde bağlanan, göğsünde kara dokular olan bir oduncu ( o akşam ). İllüzyon duvarı öncesinde bir ölü ve bir sağ kalan ( o akşam )."
-  },
-  "Kutsal Engizisyon": {
-   "title": "Kutsal Engizisyon",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Kutsal Engizisyon</h1><p class=\"label\">VII.21, kopyalanmış</p><ul>\n<li>Yüce Kilise'ye bağlı değil, ama Alarath rahiplerince kutsanmış.</li>\n<li>Hedefleri: yasa dışı büyücüler, tarikatlar, lanetli yaratıklar.</li>\n<li>Rütbeler: zealot, witch hunter, witch hunter captain, grand master.</li>\n<li>Arcane büyücüler katılamaz.</li>\n<li>Yasaları: Wolger Voss'un derlediği <em>Magnus Maleficarum</em>.</li>\n<li>Silahları: gümüş uçlu rapier, ateşli silahlar.</li>\n</ul>\n<h2>Grup için</h2>\n<ul>\n<li><strong>Risk:</strong> <s>lisanssız büyücüler</s> Uzak durmam yeter.</li>\n<li><strong>Olasılık:</strong> <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a> altındaki şey onların ilgi alanında; haber vermek iki tarafı keskin bir seçenek.</li>\n</ul>\n<p class=\"margin\">Gümüş uçlu rapier görürsem odadan ilk ben çıkarım.</p><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/B%C3%BCy%C3%BC%20ve%20Yasalar\">Büyü ve Yasalar</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Yüce Kilise'ye bağlı değil, ama Alarath rahiplerince kutsanmış. Hedefleri: yasa dışı büyücüler, tarikatlar, lanetli yaratıklar. Rütbeler: zealot, witch hunter, witch hunter captain, grand master. Arcane büyücüler katılamaz. Yasaları: Wolger Voss'un derlediği Magnus Maleficarum. Silahları: gümüş uçlu rapier, ateşli silahlar. Grup için Risk: lisanssız büyücüler Uzak durmam yeter. Olasılık: Kereste Fabrikası altındaki şey onların ilgi alanında; haber vermek iki tarafı keskin bir seçenek. Gümüş uçlu rapier görürsem odadan ilk ben çıkarım."
-  },
-  "Lejyon": {
-   "title": "Lejyon",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Lejyon</h1><p class=\"label\">VII.22, kopyalanmış</p><ul>\n<li>On bir lejyon. Yok edilen veya dağıtılan lejyonun numarası bir daha kullanılmaz.</li>\n<li>Her biri 8.000 ile 80.000 personel.</li>\n<li>Maaş ve teçhizat Mermer Saray'dan, erzak konuşlanılan eyaletten.</li>\n</ul>\n<h2>Rütbeler</h2>\n<p>Legatus &gt; Tribun &gt; Praefectus &gt; Centurion &gt; Optio &gt; Lejyoner</p>\n<p>Praefectus üstü için İmparatorluk Savaş Okulu mezuniyeti şart.</p>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Askeri%20Yap%C4%B1\">Askeri Yapı</a>, <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "On bir lejyon. Yok edilen veya dağıtılan lejyonun numarası bir daha kullanılmaz. Her biri 8.000 ile 80.000 personel. Maaş ve teçhizat Mermer Saray'dan, erzak konuşlanılan eyaletten. Rütbeler Legatus > Tribun > Praefectus > Centurion > Optio > Lejyoner Praefectus üstü için İmparatorluk Savaş Okulu mezuniyeti şart."
-  },
-  "Yüce Kilise": {
-   "title": "Yüce Kilise",
-   "chapter": "VII. Herkesin bildikleri",
-   "ribbon": "dunya",
-   "html": "<h1>Yüce Kilise</h1><p class=\"label\">VII.23, kopyalanmış</p><ul>\n<li>Halk üzerindeki etkisi, zenginliği ve siyasi gücüyle en büyük kurum.</li>\n<li>Baş Patrik, İmparator seçiminde oy kullanabilir.</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a></p>",
-   "text": "Halk üzerindeki etkisi, zenginliği ve siyasi gücüyle en büyük kurum. Baş Patrik, İmparator seçiminde oy kullanabilir."
-  },
-  "20.12 - Session 0": {
-   "title": "Karalamalar, ilk gün",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Karalamalar, ilk gün</h1><p class=\"label\">Ek.1, karalama</p><p>zs 315 - sonbahar - gümüşgeçit - pazar</p>\n<p>12 senedir gümüşgeçitte 35 yaşında<br />\nkaine küçük cocuğu kurtardı</p>\n<p>Edgar - yük taşıyıcı tüccar<br />\nElias - marangozun çırağı çocuk</p>\n<p>Nehirsonu Hanı - kayıkçı/hamal/liman çalışanlarının<br />\nhanı - en ucuz han - Sahibi: Garren</p>\n<p>Salimon - sarhoş ayyaş</p>\n<p>han---<br />\nmasa yok birlikte oturduk<br />\nbard bişey mezunu<br />\ndandik saraf - metarulji uzmanı<br />\nşehir çapında arama hizmeti - kaine - 1g</p>\n<p>karakoru üstü başı perişan bi adam geldi<br />\normanda bişey var<br />\nbirileri takip ediyo dedi</p>\n<p>muhafız başı darius adamı götürdü.</p>\n<p>samuel (orman idaresi sorumlusu)<br />\nkarakoruda ormancılar kayıpmış onu kontrol etmeye kardeşimi göndermiş<br />\nçoktan dönmesi gerekirken dönmemiş.</p>\n<p>rowan - yanımıza verilen ranger.<br />\n-kereste fabrikası<br />\n-samuel kardeşime kesim alanını geçme demiş</p>\n<p>kuşların sesi gelmiyor (orman açıklığı) (kereste fabrikası )</p>\n<p>el arabası yıkılmış, ağaçta ok, kırık fener (orda saklanan ormancılar)</p>\n<p>ana rotadan ayrıldık ana rotada 3 kişi devam ediyodu</p>\n<p>ormanın içindeki kamp alanında ayı kapanına kapıldım</p>\n<p>harl ve xxx ordaki ormancılar</p>\n<p>ağaçların arasında insan gibi ama daha uzun ve daha zayıf koyu renkli yırtık kıyafetler yürümüyor ayağını sürüklüyor bizi görünce ağacın arkasına saklandı. ses aşağıdan geliyodu karnından geliyodu</p>\n<p>blatazhar - archon akademisinde ormanda kaybolanlar arkasında silüet bırakır<br />\nyaratıkla yağız aynı yöne gün farkıyla ilerliyo</p>\n<p>kardeşimin bilekliği ayak izlerini bulduk</p>\n<p>yol üstünde ölmüş ormancı<br />\nkese ve kağıt<br />\nalelecele yaızlmış kağıt: onları kesim alanının altında tutuyolar hala duyabiliyorum.</p>\n<p>nat 20 investigation. ormancı göğüs kafesinin içini açıp bişey almak için pençeli hayvan olmayan bişey</p>\n<p>balthasar history check - undead, bazı bedenlere bişey yaptırarak, abaration dünya dişi varlıklar olabilir de olmayabilir de</p>\n<p>210 ama 180 kambur kurumuş deri soluk deri yüz hatları dağılmış ağzı normalden geniş</p>\n<p>bizi tanımaya çalışan undead göğüsünden gelen bi sesle soren diye bağırdı ve sislerin içine kayboldu</p>\n<p>soren diye bağırışlar session sonu</p>\n",
-   "text": "zs 315 - sonbahar - gümüşgeçit - pazar 12 senedir gümüşgeçitte 35 yaşında kaine küçük cocuğu kurtardı Edgar - yük taşıyıcı tüccar Elias - marangozun çırağı çocuk Nehirsonu Hanı - kayıkçı/hamal/liman çalışanlarının hanı - en ucuz han - Sahibi: Garren Salimon - sarhoş ayyaş han--- masa yok birlikte oturduk bard bişey mezunu dandik saraf - metarulji uzmanı şehir çapında arama hizmeti - kaine - 1g karakoru üstü başı perişan bi adam geldi ormanda bişey var birileri takip ediyo dedi muhafız başı darius adamı götürdü. samuel (orman idaresi sorumlusu) karakoruda ormancılar kayıpmış onu kontrol etmeye kardeşimi göndermiş çoktan dönmesi gerekirken dönmemiş. rowan - yanımıza verilen ranger. -kereste fabrikası -samuel kardeşime kesim alanını geçme demiş kuşların sesi gelmiyor (orman açıklığı) (kereste fabrikası ) el arabası yıkılmış, ağaçta ok, kırık fener (orda saklanan ormancılar) ana rotadan ayrıldık ana rotada 3 kişi devam ediyodu ormanın içindeki kamp alanında ayı kapanına kapıldım harl ve xxx ordaki ormancılar ağaçların arasında insan gibi ama daha uzun ve daha zayıf koyu renkli yırtık kıyafetler yürümüyor ayağını sürüklüyor bizi görünce ağacın arkasına saklandı. ses aşağıdan geliyodu karnından geliyodu blatazhar - archon akademisinde ormanda kaybolanlar arkasında silüet bırakır yaratıkla yağız aynı yöne gün farkıyla ilerliyo kardeşimin bilekliği ayak izlerini bulduk yol üstünde ölmüş ormancı kese ve kağıt alelecele yaızlmış kağıt: onları kesim alanının altında tutuyolar hala duyabiliyorum. nat 20 investigation. ormancı göğüs kafesinin içini açıp bişey almak için pençeli hayvan olmayan bişey balthasar history check - undead, bazı bedenlere bişey yaptırarak, abaration dünya dişi varlıklar olabilir de olmayabilir de 210 ama 180 kambur kurumuş deri soluk deri yüz hatları dağılmış ağzı normalden geniş bizi tanımaya çalışan undead göğüsünden gelen bi sesle soren diye bağırdı ve sislerin içine kayboldu soren diye bağırışlar session sonu"
-  },
-  "24.12 - Session 1": {
-   "title": "Karalamalar, o akşam",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Karalamalar, o akşam</h1><p class=\"label\">Ek.2, karalama</p><p>zs 315 - sonbahar - gümüşgeçit açıklarındaki karakoru kerestehanesi- pazar akşamı</p>\n<h3>Soren'in notları:</h3>\n<p>savaş kerestehane tünel</p>\n<p>soren diye bağıran undead<br />\nyaratık rowan'ın üstüne atlayıp parçaladı</p>\n<p>yaratık beni tanıdı<br />\nseni hatırlıyorum dedi ve karnında dişli ağız belirdi<br />\nyaratığın karnından bağırma sesi sessizlik diye bağırdı con st psychic damage</p>\n<p>soren farkeder: balthasar combatta kaçtı kaine frendly fire logan brave at front</p>\n<p>soren mage hand sleight of hand gibi gosterip ipi ayağına doladı ve kaineden ipi bağla diye yalvardı</p>\n<p>blodied olunca yaratık: &quot;henüz değil, KAPI!!!&quot;</p>\n<p>kaine varını yokunu vererek ipi bapladı ve bayıltma amaçlı saldırdı. soren bunu fark etti ve oldukça taktir etti.</p>\n<p>soren mage nhand inceledi ama çıkaramadı logan çıkarınca saving trhrow con success.</p>\n<p>Kaine ateş yumruguyla tuneli aydınlattı ve kısa tünelin sonunda aşağı doğru çukur gördü.</p>\n<p>Loganın bacağında kalan solucan ona con save atarken eline aldığı solucan tekrar ısıramadı denese de.</p>\n<p>balthazar ortalık sakinleşince solucanları incelemek için logana yaklaştı ve bunların doğal solucan olmadığı kanaatine varsa da bunun dersini hatırlamadığını fark etti. (bir sike yaramadı)<br />\n&quot;Solucanların dişi olmaz bunlar solucan değil. -Balthazar JFK Z.S. 315&quot;</p>\n<p>soren solucanın birini öldürdü diğerinin ağzını kapatmak için mage handi lucian'ın elindeki solucanın ağzına gönderip kapattı (sleight of hand 11)</p>\n<p>soren yağ lambasının cam kapağını açtı ve logana içine koy diye bağırdı.</p>\n<p>kaine geldi &quot;sülük bu&quot; dedi lanternini çıkarıp içine koymayı denedi logan elinden bırakmadı solucanı.</p>\n<p>solucan logan'ın damarlarını ısırdı ve piercing damage vurdu. once con crit fail ardından wisdom fail ardından kafasında duyduğu ses &quot;burdan kimsenin geçmesine izin verme kapıyı koru&quot; ardından 10 poison damage aldı var 1hp kaldı. kafasında onu kontrol eden bir ses var.</p>\n<p>balthasar sülüğe vurmaya çalıştı shocking grasp fail</p>\n<p>bard lucian loganı tokatladı ve kendine gel diye yakardı. ardından rapier'inin kabzasıyla solucanı ezdi ve öldürdü. ardından loganı hafifçe tokatlamaya devam etti.</p>\n<p><strong>FIGHT SONU</strong></p>\n<hr />\n<p>logan zehirlendiği için onu hala tokatlayan lucianın üstüne içtiği tüm biraları kustu.</p>\n<p>soren logan'ın kalkmasına yardım etti. o sendelerken onun yandaki undeadden uzak kutulara yürümesine yardım etti. kutuların üzerindeki toz ve çivileri temizledi ve onu oturttu</p>\n<p>balthazar ölen rowen'ın cesedinden shortbow ve biraz para ve ip buldu. ipi aldı sorene verdi ve muhtemelen benden daha iyisinizdir dedi</p>\n<p>soren ultra aurafarm walk + göğüsüne el koyup durdurdu (alet metal müzk grubu referansı) sonra iyi bir slight of hand ile mage hand kullanarak undead/kardeşini çok güzel bağladı.</p>\n<p>lucian logan'ın ayağına kirli çoraplarını sarınca logan çantadan medical kit çıkardı ve sinirli bir şekilde &quot;sizde bundan yok mu?&quot;dedi. Çorapları çıkardı ve fırlattı. Lucian çorapları koltuk altında parmak uçlarına basarak çoraplara koştuı.</p>\n<p>soren investigation oduncu kıyafetli insan (half elf değil) karakoru ormancıları nişanı. derisi soluk göğüs kafesinin içinde kara dokular ama hala canlı dokular var. göğus yaralarının altında koyu paralel çizgiler damar gibi bişeye benziyor ama ama</p>\n<p>soren soylenenlerin aksine bedeni canlandırıp zone of truth yapma isteğini kaale almadı. tünel girişindeki yağ lambasıyla içeri baktı.</p>\n<p>baltazthar baygın vücüdu canlandırmaya çalıştı. yaratık uyandı initiative sırasına göre devam. mızrağına rksanını uyanan yaratıga dogrutup &quot;selam beni duyabliliyor musun?&quot; diye sordu.</p>\n<p>lucian yaklaştı ve yaratığa zone of truth attı.</p>\n<p>balthazar luciana bence yapmayalım dedi.</p>\n<p>soren cukurda kardeşinin okları ve cloakını görünce panikledi inceleyemedi ve dehşet içinde logan usta gelin buraya diye bağırdı.</p>\n<p>logan kafasında kardeşini öldürecekler diye ses duydu ve kontrolu kaybetti. Logan kılıcını çekti ve boş gözlerle luciana yanaşıp kılıcını savurdu. göğüsündeki kolyesini bir elle tutarken.</p>\n<p>yaratık bağlı olsa da göğüsünden bağırdı -&gt; psychic damage death save logan 1 lucian 0</p>\n<p>balthazar pshichic damage olmasından tiksindi ve dissonant whispers attı.</p>\n<p>lucian dst -1</p>\n<p>soren dash atıp medicine attı ama 1-1 attığı için +1 ds ve kolu yarasına girdi ve yere düştü.</p>\n<p>kaine stabilize etti loganı</p>\n<p>bathazar aldığı healers kitle avantajlı medicine failledi ve lucian -2 death save kaldı</p>\n<p>soren bolca ağladı ve yalvardı hep birlikte içeri girdiler ve içeride 2 beden gördüler. biri ölü biri nefes alıyor. logan inceliyor ve düz oduncular kardeşim değil.</p>\n<p>soren cesedi inceledi: paslanmışi çakı ve karakoru nişanı (nat 1)</p>\n<p>olunun cebini lucian aradı azıcık para ve kötü yazılmış kesik kesik bir not. kirli ve nemli</p>\n<p>balthazar pedig. temizledi temiz not haline getirdi ve okudu</p>\n<p>&quot;aşağıdan sesler geliyor&quot;</p>\n<p>yerdeki hayatta olan adam: &quot;once anlamadık sonra yardım istediler ben de annemin sesini duydum kapıyı açmamamızı söylediler ama bence de açmamalıyız gitmeyin oraya&quot;</p>\n<p>avantajlı duvar araması taş göruntusu + arcana ilüzyon oldugunu anladı baltazharla şakalaşma ve kolunu yukarı aşağı yapma</p>\n<p>balthazar ilüzyondan içeri kafasını sokuyor ve buraya gelin diyor.</p>\n<p>adam son sozunu soyledi ve bir paslı anahtar verdi logan'a</p>\n<p>balthazar: &quot;burda bir sunak ve bir kapı var&quot;</p>\n<p>soren balthazar mage hand gizli büyü message, soren dedi ki &quot;aramızda kalır umarım&quot;</p>\n<p>kaine onceki session mor parıltı gormustu.</p>\n<p>soren kapıya investigation attı gıcırdamalrın ardından. logan ona engel olmaya çalıştı. (inv 16)</p>\n<p>kaine canlı adamı dışarı çıkarttı ve bizi burda bekle dedi ölüyü iple bağladı. ona su matarası verdi</p>\n<p>anahtar deliği yok</p>\n<p>sunak kapıya ait değil, büyülü ama anlamlandırılamadı, bilenen imparatorluk mimarisinden farklı ve bilinen imparatorluk tanrılarına ait sembol yok.</p>\n<p>soren mage hand ile kapıyı açmaya çalıştı toz çıktı herkes gördü</p>\n<p>balthazar logan'a niye bize saldırdınız dedi. logan hatırlamadı ne saldırması dedi.</p>\n<p>balthazar sunaga sikkeyi merak ediyorum diyerek yerleştirdi. halkalar once yavasca sonr ahızlanarak kul rengi renk zeminden kapıya ilerlerken yerde sarsıntı kapının alt kısmında kalan zeminde 3 daire belriyor ve bir tanesi dönüyor. ardından 2. dönüyor sonra 3. haraketsiz kalıyor. tam her şey durmuşken kapının arkasından 3 darbe. içerden insani yaşlı ses: &quot;nihayet birleri hatırladı&quot; sonra yakın ses &quot;ama neden? onu geri getrdiniz&quot; sonra son daire doner ve sunagın altında catlama son gordugumuz sey karanlıgın içinde beliren 2 göz. kapının ardında ne var bi,lmiyoruz ama biri bizi bekliyor onu biliyoruz.</p>\n<p><strong>SESSION SONU</strong></p>\n",
-   "text": "zs 315 - sonbahar - gümüşgeçit açıklarındaki karakoru kerestehanesi- pazar akşamı Soren'in notları: savaş kerestehane tünel soren diye bağıran undead yaratık rowan'ın üstüne atlayıp parçaladı yaratık beni tanıdı seni hatırlıyorum dedi ve karnında dişli ağız belirdi yaratığın karnından bağırma sesi sessizlik diye bağırdı con st psychic damage soren farkeder: balthasar combatta kaçtı kaine frendly fire logan brave at front soren mage hand sleight of hand gibi gosterip ipi ayağına doladı ve kaineden ipi bağla diye yalvardı blodied olunca yaratık: \"henüz değil, KAPI!!!\" kaine varını yokunu vererek ipi bapladı ve bayıltma amaçlı saldırdı. soren bunu fark etti ve oldukça taktir etti. soren mage nhand inceledi ama çıkaramadı logan çıkarınca saving trhrow con success. Kaine ateş yumruguyla tuneli aydınlattı ve kısa tünelin sonunda aşağı doğru çukur gördü. Loganın bacağında kalan solucan ona con save atarken eline aldığı solucan tekrar ısıramadı denese de. balthazar ortalık sakinleşince solucanları incelemek için logana yaklaştı ve bunların doğal solucan olmadığı kanaatine varsa da bunun dersini hatırlamadığını fark etti. (bir sike yaramadı) \"Solucanların dişi olmaz bunlar solucan değil. -Balthazar JFK Z.S. 315\" soren solucanın birini öldürdü diğerinin ağzını kapatmak için mage handi lucian'ın elindeki solucanın ağzına gönderip kapattı (sleight of hand 11) soren yağ lambasının cam kapağını açtı ve logana içine koy diye bağırdı. kaine geldi \"sülük bu\" dedi lanternini çıkarıp içine koymayı denedi logan elinden bırakmadı solucanı. solucan logan'ın damarlarını ısırdı ve piercing damage vurdu. once con crit fail ardından wisdom fail ardından kafasında duyduğu ses \"burdan kimsenin geçmesine izin verme kapıyı koru\" ardından 10 poison damage aldı var 1hp kaldı. kafasında onu kontrol eden bir ses var. balthasar sülüğe vurmaya çalıştı shocking grasp fail bard lucian loganı tokatladı ve kendine gel diye yakardı. ardından rapier'inin kabzasıyla solucanı ezdi ve öldürdü. ardından loganı hafifçe tokatlamaya devam etti. FIGHT SONU logan zehirlendiği için onu hala tokatlayan lucianın üstüne içtiği tüm biraları kustu. soren logan'ın kalkmasına yardım etti. o sendelerken onun yandaki undeadden uzak kutulara yürümesine yardım etti. kutuların üzerindeki toz ve çivileri temizledi ve onu oturttu balthazar ölen rowen'ın cesedinden shortbow ve biraz para ve ip buldu. ipi aldı sorene verdi ve muhtemelen benden daha iyisinizdir dedi soren ultra aurafarm walk + göğüsüne el koyup durdurdu (alet metal müzk grubu referansı) sonra iyi bir slight of hand ile mage hand kullanarak undead/kardeşini çok güzel bağladı. lucian logan'ın ayağına kirli çoraplarını sarınca logan çantadan medical kit çıkardı ve sinirli bir şekilde \"sizde bundan yok mu?\"dedi. Çorapları çıkardı ve fırlattı. Lucian çorapları koltuk altında parmak uçlarına basarak çoraplara koştuı. soren investigation oduncu kıyafetli insan (half elf değil) karakoru ormancıları nişanı. derisi soluk göğüs kafesinin içinde kara dokular ama hala canlı dokular var. göğus yaralarının altında koyu paralel çizgiler damar gibi bişeye benziyor ama ama soren soylenenlerin aksine bedeni canlandırıp zone of truth yapma isteğini kaale almadı. tünel girişindeki yağ lambasıyla içeri baktı. baltazthar baygın vücüdu canlandırmaya çalıştı. yaratık uyandı initiative sırasına göre devam. mızrağına rksanını uyanan yaratıga dogrutup \"selam beni duyabliliyor musun?\" diye sordu. lucian yaklaştı ve yaratığa zone of truth attı. balthazar luciana bence yapmayalım dedi. soren cukurda kardeşinin okları ve cloakını görünce panikledi inceleyemedi ve dehşet içinde logan usta gelin buraya diye bağırdı. logan kafasında kardeşini öldürecekler diye ses duydu ve kontrolu kaybetti. Logan kılıcını çekti ve boş gözlerle luciana yanaşıp kılıcını savurdu. göğüsündeki kolyesini bir elle tutarken. yaratık bağlı olsa da göğüsünden bağırdı -> psychic damage death save logan 1 lucian 0 balthazar pshichic damage olmasından tiksindi ve dissonant whispers attı. lucian dst -1 soren dash atıp medicine attı ama 1-1 attığı için +1 ds ve kolu yarasına girdi ve yere düştü. kaine stabilize etti loganı bathazar aldığı healers kitle avantajlı medicine failledi ve lucian -2 death save kaldı soren bolca ağladı ve yalvardı hep birlikte içeri girdiler ve içeride 2 beden gördüler. biri ölü biri nefes alıyor. logan inceliyor ve düz oduncular kardeşim değil. soren cesedi inceledi: paslanmışi çakı ve karakoru nişanı (nat 1) olunun cebini lucian aradı azıcık para ve kötü yazılmış kesik kesik bir not. kirli ve nemli balthazar pedig. temizledi temiz not haline getirdi ve okudu \"aşağıdan sesler geliyor\" yerdeki hayatta olan adam: \"once anlamadık sonra yardım istediler ben de annemin sesini duydum kapıyı açmamamızı söylediler ama bence de açmamalıyız gitmeyin oraya\" avantajlı duvar araması taş göruntusu + arcana ilüzyon oldugunu anladı baltazharla şakalaşma ve kolunu yukarı aşağı yapma balthazar ilüzyondan içeri kafasını sokuyor ve buraya gelin diyor. adam son sozunu soyledi ve bir paslı anahtar verdi logan'a balthazar: \"burda bir sunak ve bir kapı var\" soren balthazar mage hand gizli büyü message, soren dedi ki \"aramızda kalır umarım\" kaine onceki session mor parıltı gormustu. soren kapıya investigation attı gıcırdamalrın ardından. logan ona engel olmaya çalıştı. (inv 16) kaine canlı adamı dışarı çıkarttı ve bizi burda bekle dedi ölüyü iple bağladı. ona su matarası verdi anahtar deliği yok sunak kapıya ait değil, büyülü ama anlamlandırılamadı, bilenen imparatorluk mimarisinden farklı ve bilinen imparatorluk tanrılarına ait sembol yok. soren mage hand ile kapıyı açmaya çalıştı toz çıktı herkes gördü balthazar logan'a niye bize saldırdınız dedi. logan hatırlamadı ne saldırması dedi. balthazar sunaga sikkeyi merak ediyorum diyerek yerleştirdi. halkalar once yavasca sonr ahızlanarak kul rengi renk zeminden kapıya ilerlerken yerde sarsıntı kapının alt kısmında kalan zeminde 3 daire belriyor ve bir tanesi dönüyor. ardından 2. dönüyor sonra 3. haraketsiz kalıyor. tam her şey durmuşken kapının arkasından 3 darbe. içerden insani yaşlı ses: \"nihayet birleri hatırladı\" sonra yakın ses \"ama neden? onu geri getrdiniz\" sonra son daire doner ve sunagın altında catlama son gordugumuz sey karanlıgın içinde beliren 2 göz. kapının ardında ne var bi,lmiyoruz ama biri bizi bekliyor onu biliyoruz. SESSION SONU"
-  },
-  "Karakter Soruları": {
-   "title": "Karakter Soruları",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Karakter Soruları</h1><p class=\"label\">Ek.3, ek</p><h2>Geçmiş</h2>\n<ul>\n<li>Nerede ve nasıl büyüdü?</li>\n<li>Ailesi kimler, hâlâ önemli mi?</li>\n<li>Eğitimi veya mesleği?</li>\n<li>En önemli olay?</li>\n<li><a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'e neden geldi?</li>\n</ul>\n<h2>Kişilik</h2>\n<ul>\n<li>En belirgin üç özelliği?</li>\n<li>En büyük korkusu veya zayıflığı?</li>\n<li>Neye değer verir?</li>\n<li>Neyi asla kabul etmez?</li>\n<li>Kolay güvenir mi?</li>\n</ul>\n<h2>Motivasyon</h2>\n<ul>\n<li>En büyük isteği ve şu anki hedefi?</li>\n<li>Kaybetmekten korktuğu şey?</li>\n<li>Sakladığı bir şey var mı?</li>\n<li>Onu maceraya iten ne?</li>\n<li>Hangi yönde gelişmeli?</li>\n</ul>\n<h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a></p>",
-   "text": "Geçmiş Nerede ve nasıl büyüdü? Ailesi kimler, hâlâ önemli mi? Eğitimi veya mesleği? En önemli olay? Gümüşgeçit'e neden geldi? Kişilik En belirgin üç özelliği? En büyük korkusu veya zayıflığı? Neye değer verir? Neyi asla kabul etmez? Kolay güvenir mi? Motivasyon En büyük isteği ve şu anki hedefi? Kaybetmekten korktuğu şey? Sakladığı bir şey var mı? Onu maceraya iten ne? Hangi yönde gelişmeli?"
-  },
-  "Astrid": {
-   "title": "Astrid",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Astrid</h1><p class=\"label\">Ek.4, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><p class=\"stamp\">Öldü</p><dl class=\"kunye\"><dt>Rol</dt><dd><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın kız kardeşi</dd><dt>Durum</dt><dd>Öldü (Wolfar'daki ork baskını)</dd></dl><ul>\n<li>Tahta Ursa muskası şimdi <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'da.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a></p>",
-   "text": ""
-  },
-  "Bjørn": {
-   "title": "Bjørn",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Bjørn</h1><p class=\"label\">Ek.5, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><p class=\"stamp\">Öldü</p><dl class=\"kunye\"><dt>Rol</dt><dd><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın babası</dd><dt>Durum</dt><dd>Öldü (Wolfar'daki ork baskını)</dd></dl><ul>\n<li>İçki boynuzu <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'da.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a></p>",
-   "text": ""
-  },
-  "Henrik": {
-   "title": "Henrik",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Henrik</h1><p class=\"label\">Ek.6, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><dl class=\"kunye\"><dt>Rol</dt><dd><a class=\"wl\" href=\"#/Lucian\">Lucian</a>'un babası; at yetiştiricisi, eski savaşçı (<a class=\"wl\" href=\"#/Yitik%20Ova\">Yitik Ova</a>)</dd></dl><ul>\n<li>Harası bir soylunun askerlerince yakıldı.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>",
-   "text": ""
-  },
-  "Maren": {
-   "title": "Maren",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Maren</h1><p class=\"label\">Ek.7, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><dl class=\"kunye\"><dt>Rol</dt><dd><a class=\"wl\" href=\"#/Lucian\">Lucian</a>'un annesi; gezgin ozan</dd></dl></div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>",
-   "text": ""
-  },
-  "Ferdi": {
-   "title": "Ferdi",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Ferdi</h1><p class=\"label\">Ek.8, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><p><strong>Kimliği belirsiz.</strong> Yalnızca <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in notlarında geçiyor (<a class=\"wl\" href=\"#/20.12%20-%20Session%200%20%28AI%29\">Session 0</a>); <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> olabilir.</p>\n<ul>\n<li>Konuşulan söz: &quot;16. cilt, 26. sayfa: arkadaşlarının başına bir şey gelirse bağır.&quot;</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Kaine\">Kaine</a></p>",
-   "text": ""
-  },
-  "Kışkurdu Klanı": {
-   "title": "Kışkurdu Klanı",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Kışkurdu Klanı</h1><p class=\"label\">Ek.9, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><ul>\n<li><a class=\"wl\" href=\"#/Wolfar\">Wolfar</a>'ın avcı ve savaşçı klanı; güç ve sadakat düzeni.</li>\n<li>Geleneksel kış avı rüştün ispatı.</li>\n<li>Bilinen üye: <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a></p>",
-   "text": ""
-  },
-  "Wolfar": {
-   "title": "Wolfar",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Wolfar</h1><p class=\"label\">Ek.10, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><ul>\n<li><a class=\"wl\" href=\"#/Fraza%20Topraklar%C4%B1\">Fraza Toprakları</a>'nda dondurucu kırsal; <a class=\"wl\" href=\"#/K%C4%B1%C5%9Fkurdu%20Klan%C4%B1\">Kışkurdu Klanı</a>'nın yurdu.</li>\n<li><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın köyü bir ork baskınında küle döndü.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Fraza%20Topraklar%C4%B1\">Fraza Toprakları</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a></p>",
-   "text": ""
-  },
-  "Yitik Ova": {
-   "title": "Yitik Ova",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Yitik Ova</h1><p class=\"label\">Ek.11, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><ul>\n<li><a class=\"wl\" href=\"#/Lucian\">Lucian</a>'un memleketi; <a class=\"wl\" href=\"#/Henrik\">Henrik</a>'in harası buradaydı.</li>\n<li>Sınır boylarında bir soylunun askerleri köyü yaktı.</li>\n<li>İmparatorluk Rehberi'nde anılmıyor.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>",
-   "text": ""
-  },
-  "Blackthorn Koleji": {
-   "title": "Blackthorn Koleji",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Blackthorn Koleji</h1><p class=\"label\">Ek.12, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><ul>\n<li>Sınır boylarının asi ozan okulu; <a class=\"wl\" href=\"#/Lucian\">Lucian</a> burada rapier ve banjo öğrendi.</li>\n<li>Nişanı yeraltı ağlarında ve kervan yollarında nüfuz sağlar.</li>\n<li>İmparatorluk Rehberi'nde anılmıyor.</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>",
-   "text": ""
-  },
-  "Teoriler": {
-   "title": "Teoriler",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Teoriler</h1><p class=\"label\">Ek.13, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><p>Bunlar doğrulanmış bilgi değil; kaynaklardaki ipuçlarından çıkarılmış tahminler.</p>\n<h2>Aşağıdaki şey yaraları kullanıyor olabilir</h2>\n<ul>\n<li>Sağ kalan oduncu annesinin sesini duydu.</li>\n<li><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> &quot;kardeşini öldürecekler&quot; sesini duydu; kız kardeşi <a class=\"wl\" href=\"#/Astrid\">Astrid</a>'i koruyamamış olmak en büyük yarası.</li>\n<li>O an elinde <a class=\"wl\" href=\"#/Astrid\">Astrid</a>'in Ursa muskası vardı.</li>\n</ul>\n<h2>Yaratık Soren'i ikizinden tanıyor olabilir</h2>\n<ul>\n<li>&quot;Seni hatırlıyorum&quot; dedi. Daha önce <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ı görmüş ve ikizi ona benzetmiş olabilir.</li>\n</ul>\n<h2>Sunak</h2>\n<ul>\n<li>İmparatorluk'a ait değil. Daha eski veya yabancı bir inanca ait olabilir (<a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Tanrılar</a> içinde Geron, Fraza, Ejder panteonları). Kanıt yok.</li>\n</ul>\n<h2>Babanın izi</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> ve <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> aynı akademiden; <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> bir şey biliyor olabilir.</li>\n</ul>\n</div>",
-   "text": ""
-  },
-  "20.12 - Session 0 (AI)": {
-   "title": "Derlenmiş kayıt: Session 0",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Derlenmiş kayıt: Session 0</h1><p class=\"label\">Ek.14, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><h2>Session Özeti: <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'ten <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'ya</h2>\n<p><strong>Tarih:</strong> ZS 315, Sonbahar (Pazar sabahı) | <strong>Başlangıç Konumu:</strong> <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a> (<a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>'nin güneyi) | <strong>Bitiş Konumu:</strong> <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> – <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a> (Taş Mahzen) | <strong>Grup:</strong> <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>\n<blockquote>\n<p><em>Not:</em> Tüm notlar <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'ın el yazısı defterinde <strong>&quot;Session 0&quot;</strong> başlığı altında tutulmuştur. Karakterlerin notlarında geçen yazım ve lakap farkları (ör. <em>Garen/Garren</em>, <em>Roven/Rowan</em>, <em>Haral-Harn/Harl</em>, <em>Obin-Tolin/Ovin</em> ve <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> için <em>Sowen/Egemen Yorum</em> ifadelerini kullanması) metin içinde tek bir standart link altında birleştirilmiştir.</p>\n</blockquote>\n<h2>1. Birleşik Session Transkripti</h2>\n<h3>1.1. Pazar Meydanı ve Kontrolden Çıkan Atlar</h3>\n<p>Macera, <a class=\"wl\" href=\"#/Ak%C5%9Felale\">Akşelale</a>'nin güneyinde yer alan, askeri meselelerden çok gündelik işlerin ve tarımın konuşulduğu barışçıl bir yerleşim olan <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'in pazarında, bir sonbahar pazar sabahında başlar. Pazarda aniden kontrolden çıkan atlar kalabalığın üzerine doğru hücum eder. Kargaşa sırasında <a class=\"wl\" href=\"#/Lucian\">Lucian</a> atları durdururken, <a class=\"wl\" href=\"#/Kaine\">Kaine</a> küçük bir çocuğu tehlikeden kurtarır. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ve <a class=\"wl\" href=\"#/Lucian\">Lucian</a> bu olayda birini kurtarmayı başarır. Ancak atların sürücüsü ve <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in tanıdığı yük taşıyıcı tüccar <a class=\"wl\" href=\"#/Edgar\">Edgar</a> yere düşüp başını çarparak bayılır.</p>\n<p>Olayın ardından <a class=\"wl\" href=\"#/Robert\">Robert</a> adında bir muhafız, yardımlarından dolayı <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ve <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'ı kasabadaki bir hana davet ederek kendi adını verip istedikleri kadar içebileceklerini söyler. Bu bedava yeme-içme teklifi <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı fazlasıyla mutlu eder.</p>\n<h3>1.2. <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a> ve Grubun Bir Araya Gelmesi</h3>\n<p>Bu sırada pazar çevresinde olanlardan haberdar olan <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> (&quot;the Raven&quot;, 35 yaşında ve 12 yıldır <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'te yaşayan biri), <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın cebinden 1 altın araklar. Peşini bırakmayan <a class=\"wl\" href=\"#/Kaine\">Kaine</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e bilgi (ve <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in notlarındaki ifadeyle şehir çapında bir arama hizmeti) karşılığında 10 bronz verir. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a> ile birlikte ilk olarak <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'la karşılaşır ve ardından hepsi birlikte <a class=\"wl\" href=\"#/Garren\">Garren</a>'in işlettiği, kayıkçıların, hamalların ve liman çalışanlarının takıldığı kasabanın en ucuz hanı olan <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'na gider. (Handaki müdavimler arasında sarhoş ayyaş <a class=\"wl\" href=\"#/Salimon\">Salimon</a> da bulunmaktadır.)</p>\n<p>Handa boş masa kalmadığı için <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a> ve <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ile <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'ın oturduğu masaya yerleştirilir. Beş yabancı böylece ilk kez aynı masada buluşmuş olur; ancak <a class=\"wl\" href=\"#/Lucian\">Lucian</a> bu durumu hiç sevmediği bir emrivaki olarak görür. Bu buluşma sırasında <a class=\"wl\" href=\"#/Kaine\">Kaine</a>, notlarında <em>&quot;<a class=\"wl\" href=\"#/Ferdi\">Ferdi</a>&quot;</em> olarak kaydettiği kişiyle (büyük olasılıkla akademisyen <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'la ya da henüz başka kayıtlarda doğrulanmamış ayrı bir karakterle) bir kitap muhabbeti eder; konuşmada geçen <em>&quot;16. cilt, 26. sayfa: arkadaşlarının başına bir şey gelirse bağır&quot;</em> bilgisini <a class=\"wl\" href=\"#/Kaine\">Kaine</a> kâğıt kalem çıkarıp not alır.</p>\n<h3>1.3. <a class=\"wl\" href=\"#/Elias\">Elias</a>'ın Haberi ve <a class=\"wl\" href=\"#/Samuel\">Samuel</a>'in Görevi</h3>\n<p>Grup handayken, pazarda bulunan marangoz çırağı çocuk <a class=\"wl\" href=\"#/Elias\">Elias</a> çamur içinde içeri dalar. <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> yönünden üstü başı perişan bir adamın geldiğini, <em>&quot;Ormanda bir şey var, birileri sürekli takip ediyor&quot;</em> diyerek arkasına bakıp durduğunu ve <em>&quot;kavga gibi bir şey ama kavga değil, yardıma ihtiyacı var&quot;</em> şeklinde yardım çığlığı gibi bir hâlde olduğunu anlatır. Ardından muhafız başı <a class=\"wl\" href=\"#/Darius\">Darius</a> ve adamları gelerek o perişan adamı götürmüştür.</p>\n<p>Kısa süre sonra orman idaresinden sorumlu korucu yetkili <a class=\"wl\" href=\"#/Samuel\">Samuel</a> hana gelerek <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e ulaşır. <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> civarında oduncuların kaybolmaya başladığını ve bunu araştırmak üzere gönderdiği <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in kardeşi <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın çoktan dönmesi gerekirken hâlâ haber alınamadığını söyler. (<a class=\"wl\" href=\"#/Samuel\">Samuel</a>, <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'a giderken <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçmemesini tembihlemiştir.) Ekibin yanına yolu bulması için orman korucusu <a class=\"wl\" href=\"#/Rowan\">Rowan</a> atanır ve grup <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'ya doğru yola çıkar.</p>\n<h3>1.4. <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>, Ayı Kapanı ve Oduncular <a class=\"wl\" href=\"#/Harl\">Harl</a> ile <a class=\"wl\" href=\"#/Ovin\">Ovin</a></h3>\n<p>Grup <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'daki terk edilmiş görünümlü fakat aslında taze kullanılmış olduğu anlaşılan <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a> / <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a> açıklığına ulaştığında kuş seslerinin tamamen kesildiğini fark eder. Etrafta devrilmiş bir el arabası, ağaçta bir ok ve kırık bir fener vardır.</p>\n<p>Ana rotadan ayrılan ekip (ana rotada 3 kişinin ilerlediği görülmektedir) ormanın derinliklerindeki bir kamp alanına doğru giderken meşale söner ve <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> bir ayı kapanına basarak yaralanır. Ekip <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'i iyileştirip yeni bir meşale yaktıktan hemen sonra çalılardan iki okçu çıkıp kim olduklarını sorar. Çevreden hışırtı sesleri gelmektedir. Grup, <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in kardeşini aradığını söyleyince bu ikilinin <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>lu oduncular <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a> olduğu anlaşılır. (<a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın gözlemine göre öndeki ok atmayı gerçekten bilmektedir; arkadaki ise yalnızca korkutmak için yay tutmaktadır.)</p>\n<p><a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a> şu bilgileri paylaşır:</p>\n<ul>\n<li>\n<p>Bulundukları kamp aslında kendilerine aittir ve üç oduncu arkadaşları birkaç gündür kayıptır. Yaklaşık bir saat önce başka birileri de kampı karıştırmış ve demire vuruluyormuş gibi bir ses duyulmuştur.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın adını duyunca onu hatırladıklarını; ormana giren gencin aslında yalnız olmadığını ve kuzeye giden patikaya doğru ilerlediklerini söyleyip o yönü gösterirler.</p>\n</li>\n<li>\n<p>Dün ağaçların arasında insan gibi görünen ama çok daha uzun, zayıf, kambur, koyu renkli yırtık kıyafetler giyen, yüzü solgun, gözleri ışığı yansıtan ve bacağını sürüyerek ilerleyen bir yaratık görmüşlerdir. Yaratık onlara bir süre baktıktan sonra fark edildiğini anlayıp ağacın arkasına saklanmış ve karnından/aşağıdan gelen insan benzeri tuhaf sesler çıkarmıştır. İkili, duydukları ve gördükleri şeyin insan olmadığına emindir.</p>\n</li>\n</ul>\n<p>Bu tarif üzerine <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a> geçmişine sahip <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, ormanda kaybolan insanların arkalarında tuhaf silüetler bıraktığına dair okuduğu bilgiyi grupla paylaşır.</p>\n<h3>1.5. İz Takibi ve Ölü Oduncu</h3>\n<p>Grup kuzey patikasında ilerlerken yerde bir sürüklenme izi ve bu izi takip eden, en fazla bir saatlik yeni ayak izleri bulur. Ayrıca <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın bilekliği bulunur; taban izleri <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in kardeşinin izleriyle eşleşmektedir ve yaratıkla <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın gün farkıyla aynı yöne gittiği anlaşılır.</p>\n<p>Yol ikiye ayrıldığında grup sol kola sapar. Dallar artık meşale ışığını kesecek kadar sıklaşmıştır. Birkaç dakika sonra <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a> ekibi durdurur; ilerideki açıklıkta yine kumaş ve deri parçaları görünür ve bir tahtaya üç kez ritmik vuruluyormuş gibi, giderek yakınlaşıyormuş hissi veren bir ses duyulur.</p>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> sessizce kaynağa yaklaştığında, bir çukurun içinde devrilmiş bir oduncu arabası bulur; fırlamış tekerleğin rüzgârla vurması o üçlü sesi çıkarmaktadır. Ancak arabanın altında kolu sıkışmış bir insan bedeni yatmaktadır. Yaklaşan <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a>'in gözleri dolar; ölen kişi, üç gündür kayıp olan üç arkadaşlarından biridir. Ekip arabayı kaldırıp cesedi çevirdiğinde göğüs kafesiyle karnı arasındaki bölgenin pençeli fakat hayvan olmayan bir şey tarafından, içeriden bir şey almak istercesine parçalanmış olduğunu tespit eder (<a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in <em>Natural 20</em> inceleme zarı). Cesedin üzerinden bir deri kese ve göğsüne/üzerine aceleyle yazılmış katlı bir kâğıt çıkar:</p>\n<blockquote>\n<p><em>&quot;Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum.&quot;</em></p>\n</blockquote>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'ın yaptığı tarih/bilgi kontrolü (<em>History Check</em>), bu olayın arkasında düşük ihtimalle dünya dışı bir varlık (<em>aberration/abomination</em>), yüksek ihtimalle ise bedenleri kullanarak hareket eden bir <em>undead</em> (hortlak) olabileceğine işaret eder.</p>\n<h3>1.6. <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a> Altındaki Taş Mahzen ve Session Sonu</h3>\n<p>Ekip sonunda <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'na döner ve eski kesim binasının yanındaki taş mahzen kapısından (mezbahayı andıran korkutucu yeraltı girişinden) içeri girer. İçerideki yaratık yaklaşık 2.10 boyunda (kambur duruşuyla 1.80 görünen), kurumuş ve soluk derili, yüz hatları dağılmış, ağzı normalden çok daha geniş korkunç bir varlıktır.</p>\n<p>Yaratık önce <em>&quot;Gidin, gidin!&quot;</em> diyerek grubu uzaklaştırmaya çalışır; ardından başını eğip onları tanımaya çalışır gibi bakar ve göğsünden/karnından gelen bir sesle birkaç kez <strong><em>&quot;Soren!&quot;</em></strong> diye bağırır.</p>\n<ul>\n<li><em>Notlardaki son an farkı:</em> <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ve <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in notlarında yaratığın gruba doğru bir adım atarak <strong><em>&quot;Soren&quot;</em></strong> diye seslenmesinin gerilimli bir anda bölümü kestiği yazarken; <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in notlarında bu bağırışların ardından yaratığın sislerin içine kaybolduğu belirtilmektedir.</li>\n</ul>\n<h2>2. Karakterlerin Kişisel Bakış Açıları</h2>\n<h3><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> (&quot;the Raven&quot;)</h3>\n<ul>\n<li>\n<p><strong>Kişisel Arka Plan ve Şehir Bağlantısı:</strong> 35 yaşındadır ve 12 yıldır <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'tedir. Tüccar <a class=\"wl\" href=\"#/Edgar\">Edgar</a>'ı ve han sahibi <a class=\"wl\" href=\"#/Garren\">Garren</a>'i tanır; <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'nın en ucuz liman/hamal hanı olduğunu bilir.</p>\n</li>\n<li>\n<p><strong>Ekonomi ve Takım İzlenimi:</strong> <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'e 1 altınlık <em>&quot;şehir çapında arama hizmeti&quot;</em> sunduğunu not etmiştir. Handaki diğer kişiler hakkında kısa ilk izlenimleri <em>&quot;bard bir şey mezunu&quot;</em> ve <em>&quot;dandik sarraf – metalürji uzmanı&quot;</em> şeklindedir.</p>\n</li>\n<li>\n<p><strong>Kardeşi <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'a Dair İpuçları:</strong> <a class=\"wl\" href=\"#/Samuel\">Samuel</a>'in <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'a <em>&quot;kesim alanını geçme&quot;</em> uyarısını özellikle kaydetmiştir. Kardeşinin bilekliğini ve ayak izlerini bulmak, ardından yaratığın kendi adını haykırması onun için en büyük kişisel kırılma noktasıdır.</p>\n</li>\n<li>\n<p><strong>Taktik / Fiziksel Detaylar:</strong> Ana rotadan ayrıldıklarını (ana rotada 3 kişinin devam ettiğini) kaydetmiş, kampta ayı kapanına kapılmış ve ceset üzerindeki kritik <em>Natural 20</em> incelemesiyle saldırganın <em>&quot;bir şey almak için pençe kullanmış, hayvan olmayan&quot;</em> bir varlık olduğunu çözmüştür.</p>\n</li>\n</ul>\n<h3><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a></h3>\n<ul>\n<li>\n<p><strong>Kasaba ve Ödül Motivasyonu:</strong> <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'i barışçıl bir tarım yerleşimi olarak görmüş; muhafız <a class=\"wl\" href=\"#/Robert\">Robert</a>'ın <em>&quot;istediğiniz kadar içebilirsiniz&quot;</em> teklifinden büyük memnuniyet duymuştur.</p>\n</li>\n<li>\n<p><strong>Soyulma ve Tanışma:</strong> <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in kendisinden 1 altın çaldığını açıkça fark edip notlarına düşmüştür. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'den 10 bronz koparıp onu atlatamadığını da gözlemlemiştir.</p>\n</li>\n<li>\n<p><strong>Pragmatik Sahada Gözlemler:</strong></p>\n<ul>\n<li>\n<p><a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a>'den öndekinin gerçekten ok atmayı bildiğini, arkadakinin ise yalnızca göz korkutmak için yay tuttuğunu fark etmiştir.</p>\n</li>\n<li>\n<p>Tahtaya üç kez vurma sesinin sırrını (devrilmiş oduncu arabasının rüzgârla savrulan fırlamış tekerleği) detaylı kaydetmiştir.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in ayı kapanından iyileştirilerek çıkarıldığını, mahzen kapısının giriş yapısını ve yaratığın tavrını (<em>Fiddlesticks gibi önce &quot;gidin gidin&quot;, sonra başı eğik inceleyip adım atma</em>) en eksiksiz biçimde aktaran kişidir.</p>\n</li>\n</ul>\n</li>\n</ul>\n<h3><a class=\"wl\" href=\"#/Kaine\">Kaine</a></h3>\n<ul>\n<li>\n<p><strong>Düşmanlık / İsim Hafızası:</strong> <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e karşı çok öfkeli bir üslup kullanır (<em>&quot;piçin oğlu yavşak Egemen Yorum parayı çalıyor&quot;</em>) ve gruptaki isimlerin neredeyse tamamını yanlış yazar (<em>Sowen/Egemen</em> → <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <em>Rowen</em> → <a class=\"wl\" href=\"#/Rowan\">Rowan</a>, <em>Harn ve Tolin</em> → <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a>).</p>\n</li>\n<li>\n<p><strong>Kişisel Not ve Kitap Muhabbeti:</strong> Notlarında <em>&quot;<a class=\"wl\" href=\"#/Ferdi\">Ferdi</a>&quot;</em> olarak kaydettiği kişiyle arasında geçen <em>&quot;16. cilt, 26. sayfa: arkadaşlarının başına bir şey gelirse bağır&quot;</em> konuşmasını özellikle kâğıt kalem alıp yazması, onun için önemli bir kişisel kural ya da şaka/taktik olduğunu gösterir.</p>\n</li>\n<li>\n<p><strong>Duygusal / Tehlike Algısı:</strong> <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> tuzağa yakalanıp kardeşinin bilekliğini bulduğunda üzüldüğünü fark etmiştir. Ölü oduncu, bulunan not, mahzen/mezbaha ve <em>&quot;Soren&quot;</em> seslenişi için art arda <strong>&quot;sıkıntı&quot;</strong> ve <strong>&quot;tatsız&quot;</strong> yorumlarını düşmüştür.</p>\n</li>\n</ul>\n<h3><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a></h3>\n<ul>\n<li>\n<p><strong>Kibirli İlk İzlenimler:</strong> İlk etapta gruptaki kimseye ısınamamış, herkesi ağır biçimde küçümsemiştir:</p>\n<ul>\n<li>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a>: <em>&quot;Dümdüz cahil bir köpek&quot;</em></p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>: <em>&quot;Aptal bir barbar&quot;</em></p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Lucian\">Lucian</a>: <em>&quot;Süzme salak bir bard&quot;</em></p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>: <em>&quot;Paragöz ve dolandırıcı olabilir&quot;</em></p>\n</li>\n<li>\n<p>Grubun tamamının okuma yazma bilmesini şaşırtıcı (<em>&quot;garip&quot;</em>) bulmuştur.</p>\n</li>\n</ul>\n</li>\n<li>\n<p><strong>Fikir Değişimi:</strong> Macera ilerledikçe <a class=\"wl\" href=\"#/Kaine\">Kaine</a> arkasını kolladığı için onun <em>&quot;çok da işe yaramaz olmayabileceğini&quot;</em>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in ise <em>&quot;aklı başında olabileceğini&quot;</em> düşünmeye başlamıştır.</p>\n</li>\n<li>\n<p><strong>Akademik / Doğaüstü Şüpheler:</strong> Ölü oduncunun bedenini ve notunu incelediğinde, yaratığın <em>undead</em> ya da <em>abomination</em> olabileceği hipotezini öncelikli notu olarak saklamıştır.</p>\n</li>\n</ul>\n<h3><a class=\"wl\" href=\"#/Lucian\">Lucian</a></h3>\n<ul>\n<li>\n<p><strong>Pazar ve Han Değerlendirmesi:</strong> El yazısıyla <em>&quot;Session 0&quot;</em> başlığını attığı (sağ üstüne sinsi bir gülücük çizdiği) notlarında, pazarda <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'la birini kurtardıklarını ve <a class=\"wl\" href=\"#/Robert\">Robert</a>'ın bedava yeme-içme davetiyle <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'na gittiklerini, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın buna çok sevindiğini belirtmiştir.</p>\n</li>\n<li>\n<p><strong>Gruptaki Üç Yabancıya Bakışı:</strong> Diğer üçlünün masalarına gelip oturmasını <em>&quot;Emrivaki – hiç sevmem&quot;</em> diyerek tepkiyle karşılamış ve her biri için keskin (ve alaycı) ilk yargılar düşmüştür:</p>\n<ul>\n<li>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a>: <em>&quot;İyi çocuk gibi biraz saf → Kesin safoğlu saf&quot;</em></p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>: <em>&quot;Tam yavşak sevdim ama → Tam kalpazan&quot;</em></p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>: <em>&quot;Soylu (yersen), Archon'lu piç / it&quot;</em></p>\n</li>\n</ul>\n</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>",
-   "text": ""
-  },
-  "24.12 - Session 1 (AI)": {
-   "title": "Derlenmiş kayıt: Session 1",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Derlenmiş kayıt: Session 1</h1><p class=\"label\">Ek.15, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><h2>Session Özeti: <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> Tünelindeki Savaş ve <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a></h2>\n<p><strong>Tarih:</strong> ZS 315, Sonbahar (Pazar akşamı) | <strong>Başlangıç Konumu:</strong> <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a> açıklarındaki <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Karakoru Kerestehanesi</a> – Tünel | <strong>Bitiş Konumu:</strong> <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Karakoru Kerestehanesi</a> – <a class=\"wl\" href=\"#/Sunak\">Sunak</a> ve <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a> | <strong>Grup:</strong> <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>\n<blockquote>\n<p><em>Not:</em> Bu metin yalnızca <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in aldığı session notları üzerinden, önceki session notlarıyla uyumlu <strong>Obsidian link yapısıyla</strong> düzenlenmiştir. Yazım kısaltmaları ve küçük not hataları (ör. <em>pedig.</em> → <em>Prestidigitation</em>, <em>mızrağına rksanını</em> → <em>mızrağın arkasını</em>, <em>Rowen</em> → <a class=\"wl\" href=\"#/Rowan\">Rowan</a>) bağlama göre netleştirilmiştir.</p>\n</blockquote>\n<h2>1. Session Transkripti</h2>\n<h3>1.1. Tünelde Savaş ve &quot;Sessizlik&quot; Çığlığı</h3>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in adını haykıran yaratık, <a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Karakoru Kerestehanesi</a> tünelinde <a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ın üzerine atlayarak onu parçalayıp öldürür. Ardından <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e dönüp onu tanıdığını belli eder, <em>&quot;Seni hatırlıyorum&quot;</em> der ve karnında dişli bir ağız belirir. Karın bölgesinden yükselen <em>&quot;Sessizlik!&quot;</em> çığlığı gruba psişik hasar (<em>psychic damage</em>, <em>CON saving throw</em>) verir.</p>\n<p>Çatışma sırasında <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, ekip arkadaşlarının tavırlarını fark eder: <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> çatışmadan kaçmış, <a class=\"wl\" href=\"#/Kaine\">Kaine</a> dost ateşi (<em>friendly fire</em>) açmış, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ise ön safta cesurca savaşmıştır. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <em>Mage Hand</em> büyüsünü el çabukluğuymuş (<em>Sleight of Hand</em>) gibi göstererek bir ipi yaratığın ayağına dolar ve <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'e ipi bağlaması için yalvarır. Yaratık ağır yaralanıp <em>bloodied</em> duruma gelince <strong><em>&quot;Henüz değil, KAPI!!!&quot;</em></strong> diye bağırır. <a class=\"wl\" href=\"#/Kaine\">Kaine</a> tüm gücüyle ipi bağlar ve yaratığa bayıltma amaçlı saldırır; <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> bu hareketi fark edip oldukça takdir eder.</p>\n<h3>1.2. Solucan/Sülük Saldırısı ve Zihin Kontrolü</h3>\n<p>Çatışma esnasında ve hemen sonrasında ortaya çıkan dişli yaratıklar (solucan/sülük benzeri parazitler) yeni bir tehlike yaratır:</p>\n<ul>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> <em>Mage Hand</em> ile incelemeye çalışsa da paraziti çıkaramaz; <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> kendisi çıkardığında <em>CON saving throw</em> zarında başarılı olur.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a> ateş yumruğuyla tüneli aydınlatır ve kısa tünelin sonunda aşağıya doğru inen bir çukur fark eder.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın bacağında kalan yaratık ona yeniden <em>CON save</em> attırırken, eline aldığı diğeri tekrar ısırmaya çalışır ama başaramaz.</p>\n</li>\n<li>\n<p>Ortalık sakinleşince <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, yaratıkları incelemek için <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'a yaklaşır. Doğal solucan olmadıklarını anlasa da ilgili dersi hatırlamadığını fark eder ve pek işe yaramayan şu tespiti yapar:</p>\n<blockquote>\n<p><em>&quot;Solucanların dişi olmaz, bunlar solucan değil.&quot;</em> — <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> JFK, Z.S. 315</p>\n</blockquote>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> yaratıklardan birini öldürür; <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'ın elindekinin ağzını kapatmak için <em>Mage Hand</em> kullanır (<em>Sleight of Hand</em> 11). Ardından bir yağ lambasının cam kapağını açıp <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'a yaratığı içine koymasını bağırır.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a> gelip <em>&quot;Sülük bu&quot;</em> diyerek kendi fenerini çıkarıp yaratığı içine koymaya çalışır, ancak <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> elindeki yaratığı bırakmaz.</p>\n</li>\n<li>\n<p>Parazit <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın damarlarını ısırıp delme hasarı (<em>piercing damage</em>) verir. Önce kritik başarısız <em>CON save</em>, ardından başarısız <em>Wisdom save</em> atan <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın zihninde şu ses yankılanır: <strong><em>&quot;Buradan kimsenin geçmesine izin verme, kapıyı koru.&quot;</em></strong> Ardından 10 zehir hasarı (<em>poison damage</em>) alarak <strong>1 HP</strong>'ye düşer.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, sülüğe <em>Shocking Grasp</em> büyüsüyle vurmayı dener fakat ıskalar.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Lucian\">Lucian</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı tokatlayıp kendine gelmesi için yalvarır; ardından <em>rapier</em>'inin kabzasıyla sülüğü ezerek öldürür ve <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı hafifçe tokatlamaya devam eder. <strong>Çatışma böylece sona erer.</strong></p>\n</li>\n</ul>\n<h3>1.3. Çatışma Sonrası, Beden İncelemesi ve Uyanış</h3>\n<p>Savaşın hemen ardından zehirlenmiş hâldeki <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>, hâlâ kendisini tokatlayan <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'ın üzerine içtiği tüm biraları kusar. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, sendeleyen <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın kalkmasına yardım edip onu baygın yaratıktan uzak kutuların yanına götürür, kutuların üstündeki toz ve çivileri temizleyerek oturtur.</p>\n<p>Bu sırada:</p>\n<ul>\n<li>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, ölen <a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ın cesedinden bir <em>shortbow</em>, biraz para ve bir ip bulur. İpi <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e vererek <em>&quot;Muhtemelen benden daha iyisinizdir&quot;</em> der.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, abartılı ve havalı bir yürüyüşün (<em>ultra aurafarm walk</em>) ardından elini göğsüne koyarak durur (<em>&quot;Alet&quot;</em> metal müzik grubu referansıyla) ve yüksek bir <em>Sleight of Hand</em> zarıyla <em>Mage Hand</em> kullanarak yaratığı/kardeşi sandığı bedeni çok düzgün biçimde bağlar.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Lucian\">Lucian</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın ayağına kirli çoraplarını sarar. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> çantasından tıbbi kit (<em>medical kit</em>) çıkarıp sinirli bir biçimde <em>&quot;Sizde bundan yok mu?&quot;</em> diye sorar, çorapları çıkarıp fırlatır. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> da parmak uçlarına basıp koltuğunun altında çorapları kaparak peşinden koşar.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> bağlı bedeni inceler (<em>Investigation</em>): Yarım elf (<em>half-elf</em>) değil, oduncu kıyafetli bir insandır ve üzerinde <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a> nişanı vardır. Derisi soluktur; göğüs kafesinin içinde kara dokular bulunmasına rağmen canlı dokular da varlığını sürdürmektedir. Göğüs yaralarının altında damarları andıran koyu, paralel çizgiler görülür.</p>\n</li>\n</ul>\n<p>Ekibin bedeni uyandırıp <em>Zone of Truth</em> kullanma isteğini umursamayan <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, tünel girişindeki yağ lambasıyla içeriye bakar. Ancak <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> baygın bedeni canlandırmaya çalışır; yaratık uyanır ve <em>initiative</em> sırasına göre devam edilir. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> mızrağının arkasını uyanan yaratığa doğrultup <em>&quot;Selam, beni duyabiliyor musun?&quot;</em> diye sorar. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> yaklaşıp <em>Zone of Truth</em> büyüsü yapar; <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> ise <em>&quot;Bence yapmayalım&quot;</em> diyerek karşı çıkar.</p>\n<h3>1.4. Çukurdaki İzler, Kontrol Kaybı ve Ölüm Eşiğinde Müdahale</h3>\n<p>Tünelin ucundaki çukura bakan <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, kardeşi <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın oklarını ve pelerinini (<em>cloak</em>) görünce paniğe kapılır; inceleme bile yapamadan dehşet içinde <strong><em>&quot;Logan usta, gelin buraya!&quot;</em></strong> diye bağırır.</p>\n<p>Tam bu anda zihninde <em>&quot;Kardeşini öldürecekler&quot;</em> sesini duyan <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> kontrolünü kaybeder. Bir eliyle göğsündeki kolyesini tutarken diğer eliyle kılıcını çeker, boş gözlerle <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'a yaklaşıp kılıcını savurur. Bağlı olmasına rağmen göğsünden tekrar bağıran yaratık psişik hasar verir; ölüm zarları (<em>Death Save</em>) devreye girer (<strong><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>: 1, <a class=\"wl\" href=\"#/Lucian\">Lucian</a>: 0</strong>).</p>\n<p>Ortalık hızla kaosa sürüklenir:</p>\n<ul>\n<li>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, psişik hasar almaktan tiksinerek <em>Dissonant Whispers</em> büyüsü yapar.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Lucian\">Lucian</a> bir ölüm zarı başarısızlığına (<strong>-1</strong>) düşer.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> <em>Dash</em> atarak <em>Medicine</em> dener ancak <strong>1–1</strong> atması sonucu eli yaraya girer; <strong>+1 başarısız death save</strong> eklenir ve yere düşer.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Kaine\">Kaine</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı stabilize eder.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, elindeki <em>Healer's Kit</em> ile avantajlı <em>Medicine</em> denemesinde başarısız olur ve <a class=\"wl\" href=\"#/Lucian\">Lucian</a> <strong>-2 death save</strong> ile ölümün kıyısında kalır. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> bu sahnede bolca ağlayıp yalvarır.</p>\n</li>\n</ul>\n<h3>1.5. İki Beden, <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>, <a class=\"wl\" href=\"#/Sunak\">Sunak</a> ve <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a></h3>\n<p>Grup hep birlikte içeri ilerlediğinde iki bedenle karşılaşır: biri ölü, diğeri hâlâ nefes almaktadır. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> incelediğinde bunların <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> değil, sıradan oduncular olduğu anlaşılır.</p>\n<ul>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> ölü bedeni inceler (<em>Natural 1</em>): paslanmış bir çakı ve <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru</a> nişanı bulur.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Lucian\">Lucian</a> ölünün ceplerini arar: az miktarda para ile kötü yazılmış, kesik kesik, kirli ve nemli bir not bulur.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> notu <em>Prestidigitation</em> (<em>&quot;pedig.&quot;</em>) büyüsüyle temizleyip okunur hâle getirir:</p>\n<blockquote>\n<p><em>&quot;Aşağıdan sesler geliyor.&quot;</em></p>\n</blockquote>\n</li>\n<li>\n<p>Yerdeki hayatta olan adam konuşur: <em>&quot;Önce anlamadık, sonra yardım istediler. Ben de annemin sesini duydum. Kapıyı açmamamızı söylediler ama bence de açmamalıyız, gitmeyin oraya.&quot;</em></p>\n</li>\n</ul>\n<p>Ardından avantajlı duvar araması (taş görüntüsü) ve <em>Arcana</em> kontrolüyle duvarın aslında bir <strong><a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a></strong> olduğu anlaşılır. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'la şakalaşarak kolunu duvarın içinden yukarı aşağı sallar. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> başını illüzyonun içine sokup <em>&quot;Buraya gelin&quot;</em> diye seslenir. Hayatta olan adam son uyarısını yapıp <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'a paslı bir anahtar verir. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> içeridekini bildirir: <em>&quot;Burada bir <a class=\"wl\" href=\"#/Sunak\">sunak</a> ve bir <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">kapı</a> var.&quot;</em></p>\n<p>Bu sırada <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <em>Mage Hand</em> ve gizli bir <em>Message</em> büyüsüyle <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'a <em>&quot;Aramızda kalır umarım&quot;</em> diye fısıldar. <em>(Önceki session'da <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in mor bir parıltı görmüş olduğu da notlara düşülür.)</em></p>\n<p>Gıcırdamalar üzerine <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> engel olmaya çalışsa da <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> kapıyı inceler (<em>Investigation</em> 16). <a class=\"wl\" href=\"#/Kaine\">Kaine</a> ise canlı adamı dışarı çıkarıp <em>&quot;Bizi burada bekle&quot;</em> der, ona su matarası verir ve ölüyü iple bağlar.</p>\n<p>Ekibin tespitlerine göre:</p>\n<ul>\n<li>\n<p>Kapıda <strong>anahtar deliği yoktur</strong>.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Sunak\">Sunak</a>, kapıya ait değildir; büyülüdür fakat anlamlandırılamaz. Bilinen <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a> mimarisinden farklıdır ve üzerinde bilinen <a class=\"wl\" href=\"#/%C4%B0mparatorluk\">İmparatorluk</a> tanrılarına ait sembol bulunmaz.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> <em>Mage Hand</em> ile kapıyı açmaya çalışınca toz dökülür ve bunu herkes görür.</p>\n</li>\n<li>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'a <em>&quot;Niye bize saldırdınız?&quot;</em> diye sorar; <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> hiçbir şey hatırlamaz ve <em>&quot;Ne saldırması?&quot;</em> yanıtını verir.</p>\n</li>\n</ul>\n<h3>1.6. Sunağın Aktifleştirilmesi ve Session Sonu</h3>\n<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>, <em>&quot;Merak ediyorum&quot;</em> diyerek <a class=\"wl\" href=\"#/Sunak\">sunağa</a> bir sikke yerleştirir. Bunun üzerine halkalar önce yavaşça, ardından hızlanarak kül rengi zeminden <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">kapıya</a> doğru ilerler. Yer sarsılır ve kapının altındaki zeminde <strong>üç daire</strong> belirir: ilk daire döner, ardından ikincisi döner, üçüncüsü ise hareketsiz kalır.</p>\n<p>Tam her şey durduğunda kapının arkasından <strong>üç darbe</strong> yankılanır. İçeriden yaşlı, insani bir ses duyulur:</p>\n<blockquote>\n<p><em>&quot;Nihayet birileri hatırladı.&quot;</em></p>\n</blockquote>\n<p>Hemen ardından daha yakından başka bir ses gelir:</p>\n<blockquote>\n<p><em>&quot;Ama neden... onu geri getirdiniz?&quot;</em></p>\n</blockquote>\n<p>Son daire de döner ve <a class=\"wl\" href=\"#/Sunak\">sunağın</a> altı çatlamaya başlar. Grubun gördüğü son şey, karanlığın içinde beliren <strong>iki gözdür</strong>. Kapının ardında ne olduğunu bilmemektedirler; ancak birinin onları beklediği kesindir.</p>\n<h2>2. Karakter Bakış Açısı ve Öne Çıkan Detaylar</h2>\n<h3><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> (&quot;the Raven&quot;)</h3>\n<ul>\n<li>\n<p><strong>Kardeşi <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> ve Duygusal Çöküş:</strong> Başta yaratığın <em>&quot;Seni hatırlıyorum&quot;</em> demesi ve onu <em>&quot;undead / kardeş&quot;</em> ikilemiyle bağlaması sarsıcı olmuş; ardından çukurda <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın oklarıyla pelerinini görünce inceleyemeyecek kadar paniklemiştir. Ekibin ölüm eşiğine geldiği anda (ve başarısız <strong>1–1</strong> <em>Medicine</em> denemesi sonrası) bolca ağlayıp yalvarmıştır. Sonradan bulunan iki bedenin kardeşi olmadığı netleşmiştir.</p>\n</li>\n<li>\n<p><strong>Gizli Büyüler ve İnce İşçilik:</strong> <em>Mage Hand</em>'i el çabukluğu gibi sunarak yaratığın ayağına ip dolaması, sülüğün ağzını <em>Mage Hand</em> ile kapatması (<em>Sleight of Hand</em> 11), özenli bağlama (<em>ultra aurafarm walk</em> eşliğinde), <em>Message</em> ile <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'a <em>&quot;Aramızda kalır umarım&quot;</em> demesi ve kapıyı herkesin gözü önünde <em>Mage Hand</em>'le yoklayıp toz dökmesi büyü kullanımındaki gizlilik/ifşa gerilimini vurgular.</p>\n</li>\n<li>\n<p><strong>Ekip Hakkındaki Farkındalık ve Takdir:</strong> Savaşta <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'ın kaçtığını, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in <em>friendly fire</em> açtığını ama sonra canını dişine takıp bayıltma amaçlı saldırarak ipi bağladığını fark edip <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'i çok takdir etmiştir. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın ön saftaki cesaretine karşılık onu zehirlendikten sonra temiz kutulara oturtarak kollamıştır.</p>\n</li>\n<li>\n<p><strong>Gözardı Edilen Uyarılar ve Riskler:</strong> Ekibin yaratığı canlandırıp <em>Zone of Truth</em> yapma fikrini kaale almamış; <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın engelleme çabasına rağmen gıcırtılı <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">kapıyı</a> (<em>Investigation</em> 16) incelemeye devam etmiştir.</p>\n</li>\n</ul>\n<h3><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in Notlarındaki Diğer Karakter Gözlemleri</h3>\n<ul>\n<li>\n<p><strong><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>:</strong> Ön safta cesurca savaşmış, bacağındaki yaratığı kendi çekip çıkarmış ancak sülük ısırığı ve kafa içindeki <em>&quot;Buradan kimsenin geçmesine izin verme, kapıyı koru&quot;</em> emriyle 1 HP'ye düşüp zehirlendikten sonra <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'ın üstüne kusmuştur. Çorap sargısına tıbbi kitle sinirli tepki vermiştir. İkinci kez <em>&quot;Kardeşini öldürecekler&quot;</em> sesini duyarak kolyesini tutup boş gözlerle <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'a saldırmış, sonrasında bunu hiç hatırlamamıştır.</p>\n</li>\n<li>\n<p><strong><a class=\"wl\" href=\"#/Kaine\">Kaine</a>:</strong> Çatışmada <em>friendly fire</em> yapsa da <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in isteğiyle ipi büyük çabayla bağlayıp bayıltıcı vuruş yapmış; ateş yumruğuyla tüneldeki çukuru ortaya çıkarmıştır. Parazite <em>&quot;Sülük bu&quot;</em> teşhisi koymuş, kritik anda <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı stabilize etmiş ve canlı oduncuyu dışarı çıkarıp su matarası vererek koruma altına almıştır. <em>(Önceki session'da mor parıltı gördüğü notu hatırlatılmıştır.)</em></p>\n</li>\n<li>\n<p><strong><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>:</strong> Çatışma anında kaçmış, sülüklerdeki dersi hatırlamayıp <em>&quot;Solucanların dişi olmaz&quot;</em> demekle yetinmiş ve <em>Shocking Grasp</em>'ı ıskalamıştır. <a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ın ipini <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e bırakmış, baygın yaratığı uyandırmaya çalışmış, <em>Dissonant Whispers</em> atmış ve <em>Healer's Kit</em> ile avantajlı <em>Medicine</em> zarında başarısız olmuştur. Buna karşılık kirli notu <em>Prestidigitation</em> ile temizlemiş, <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>'ndan ilk kafasını sokup sunağı incelemiş ve merakına yenilip sikkeyi koyarak kapıdaki uyanışı tetiklemiştir.</p>\n</li>\n<li>\n<p><strong><a class=\"wl\" href=\"#/Lucian\">Lucian</a>:</strong> Sülüğü <em>rapier</em> kabzasıyla öldürmüş, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı tokatlayarak ayıltmaya çalışırken üzerine kusulmuştur. Kirli çorap sargısı fırlatılınca koltuk altında parmak uçlarında peşinden koşmuştur. Uyanan yaratığa <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'ın itirazına rağmen <em>Zone of Truth</em> atmış, ölü oduncunun cebindeki notu bulmuş ve çatışma devamında <strong>-2 death save</strong>'de ölümün kıyısına kadar gelmiştir.</p>\n</li>\n<li>\n<p><strong><a class=\"wl\" href=\"#/Rowan\">Rowan</a>:</strong> Tüneldeki ilk saldırıda yaratığın üzerine atlamasıyla parçalanarak hayatını kaybetmiş; geride <em>shortbow</em>, bir miktar para ve ip bırakmıştır.</p>\n</li>\n</ul>\n</div><h3>Bu addan söz eden sayfalar</h3><p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar JFK Aldorf Caladorian</a>, <a class=\"wl\" href=\"#/Soren%20Faelor\">Ben: Soren Faelor</a>, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan Bjorn Grimnar</a>, <a class=\"wl\" href=\"#/Lucian\">Lucian</a></p>",
-   "text": ""
-  },
-  "Açık Sorular": {
-   "title": "Açık Sorular",
-   "chapter": "Cebe sıkıştırılanlar",
-   "ribbon": "ek",
-   "html": "<h1>Açık Sorular</h1><p class=\"label\">Ek.16, mühürlü</p><div class=\"sealed\"><div class=\"seal\" aria-hidden=\"true\">K</div><p>Bu sayfa mühürlü.</p><button class=\"btn\" data-break>Mührü kır</button></div><div class=\"opened\" hidden><p class=\"who\">Oyuncu bilgisi. Soren bunu bilmiyor.</p><h2>Hikaye</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a>'a ne oldu?</li>\n<li><a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> nerede, yanındaki kimdi?</li>\n<li><a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Yaratık</a> <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'i nereden tanıyor?</li>\n<li><a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>: geri getirilen &quot;o&quot; kim?</li>\n<li><a class=\"wl\" href=\"#/Darius\">Darius</a>'un götürdüğü adam ne gördü?</li>\n<li>Paslı anahtar neyi açıyor?</li>\n<li><a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in gördüğü mor parıltı neydi?</li>\n</ul>\n<h2>Notlarda netleşmesi gerekenler</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/20.12%20-%20Session%200%20%28AI%29\">Session 0</a> sonunda yaratık sislere karışıyor mu, yoksa sadece seans mı bitiyor?</li>\n<li><a class=\"wl\" href=\"#/24.12%20-%20Session%201%20%28AI%29\">Session 1</a>: <a class=\"wl\" href=\"#/Lucian\">Lucian</a> iki ölüm zarı başarısızlığında kaldıktan sonra nasıl ayağa kalktı?</li>\n<li><a class=\"wl\" href=\"#/24.12%20-%20Session%201%20%28AI%29\">Session 1</a>: &quot;undead/kardeşini bağladı&quot; ifadesinde kimin kardeşi kastediliyor?</li>\n<li>Mor parıltı, Session 0 notlarında geçmiyor.</li>\n<li><a class=\"wl\" href=\"#/Ferdi\">Ferdi</a> kim?</li>\n</ul>\n<h2>Rehber ve karakter dosyaları</h2>\n<ul>\n<li>Rehberde beş eyalet var ama Engizisyon için &quot;her eyalete bir, toplam altı grand master&quot; yazıyor.</li>\n<li><a class=\"wl\" href=\"#/24.12%20-%20Session%201%20%28AI%29\">Session 1</a>'de <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> kılıç çekiyor; arşiv dosyasında silahı büyük balta.</li>\n<li><a class=\"wl\" href=\"#/Blackthorn%20Koleji\">Blackthorn Koleji</a> ve <a class=\"wl\" href=\"#/Yitik%20Ova\">Yitik Ova</a> rehberde yok.</li>\n<li><a class=\"wl\" href=\"#/Lucian\">Lucian</a> 5.5e kurallarıyla yazılmış; masa hangi kural setini kullanıyor?</li>\n</ul>\n<p>Bkz. <a class=\"wl\" href=\"#/Teoriler\">Teoriler</a></p>\n</div>",
-   "text": ""
+  "Sunak ve kapı": {
+   "title": "Sunak ve kapı",
+   "chapter": "VI. Gördüklerim",
+   "ribbon": "gorduklerim",
+   "label": "",
+   "src": "sunak kapıya ait değil.\nbildiğim hiçbir imparatorluk işine benzemiyor. tanrı işareti yok.\n\nkapı: anahtar deliği yok. altında 3 daire.\n\n{daireler}\n\n\"onu geri getirdiniz\"\n^ biri bizi bekliyor. onu biliyoruz."
   }
  },
  "chapters": [
@@ -591,13 +254,14 @@ const DATA={
     "g6",
     "g7",
     "g8",
+    "g9",
     "yeni"
    ]
   },
   {
-   "ribbon": "ben",
+   "ribbon": "biz",
    "num": "II",
-   "name": "II. Ben ve kardeşim",
+   "name": "II. Biz",
    "ids": [
     "Soren Faelor",
     "Yağız",
@@ -605,115 +269,52 @@ const DATA={
    ]
   },
   {
-   "ribbon": "yoldas",
+   "ribbon": "yanimdakiler",
    "num": "III",
-   "name": "III. Yol arkadaşları",
+   "name": "III. Yanımdakiler",
    "ids": [
-    "Logan Bjorn Grimnar",
+    "Logan",
     "Lucian",
     "Kaine",
-    "Balthasar JFK Aldorf Caladorian"
+    "Balthasar"
    ]
   },
   {
-   "ribbon": "yuz",
+   "ribbon": "yuzler",
    "num": "IV",
-   "name": "IV. Tanıdığım yüzler",
+   "name": "IV. Yüzler",
    "ids": [
-    "Darius",
     "Edgar",
-    "Elias",
     "Garren",
-    "Harl",
-    "Ovin",
-    "Robert",
-    "Rowan",
     "Salimon",
-    "Samuel"
+    "Elias",
+    "Darius",
+    "Samuel",
+    "Rowan",
+    "Harl ve Ovin",
+    "Sağ kalan oduncu"
    ]
   },
   {
-   "ribbon": "yer",
+   "ribbon": "yerler",
    "num": "V",
    "name": "V. Yerler",
    "ids": [
-    "harita",
-    "Calinor-dal Nehri",
-    "Da'fat Federasyonu",
-    "Fraza Toprakları",
-    "Gromkar",
     "Gümüşgeçit",
-    "Karakoru",
-    "Kereste Fabrikası",
-    "Kesim Alanı",
     "Nehirsonu Hanı",
-    "Özgür Limanlar",
-    "Uzak Adalar"
+    "Karakoru",
+    "Kesim Alanı",
+    "Tünel"
    ]
   },
   {
-   "ribbon": "sir",
+   "ribbon": "gorduklerim",
    "num": "VI",
-   "name": "VI. Sırlar ve yaratıklar",
+   "name": "VI. Gördüklerim",
    "ids": [
-    "İllüzyon Duvarı",
-    "Mühürlü Kapı",
-    "Sunak",
-    "Dişli Sülükler",
-    "Göğsünden Bağıran Yaratık"
-   ]
-  },
-  {
-   "ribbon": "dunya",
-   "num": "VII",
-   "name": "VII. Herkesin bildikleri",
-   "ids": [
-    "Askeri Yapı",
-    "Büyü ve Yasalar",
-    "Diller",
-    "Ekonomi ve Para",
-    "Irklar",
-    "Siyaset ve Soyluluk",
-    "Tanrılar",
-    "Teneris",
-    "Akşelale",
-    "Batı Kalkanı",
-    "Dağ Dibi",
-    "Mavi Koru",
-    "Mermer Şehir",
-    "Archon Akademisi",
-    "Aydınlanma Koalisyonu",
-    "Eski Dünya Çemberi",
-    "Fasbarn Koleji",
-    "İmparatorluk",
-    "İmparatorluk Bankası",
-    "Karakoru Ormancıları",
-    "Kutsal Engizisyon",
-    "Lejyon",
-    "Yüce Kilise"
-   ]
-  },
-  {
-   "ribbon": "ek",
-   "num": "Ek",
-   "name": "Cebe sıkıştırılanlar",
-   "ids": [
-    "20.12 - Session 0",
-    "24.12 - Session 1",
-    "Karakter Soruları",
-    "Astrid",
-    "Bjørn",
-    "Henrik",
-    "Maren",
-    "Ferdi",
-    "Kışkurdu Klanı",
-    "Wolfar",
-    "Yitik Ova",
-    "Blackthorn Koleji",
-    "Teoriler",
-    "20.12 - Session 0 (AI)",
-    "24.12 - Session 1 (AI)",
-    "Açık Sorular"
+    "Göğsünden bağıran şey",
+    "Sülükler",
+    "Sunak ve kapı"
    ]
   }
  ],
@@ -728,96 +329,39 @@ const DATA={
   "g6",
   "g7",
   "g8",
+  "g9",
   "yeni",
   "Soren Faelor",
   "Yağız",
   "Aldric Vance",
-  "Logan Bjorn Grimnar",
+  "Logan",
   "Lucian",
   "Kaine",
-  "Balthasar JFK Aldorf Caladorian",
-  "Darius",
+  "Balthasar",
   "Edgar",
-  "Elias",
   "Garren",
-  "Harl",
-  "Ovin",
-  "Robert",
-  "Rowan",
   "Salimon",
+  "Elias",
+  "Darius",
   "Samuel",
-  "harita",
-  "Calinor-dal Nehri",
-  "Da'fat Federasyonu",
-  "Fraza Toprakları",
-  "Gromkar",
+  "Rowan",
+  "Harl ve Ovin",
+  "Sağ kalan oduncu",
   "Gümüşgeçit",
-  "Karakoru",
-  "Kereste Fabrikası",
-  "Kesim Alanı",
   "Nehirsonu Hanı",
-  "Özgür Limanlar",
-  "Uzak Adalar",
-  "İllüzyon Duvarı",
-  "Mühürlü Kapı",
-  "Sunak",
-  "Dişli Sülükler",
-  "Göğsünden Bağıran Yaratık",
-  "Askeri Yapı",
-  "Büyü ve Yasalar",
-  "Diller",
-  "Ekonomi ve Para",
-  "Irklar",
-  "Siyaset ve Soyluluk",
-  "Tanrılar",
-  "Teneris",
-  "Akşelale",
-  "Batı Kalkanı",
-  "Dağ Dibi",
-  "Mavi Koru",
-  "Mermer Şehir",
-  "Archon Akademisi",
-  "Aydınlanma Koalisyonu",
-  "Eski Dünya Çemberi",
-  "Fasbarn Koleji",
-  "İmparatorluk",
-  "İmparatorluk Bankası",
-  "Karakoru Ormancıları",
-  "Kutsal Engizisyon",
-  "Lejyon",
-  "Yüce Kilise",
-  "20.12 - Session 0",
-  "24.12 - Session 1",
-  "Karakter Soruları",
-  "Astrid",
-  "Bjørn",
-  "Henrik",
-  "Maren",
-  "Ferdi",
-  "Kışkurdu Klanı",
-  "Wolfar",
-  "Yitik Ova",
-  "Blackthorn Koleji",
-  "Teoriler",
-  "20.12 - Session 0 (AI)",
-  "24.12 - Session 1 (AI)",
-  "Açık Sorular"
+  "Karakoru",
+  "Kesim Alanı",
+  "Tünel",
+  "Göğsünden bağıran şey",
+  "Sülükler",
+  "Sunak ve kapı"
  ],
  "images": {
-  "map": "assets/img/harita.jpg",
-  "Mermer Şehir Manzarası.png": "assets/img/mermer-sehir.jpg",
-  "Arma Mermer Taht.png": "assets/img/arma-mermer-taht.jpg",
-  "Arma Mavi Koru.png": "assets/img/arma-mavi-koru.jpg",
-  "Arma Batı Kalkanı.png": "assets/img/arma-bati-kalkani.jpg",
-  "Arma Dağ Dibi.png": "assets/img/arma-dag-dibi.jpg",
-  "Arma Ak Şelale.png": "assets/img/arma-ak-selale.jpg",
-  "ink:Logan Bjorn Grimnar": "assets/img/logan-bjorn-grimnar-karakalem.jpg",
-  "color:Logan Bjorn Grimnar": "assets/img/logan-bjorn-grimnar-portre.jpg",
-  "Logan.jpg": "assets/img/logan-bjorn-grimnar-dosya.jpg",
-  "ink:Lucian": "assets/img/lucian-karakalem.jpg",
-  "color:Lucian": "assets/img/lucian-portre.jpg",
   "ink:Soren Faelor": "assets/img/soren-faelor-karakalem.jpg",
   "color:Soren Faelor": "assets/img/soren-faelor-portre.jpg",
-  "Soren.png": "assets/img/soren-faelor-dosya.jpg"
+  "ink:Logan Bjorn Grimnar": "assets/img/logan-bjorn-grimnar-karakalem.jpg",
+  "color:Logan Bjorn Grimnar": "assets/img/logan-bjorn-grimnar-portre.jpg",
+  "ink:Lucian": "assets/img/lucian-karakalem.jpg",
+  "color:Lucian": "assets/img/lucian-portre.jpg"
  }
 };

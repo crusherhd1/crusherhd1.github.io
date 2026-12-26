@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Teneris Wiki</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/wiki.css">
+<link rel="stylesheet" href="assets/css/switch.css">
+<link rel="stylesheet" href="assets/css/fx.css">
+</head>
+<body>
+<header>
+  <div class="sw" data-now="wiki">
+    <button class="sw-btn" type="button" aria-expanded="false" aria-controls="sw-menu"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l11 4v9c0 7-5 11-11 13C10 27 5 23 5 16V7z"/><path d="M16 10c-2-2-5-2-7-1v11c2-1 5-1 7 1 2-2 5-2 7-1V9c-2-1-5-1-7 1zm0 0v11"/></svg><span>Teneris Wiki</span><svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3l5 6 5-6z" fill="currentColor"/></svg></button>
+    <nav class="sw-menu" id="sw-menu" aria-label="Sürüm seç">
+      <a href="wiki.html" data-version="wiki" aria-current="page"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l11 4v9c0 7-5 11-11 13C10 27 5 23 5 16V7z"/><path d="M16 10c-2-2-5-2-7-1v11c2-1 5-1 7 1 2-2 5-2 7-1V9c-2-1-5-1-7 1zm0 0v11"/></svg><span><b>Teneris Wiki</b><small>Bütün bilgiler, ansiklopedi düzeninde</small></span></a>
+      <a href="seyahatname.html" data-version="defter"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 5h17v22H10a3 3 0 01-3-3zM7 24a3 3 0 013-3h14M20 5v10l-2.500-2-2.500 2V5"/></svg><span><b>Soren'in Seyahatnamesi</b><small>Yalnız Soren'in bildikleri, kendi notlarıyla</small></span></a>
+      <a class="sw-home" href="index.html">Giriş sayfasına dön</a>
+    </nav>
+  </div>
+  <button class="btn" id="menu" aria-expanded="false">Maddeler</button>
+  <div class="search"><input id="q" type="search" placeholder="Wiki'de ara" aria-label="Wiki'de ara" autocomplete="off"><div id="results"></div></div>
+  <button class="btn" id="light"></button>
+</header>
+<div class="shell">
+  <nav aria-label="Maddeler"></nav>
+  <main><div id="content"></div></main>
+</div>
+<div id="peek" hidden></div>
+<dialog aria-label="Büyütülmüş görsel"><button class="btn">Kapat</button><img alt=""></dialog>
+<noscript>Bu wiki için tarayıcıda JavaScript açık olmalı.</noscript>
+<script src="assets/js/wiki-data.js"></script>
+<script src="assets/js/wiki.js"></script>
+<script src="assets/js/switch.js"></script>
+<script src="assets/js/fx.js"></script>
+</body>
+</html>

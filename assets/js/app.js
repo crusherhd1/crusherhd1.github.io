@@ -16,16 +16,23 @@ function info(id){
   const m=mine.find(x=>x.id===id); return m?{title:m.title,chapter:'I. Günlük',ribbon:'gunluk'}:null;
 }
 const wiki=s=>s.replace(/\[\[([^\]|]+)(?:\|([^\]]*))?\]\]/g,(a,t,l)=>{const id=Object.keys(P).find(k=>fold(k)===fold(t)||fold(P[k].title)===fold(t));return id?`<a class="wl" href="${href(id)}">${l||t}</a>`:l||t});
-// a small subset of Markdown, enough for diary entries
-const inline=s=>wiki(esc(s)).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/~~([^~]+)~~/g,'<s>$1</s>');
+// a small subset of Markdown, the way the notebook is written
+const inline=s=>wiki(esc(s)).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/__([^_]+)__/g,'<u>$1</u>').replace(/~~([^~]+)~~/g,'<s>$1</s>');
+const CIRCLES='<svg class="doodle" viewBox="0 0 220 90" role="img" aria-label="Üç dairenin karalaması"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path pathLength="1" d="M40 18c18-3 30 12 28 28s-18 27-34 22-22-24-12-37c5-7 12-12 22-12M108 20c17-2 29 11 28 27s-15 28-32 24-24-20-16-35c4-9 11-14 22-15M176 19c18-1 28 14 26 29s-17 25-33 21-22-23-13-36c5-8 11-13 22-13"/><path pathLength="1" d="M38 30a15 15 0 1 1-12 9M106 32a15 15 0 1 1-12 9"/></g><text x="178" y="52" font-size="22" fill="currentColor" text-anchor="middle">?</text></svg>';
 function markdown(src){
-  return src.split(/\n\s*\n/).map(block=>{
+  return src.replace(/\n(?=\^ )/g,'\n\n').split(/\n\s*\n/).map(block=>{
     const l=block.split('\n').filter(x=>x.trim()); if(!l.length)return '';
+    let m;
+    if((m=l[0].match(/^\{portre:(.+)\}$/)))return `<img class="paste portrait" data-img="ink:${m[1]}" data-full="color:${m[1]}" alt="Soren'in karakalemi">`+markdown(l.slice(1).join('\n'));
+    if(l[0]==='{daireler}')return CIRCLES+markdown(l.slice(1).join('\n'));
+    if(l[0]==='---')return '<hr>'+markdown(l.slice(1).join('\n'));
     if(l.every(x=>/^\s*- /.test(x)))return '<ul>'+l.map(x=>`<li>${inline(x.replace(/^\s*- /,''))}</li>`).join('')+'</ul>';
     if(l.every(x=>x.startsWith('>')))return '<blockquote><p>'+l.map(x=>inline(x.replace(/^>\s?/,''))).join('<br>')+'</p></blockquote>';
+    if(l.every(x=>x.startsWith('^ ')))return `<p class="margin">${l.map(x=>inline(x.slice(2))).join('<br>')}</p>`;
     if(/^#{2,3} /.test(l[0]))return `<h2>${inline(l[0].replace(/^#+ /,''))}</h2>`+markdown(l.slice(1).join('\n'));
     return `<p>${l.map(inline).join('<br>')}</p>`}).join('');
 }
+const plain=s=>s.replace(/\{[^}]*\}|\[\[|\]\]|\*\*|__|~~|^[>^] ?/gm,'').replace(/\s+/g,' ').trim();
 // defter/liste.txt names one file per line; each file: "# title", then "date: ...", then the entry
 async function loadEntries(){
   const get=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw new Error(f);return (await r.text()).replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n')};
@@ -47,7 +54,7 @@ async function loadEntries(){
 
 function render(id){
   if(id==='toc'){
-    return `<div class="toc"><h1>İçindekiler</h1><p class="label">Soren'in defteri, 315 ZGS</p>`+DATA.chapters.map(c=>{
+    return `<div class="toc"><h1>İçindekiler</h1><p class="label">Kimse okumasın.</p>`+DATA.chapters.map(c=>{
       let ids=c.ids; if(c.ribbon==='gunluk')ids=[...ids.filter(i=>i!=='yeni'),...mine.map(m=>m.id),'yeni'];
       return `<h2>${c.name}</h2><ol>${ids.map((i,n)=>`<li><a href="${href(i)}"><span>${esc(info(i).title)}</span><i></i><span>${c.num?c.num+'.':''}${n+1}</span></a></li>`).join('')}</ol>`}).join('')+'</div>';
   }
@@ -59,7 +66,8 @@ function render(id){
   }
   const m=mine.find(x=>x.id===id);
   if(m) return `<h1>${esc(m.title)}</h1><p class="label">${esc(m.date)}</p>${markdown(m.text)}`;
-  return P[id].html;
+  const p=P[id];
+  return `<h1>${esc(p.title)}</h1>${p.label?`<p class="label">${esc(p.label)}</p>`:''}${markdown(p.src)}`;
 }
 
 function open(id,at=0){
@@ -68,7 +76,7 @@ function open(id,at=0){
   flow.querySelectorAll('img[data-img]').forEach(i=>{i.src=DATA.images[i.dataset.img];i.tabIndex=0;i.onload=()=>layout()});
   const inf=info(id);
   $('#chapter').textContent=inf.chapter;
-  document.title=(id==='toc'?'':inf.title+' | ')+"Soren'in Seyahatnamesi - TenerisWiki";
+  document.title=(id==='toc'?'':inf.title+' | ')+"Soren'in Seyahatnamesi";
   document.querySelectorAll('.ribbons a').forEach(a=>a.dataset.r===inf.ribbon?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
   box.innerHTML=''; spread=0; layout(at); scrollTo(0,0);
 }
@@ -111,7 +119,7 @@ let sel=0;
 function search(){
   const q=fold(input.value.trim()); if(!q){box.innerHTML='';return}
   const words=q.split(/\s+/);
-  const all=[...Object.entries(P).map(([id,p])=>({id,title:p.title,text:p.text})),...mine.map(m=>({id:m.id,title:m.title,text:m.text}))];
+  const all=[...Object.entries(P).map(([id,p])=>({id,title:p.title,text:plain(p.src)})),...mine.map(m=>({id:m.id,title:m.title,text:plain(m.text)}))];
   const hits=all.map(e=>({...e,t:fold(e.title),x:fold(e.text)})).filter(e=>words.every(w=>e.t.includes(w)||e.x.includes(w)))
     .map(e=>({...e,score:e.t.startsWith(q)?3:e.t.includes(q)?2:words.every(w=>e.t.includes(w))?1:0})).sort((a,b)=>b.score-a.score).slice(0,12);
   sel=0;
@@ -137,8 +145,6 @@ addEventListener('click',e=>{
   const t=e.target;
   if(!t.closest('.search'))box.innerHTML=''; else if(t.closest('#results a')){box.innerHTML='';input.value=''}
   const img=t.closest('img[data-img]'); if(img){zoom(img.dataset.full||img.dataset.img);return}
-  const br=t.closest('[data-break]');
-  if(br){const s=br.closest('.sealed'),inside=s.nextElementSibling;inside.hidden=false;s.remove();layout();return}
   if(t.id==='save'){
     const title=$('#nt').value.trim(),text=$('#nx').value.trim();
     if(!title||!text){$('#msg').textContent='Önce bir başlık ve birkaç satır yaz.';return}
