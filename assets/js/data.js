@@ -5,7 +5,7 @@ const DATA={
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
    "label": "tarihsiz",
-   "src": "Fiyat hesapları. Fal notları. Borçlular.\nOkumaya değmez.\n\nHâlâ okuyorsan: **kapat.**\n\n---\n\nSoren. 35.\n12 yıl oldu [[Gümüşgeçit]].\nGündüz: eski eşyaya paha, tüccara fal.\nGece: ~~Kuzgu~~ uyku.\n\nBüyü yok. ~~Bende~~ Hiç yok. Olmadı."
+   "src": "Fiyat hesapları. Fal notları. Borçlular.\nOkumaya değmez.\n\nHâlâ okuyorsan: **kapat.**\n\n---\n\nSoren. 35.\n12 yıl oldu [[Gümüşgeçit]].\nGündüz: eski eşyaya paha, tüccara fal.\nGece: ~~Kuzgu~~ uyku.\n\nBüyü yok. ~~Bende~~ Hiç yok. Olmadı.\n\n{resim:k-soren|s-ref|tarif soran olursa: bu değilim.}"
   },
   "g1": {
    "title": "Pazar. Atlar. Bir altın.",
@@ -40,14 +40,14 @@ const DATA={
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
    "label": "pazar akşamı",
-   "src": "[[Rowan]] öldü.\nüstüne atladı. parçaladı.\n\nbana döndü: \"seni hatırlıyorum\"\nkarnında dişli ağız. **SESSİZLİK** → kafamın içi yandı\n\nkim ne yaptı:\n- Balthasar: KAÇTI\n- Kaine: ateşi bizi de aldı\n- Logan: en önde\n\nipi ayağına doladım (~~büyücü eli~~ el çabukluğu)\nKaine'e yalvardım bağla diye\n\no: \"henüz değil, __KAPI!!!__\"\n\nKaine varını yoğunu verdi. bağladı. öldürmedi, bayılttı. **helal.**"
+   "src": "[[Rowan]] öldü.\nüstüne atladı. parçaladı.\n\nbana döndü: \"seni hatırlıyorum\"\nkarnında dişli ağız. **SESSİZLİK** → kafamın içi yandı\n\nkim ne yaptı:\n- Balthasar: KAÇTI\n- Kaine: ateşi bizi de aldı\n- Logan: en önde\n\nipi ayağına doladım (~~büyücü eli~~ el çabukluğu)\nKaine'e yalvardım bağla diye\n\no: \"henüz değil, __KAPI!!!__\"\n\nKaine varını yoğunu verdi. bağladı. öldürmedi, bayılttı. **helal.**\n\n{resim:k-combat|s-combat|tünel. aklımda kalan.}"
   },
   "g6": {
    "title": "Sülükler",
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
    "label": "aynı akşam",
-   "src": "dişli solucanlar. sülük. (Kaine: \"sülük bu\")\n\nKaine'in yumruğu aydınlattı → tünel sonu, aşağı çukur\n\nbiri Logan'ın bacağına. kafasında ses:\n\"burdan kimsenin geçmesine izin verme kapıyı koru\"\nayakta zor. ozan tokatlıyor, yalvarıyor → rapier kabzası → sülük ezildi\n\nbirini öldürdüm. birinin ağzını kapattım (kimse görmedi. umarım)\nlambanın camını açtım: İÇİNE KOY. koymadı.\n\nBalthasar, akademi eğitimli:\n> solucanların dişi olmaz. bunlar solucan değil.\nteşekkürler.\n\nLogan içtiği bütün biraları ozanın üstüne boşalttı.\nkutuları temizledim (toz, çivi), oturttum.\n\nozan çorabıyla pansuman yaptı. Logan fırlattı. ozan peşinden koştu. parmak ucunda."
+   "src": "dişli solucanlar. sülük. (Kaine: \"sülük bu\")\n\nKaine'in yumruğu aydınlattı → tünel sonu, aşağı çukur\n\nbiri Logan'ın bacağına. kafasında ses:\n\"burdan kimsenin geçmesine izin verme kapıyı koru\"\nayakta zor. ozan tokatlıyor, yalvarıyor → rapier kabzası → sülük ezildi\n\nbirini öldürdüm. birinin ağzını kapattım (kimse görmedi. umarım)\nlambanın camını açtım: İÇİNE KOY. koymadı.\n\nBalthasar, akademi eğitimli:\n> solucanların dişi olmaz. bunlar solucan değil.\nteşekkürler.\n\nLogan içtiği bütün biraları ozanın üstüne boşalttı.\nkutuları temizledim (toz, çivi), oturttum.\n\nozan çorabıyla pansuman yaptı. Logan fırlattı. ozan peşinden koştu. parmak ucunda.\n\n{resim:k-leech|s-leech|sülükler. Logan. ışığı ben tuttum.}"
   },
   "g7": {
    "title": "Pelerin",
@@ -61,7 +61,7 @@ const DATA={
    "chapter": "I. Günlük",
    "ribbon": "gunluk",
    "label": "gecenin dibi",
-   "src": "2 beden daha. biri ölü biri nefes alıyor. ikisi de o değil.\n\nölü: paslı çakı, nişan, kirli not → \"aşağıdan sesler geliyor\"\n\nsağ kalan: \"önce anlamadık sonra yardım istediler. ben de __annemin sesini__ duydum. gitmeyin.\"\nLogan'a paslı anahtar verdi. Kaine dışarı çıkardı.\n\nduvar = yalan. kolumu soktum, salladım.\narkada sunak + kapı.\n\nBalthasar'a fısıldadım: aramızda kalır umarım\n\nkapı: anahtar deliği YOK\nyokladım → toz döküldü → herkes gördü\n( dikkat. DİKKAT. )\n\nBalthasar \"merak ediyorum\" → sunağa sikke.\nhalkalar. 3 daire. 1. döndü. 2. döndü. 3. ... bekledi.\ntak. tak. tak.\n\n> Nihayet birileri hatırladı.\n\nsonra daha yakından:\n\n> Ama neden... onu geri getirdiniz?\n\nsunak çatlıyor. karanlıkta iki göz.\n\n{daireler}"
+   "src": "2 beden daha. biri ölü biri nefes alıyor. ikisi de o değil.\n\nölü: paslı çakı, nişan, kirli not → \"aşağıdan sesler geliyor\"\n\nsağ kalan: \"önce anlamadık sonra yardım istediler. ben de __annemin sesini__ duydum. gitmeyin.\"\nLogan'a paslı anahtar verdi. Kaine dışarı çıkardı.\n\nduvar = yalan. kolumu soktum, salladım.\narkada sunak + kapı.\n\nBalthasar'a fısıldadım: aramızda kalır umarım\n\nkapı: anahtar deliği YOK\nyokladım → toz döküldü → herkes gördü\n( dikkat. DİKKAT. )\n\nBalthasar \"merak ediyorum\" → sunağa sikke.\nhalkalar. 3 daire. 1. döndü. 2. döndü. 3. ... bekledi.\ntak. tak. tak.\n\n> Nihayet birileri hatırladı.\n\nsonra daha yakından:\n\n> Ama neden... onu geri getirdiniz?\n\nsunak çatlıyor. karanlıkta iki göz.\n\n{daireler}\n\n{resim:k-wall|s-wall|yalan duvar. kol: benim.}\n\n{resim:k-altar|s-altar|sunak. halkalar. gözler.}"
   },
   "g9": {
    "title": "Bulmam gerekenler",
@@ -75,14 +75,14 @@ const DATA={
    "chapter": "II. Biz",
    "ribbon": "biz",
    "label": "",
-   "src": "{portre:Soren Faelor}\nyarım elf. karanlıkta görürüm. kolay büyülenmem.\n[[Gümüşgeçit]]'te fısıltıyla: Kuzgun.\n\nArchon damga vurmak istedi. **yaldızlı kölelik.** hayır.\nvatandaş değilim. damgam yok.\nyaptığım şey: ışık oyunu. bir nefes duman.\n\nkural:\n- inkâr edemeyeceğin şeyi yapma\n- Engizisyon görürsen odadan ilk sen çık\n- yere bakarak yürü"
+   "src": "{resim:k-soren|p-soren|ben.}\nyarım elf. karanlıkta görürüm. kolay büyülenmem.\n[[Gümüşgeçit]]'te fısıltıyla: Kuzgun.\n\nArchon damga vurmak istedi. **yaldızlı kölelik.** hayır.\nvatandaş değilim. damgam yok.\nyaptığım şey: ışık oyunu. bir nefes duman.\n\nkural:\n- inkâr edemeyeceğin şeyi yapma\n- Engizisyon görürsen odadan ilk sen çık\n- yere bakarak yürü\n\n{resim:k-drums|s-drums|davul. kimse görmesin.}"
   },
   "Yağız": {
    "title": "Yağız",
    "chapter": "II. Biz",
    "ribbon": "biz",
    "label": "ikizim",
-   "src": "kopmaz tek bağım.\n\n[[Samuel]] yolladı → oduncular → dönmedi\n\nbulduklarım:\n- bileklik (patika)\n- ayak izleri\n- oklar + pelerin (çukur)\n\nbulmadığım: __kendisi.__\n\n**Kayıp. ölü DEĞİL. kayıp.**"
+   "src": "{resim:k-yagiz|p-yagiz|Yağız.}\n\nkopmaz tek bağım.\n\n[[Samuel]] yolladı → oduncular → dönmedi\n\nbulduklarım:\n- bileklik (patika)\n- ayak izleri\n- oklar + pelerin (çukur)\n\nbulmadığım: __kendisi.__\n\n**Kayıp. ölü DEĞİL. kayıp.**\n\n{resim:k-twins|s-fire|ikimiz.}\n\n{resim:k-forest|s-forest|o iz sürer. ben arkasını kollarım.}"
   },
   "Aldric Vance": {
    "title": "Babam",
@@ -96,28 +96,28 @@ const DATA={
    "chapter": "III. Yanımdakiler",
    "ribbon": "yanimdakiler",
    "label": "\"usta\"",
-   "src": "{portre:Logan Bjorn Grimnar}\nkuzeyli. iri. beyaz kurt postu. boynunda kolye.\nbedava içkiye çocuk gibi seviniyor.\naltınını aldığımı BİLİYOR.\n\nönde dövüşüyor. tıbbi kiti var. çorap pansumanına kızıyor.\n\n__kafasına girebiliyorlar.__ 2 kez. ikincisini hatırlamıyor.\n^ kolyesini tuttuğunda gözüm üstünde olsun"
+   "src": "{resim:logan-bjorn-grimnar-karakalem|logan-bjorn-grimnar-portre}\nkuzeyli. iri. beyaz kurt postu. boynunda kolye.\nbedava içkiye çocuk gibi seviniyor.\naltınını aldığımı BİLİYOR.\n\nönde dövüşüyor. tıbbi kiti var. çorap pansumanına kızıyor.\n\n__kafasına girebiliyorlar.__ 2 kez. ikincisini hatırlamıyor.\n^ kolyesini tuttuğunda gözüm üstünde olsun"
   },
   "Lucian": {
    "title": "Lucian",
    "chapter": "III. Yanımdakiler",
    "ribbon": "yanimdakiler",
    "label": "ozan",
-   "src": "{portre:Lucian}\nbanjo + rapier. masasına oturmamız hiç hoşuna gitmedi.\nsülüğü ezdi. çorapla pansuman yaptı (kirli).\nistemeyene rağmen doğruluk büyüsü yaptı.\n\n→ yanında ağzına dikkat."
+   "src": "{resim:lucian-karakalem|lucian-portre}\nbanjo + rapier. masasına oturmamız hiç hoşuna gitmedi.\nsülüğü ezdi. çorapla pansuman yaptı (kirli).\nistemeyene rağmen doğruluk büyüsü yaptı.\n\n→ yanında ağzına dikkat."
   },
   "Kaine": {
    "title": "Kaine",
    "chapter": "III. Yanımdakiler",
    "ribbon": "yanimdakiler",
    "label": "",
-   "src": "yumrukları alev alıyor.\nçocuğu atların altından aldı.\ntakıldı mı bırakmıyor.\n\nateşini nereye attığına bakmıyor.\nama: ipi bağladı, Logan'ı ayakta tuttu, sağ kalana matarasını verdi.\n\n**iyi adam.** (yüzüne söyleme, fiyat artar)"
+   "src": "{resim:k-kaine|p-kaine}\n\nyumrukları alev alıyor.\nçocuğu atların altından aldı.\ntakıldı mı bırakmıyor.\n\nateşini nereye attığına bakmıyor.\nama: ipi bağladı, Logan'ı ayakta tuttu, sağ kalana matarasını verdi.\n\n**iyi adam.** (yüzüne söyleme, fiyat artar)"
   },
   "Balthasar": {
    "title": "Balthasar",
    "chapter": "III. Yanımdakiler",
    "ribbon": "yanimdakiler",
    "label": "Archon'lu",
-   "src": "dövüş başlayınca kaçıyor.\nsonra: not temizliyor, duvara ilk kafayı o sokuyor, sunağa sikke koyuyor.\n\nmerakı bir gün hepimizi öldürecek.\n\nsırrımın bir kısmını biliyor. __gözüm üstünde.__"
+   "src": "{resim:k-balthasar|p-balthasar}\n\ndövüş başlayınca kaçıyor.\nsonra: not temizliyor, duvara ilk kafayı o sokuyor, sunağa sikke koyuyor.\n\nmerakı bir gün hepimizi öldürecek.\n\nsırrımın bir kısmını biliyor. __gözüm üstünde.__"
   },
   "Edgar": {
    "title": "Edgar",
@@ -187,14 +187,14 @@ const DATA={
    "chapter": "V. Yerler",
    "ribbon": "yerler",
    "label": "",
-   "src": "12 yıl.\nsis fenerleri, sayım evleri, arka odalar.\nkimsin diye sormaz. ne taşıyorsun, kime borçlusun diye sorar.\n\niyi."
+   "src": "12 yıl.\nsis fenerleri, sayım evleri, arka odalar.\nkimsin diye sormaz. ne taşıyorsun, kime borçlusun diye sorar.\n\niyi.\n\n{resim:k-falls|s-falls|yol üstü. uyku. iyi gün.}"
   },
   "Nehirsonu Hanı": {
    "title": "Nehirsonu Hanı",
    "chapter": "V. Yerler",
    "ribbon": "yerler",
    "label": "",
-   "src": "en ucuzu. kayıkçı, hamal, liman işçisi.\nGarren + Salimon."
+   "src": "en ucuzu. kayıkçı, hamal, liman işçisi.\nGarren + Salimon.\n\n{resim:k-inn|s-inn|bir han akşamı. o konuşur, ben içerim.}"
   },
   "Karakoru": {
    "title": "Karakoru",
@@ -222,7 +222,7 @@ const DATA={
    "chapter": "VI. Gördüklerim",
    "ribbon": "gorduklerim",
    "label": "",
-   "src": "uzun. kambur. ayağını sürüyor.\nsesi karnından. karnında diş.\n\nyürüyen ölü? (Balthasar: büyük ihtimal)\nbu dünyadan olmayan bişey? (küçük ihtimal)\n\nbeni tanıyor. __ben onu tanımıyorum.__\nHenüz."
+   "src": "uzun. kambur. ayağını sürüyor.\nsesi karnından. karnında diş.\n\nyürüyen ölü? (Balthasar: büyük ihtimal)\nbu dünyadan olmayan bişey? (küçük ihtimal)\n\nbeni tanıyor. __ben onu tanımıyorum.__\nHenüz.\n\n{resim:k-creature|s-combat|hatırladığım kadarıyla.}"
   },
   "Sülükler": {
    "title": "Sülükler",
@@ -236,7 +236,7 @@ const DATA={
    "chapter": "VI. Gördüklerim",
    "ribbon": "gorduklerim",
    "label": "",
-   "src": "sunak kapıya ait değil.\nbildiğim hiçbir imparatorluk işine benzemiyor. tanrı işareti yok.\n\nkapı: anahtar deliği yok. altında 3 daire.\n\n{daireler}\n\n\"onu geri getirdiniz\"\n^ biri bizi bekliyor. onu biliyoruz."
+   "src": "sunak kapıya ait değil.\nbildiğim hiçbir imparatorluk işine benzemiyor. tanrı işareti yok.\n\nkapı: anahtar deliği yok. altında 3 daire.\n\n{daireler}\n\n\"onu geri getirdiniz\"\n^ biri bizi bekliyor. onu biliyoruz.\n\n{resim:k-altar|s-altar}"
   }
  },
  "chapters": [
@@ -357,11 +357,44 @@ const DATA={
   "Sunak ve kapı"
  ],
  "images": {
-  "ink:Soren Faelor": "assets/img/soren-faelor-karakalem.jpg",
-  "color:Soren Faelor": "assets/img/soren-faelor-portre.jpg",
-  "ink:Logan Bjorn Grimnar": "assets/img/logan-bjorn-grimnar-karakalem.jpg",
-  "color:Logan Bjorn Grimnar": "assets/img/logan-bjorn-grimnar-portre.jpg",
-  "ink:Lucian": "assets/img/lucian-karakalem.jpg",
-  "color:Lucian": "assets/img/lucian-portre.jpg"
+  "k-wall": "assets/img/k-wall.webp",
+  "s-unmasked": "assets/img/s-unmasked.webp",
+  "s-party": "assets/img/s-party.webp",
+  "k-inn": "assets/img/k-inn.webp",
+  "s-inn": "assets/img/s-inn.webp",
+  "k-falls": "assets/img/k-falls.webp",
+  "lucian-karakalem": "assets/img/lucian-karakalem.jpg",
+  "s-illusion": "assets/img/s-illusion.webp",
+  "k-balthasar": "assets/img/k-balthasar.webp",
+  "s-drums": "assets/img/s-drums.webp",
+  "k-creature": "assets/img/k-creature.webp",
+  "p-balthasar": "assets/img/p-balthasar.webp",
+  "s-wall": "assets/img/s-wall.webp",
+  "k-drums": "assets/img/k-drums.webp",
+  "logan-bjorn-grimnar-karakalem": "assets/img/logan-bjorn-grimnar-karakalem.jpg",
+  "s-twins": "assets/img/s-twins.webp",
+  "k-soren": "assets/img/k-soren.webp",
+  "k-kaine": "assets/img/k-kaine.webp",
+  "lucian-portre": "assets/img/lucian-portre.jpg",
+  "s-fire": "assets/img/s-fire.webp",
+  "k-leech": "assets/img/k-leech.webp",
+  "k-combat": "assets/img/k-combat.webp",
+  "s-masked": "assets/img/s-masked.webp",
+  "s-daily": "assets/img/s-daily.webp",
+  "p-yagiz": "assets/img/p-yagiz.webp",
+  "p-kaine": "assets/img/p-kaine.webp",
+  "s-altar": "assets/img/s-altar.webp",
+  "k-altar": "assets/img/k-altar.webp",
+  "s-leech": "assets/img/s-leech.webp",
+  "s-moon": "assets/img/s-moon.webp",
+  "k-yagiz": "assets/img/k-yagiz.webp",
+  "s-ref": "assets/img/s-ref.webp",
+  "k-forest": "assets/img/k-forest.webp",
+  "p-soren": "assets/img/p-soren.webp",
+  "s-falls": "assets/img/s-falls.webp",
+  "k-twins": "assets/img/k-twins.webp",
+  "s-forest": "assets/img/s-forest.webp",
+  "s-combat": "assets/img/s-combat.webp",
+  "logan-bjorn-grimnar-portre": "assets/img/logan-bjorn-grimnar-portre.jpg"
  }
 };

@@ -24,13 +24,15 @@ function home(){
   const pins=DATA.pins.map(([id,label,x,y])=>`<a class="pin ${x>640?'flip':''}" style="left:${x/10.24}%;top:${y/7.24}%" href="${href(id)}" aria-label="${esc(label)}"><i></i><span>${esc(label)}</span></a>`).join('');
   const party=Object.entries(ROLES).map(([id,[name,role,c]])=>{const p=byId[id];return `<li><a style="--c:${c}" href="${href(id)}">${p.img?`<img data-img="${p.thumb}" alt="">`:mono(p)}<span>${name}<small>${role}</small></span></a></li>`}).join('');
   const list=ids=>'<ul>'+ids.map(i=>`<li>${link(i)}</li>`).join('')+'</ul>';
-  return `<div class="head">${pennant('Dünya')}<div><h1>Teneris Wiki</h1><p class="from">Sürgün Toprakları kampanyasının ansiklopedisi, 315 ZGS</p></div></div>
+  const card=(id,art,sub)=>`<a href="${href(id)}" data-art="${art}"><span><b>${esc(byId[id].title)}</b><small>${sub}</small></span></a>`;
+  return `<div class="hero" data-art="hero-party">${pennant('Dünya')}<div><h1>Teneris Wiki</h1><p>Sürgün Toprakları kampanyasının ansiklopedisi, 315 ZGS</p></div></div>
 <p class="lead">${link('Teneris')}, ${link('İmparatorluk','Kızıl Kartal İmparatorluğu')}'nun hüküm sürdüğü karanlık bir diyardır. Hikâye, ${link('Akşelale')}'nin güneyindeki ${link('Gümüşgeçit')} kasabasında başlar: pazarda boşanan atlar beş yabancıyı aynı masaya oturtur. Aynı gün kayıp oduncuların peşine düşerler ve ${link('Karakoru')}'nun altında, anahtar deliği olmayan ${link('Mühürlü Kapı','bir kapının')} önüne varırlar.</p>
 <div class="map"><div class="in"><img data-img="map" alt="Sürgün Toprakları haritası">${pins}</div></div>
 <p class="note">Haritadaki işaretler ilgili maddeyi açar. Gümüşgeçit işaretli değildir; Ak Şelale eyaletinin güneyindedir.</p>
 <h2>Grup</h2><ul class="company">${party}</ul>
-<div class="cols"><section><h2>Seanslar</h2>${list(['seans-0','seans-1'])}</section>
-<section><h2>Açık görevler</h2><ul><li>${link('Yağız')}'ı bulmak</li><li>${link('Mühürlü Kapı')}'nın ardını öğrenmek</li><li>Kayıp ${link('Karakoru Ormancıları','oduncuların')} akıbetini çözmek</li></ul></section>
+<h2>Seanslar</h2><div class="cards two">${card('seans-0','b-karakoru','Pazardan mahzene')}${card('seans-1','s-combat','Tünel, sunak ve kapı')}</div>
+<h2>Sahneler</h2><div class="cards">${card('Akşelale','s-falls','Elf etkisindeki güney eyaleti')}${card('Nehirsonu Hanı','s-inn','Herkesin tanıştığı masa')}${card('Galeri','s-twins','Bütün resimler')}</div>
+<div class="cols"><section><h2>Açık görevler</h2><ul><li>${link('Yağız')}'ı bulmak</li><li>${link('Mühürlü Kapı')}'nın ardını öğrenmek</li><li>Kayıp ${link('Karakoru Ormancıları','oduncuların')} akıbetini çözmek</li></ul></section>
 <section><h2>Çözülmeyenler</h2>${list(['Açık Sorular','Teoriler'])}</section></div>`;
 }
 
@@ -39,20 +41,23 @@ function article(p){
   if(p.heads.length>1) toc=`<details class="toc" open><summary>İçindekiler</summary>${p.heads.map(h=>`<a href="${href(p.id)}" data-sec="${h[0]}" class="l${h[1]}">${h[2]}</a>`).join('')}</details>`;
   const back=p.back.length?`<div class="back"><h2>Bu maddeye bağlananlar</h2><ul class="chips">${p.back.map(i=>`<li>${link(i)}</li>`).join('')}</ul></div>`:'';
   const pager=p.id==='seans-0'?`<div class="pager"><span></span><span>Sonraki: ${link('seans-1')}</span></div>`:p.id==='seans-1'?`<div class="pager"><span>Önceki: ${link('seans-0')}</span></div>`:'';
-  return `<div class="head">${pennant(p.cat)}<div><h1>${esc(p.title)}</h1><p class="from">${p.cat}, ${p.kind.toLocaleLowerCase('tr')}</p></div></div>${infobox(p)}<div class="body">${toc}${p.html}</div>${pager}${back}`;
+  const head=`<div>${pennant(p.cat)}<div><h1>${esc(p.title)}</h1><p class="from">${p.cat}, ${p.kind.toLocaleLowerCase('tr')}</p></div></div>`;
+  return `${p.banner?head.replace('<div>',`<div class="banner" data-art="${p.banner}" style="background-position:50% ${p.focus*100}%">`):head.replace('<div>','<div class="head">')}${infobox(p)}<div class="body">${toc}${p.html}</div>${pager}${back}`;
 }
 
 function route(){
   let id=''; try{id=decodeURIComponent(location.hash.slice(2))}catch(e){}
   const p=byId[id];
   main.innerHTML=p?article(p):home();
+  main.querySelectorAll('.banner,.hero,.cards a').forEach(b=>b.style.backgroundImage=`url("${DATA.images[b.dataset.art]}")`);
   main.querySelectorAll('img[data-img]').forEach(i=>{i.src=DATA.images[i.dataset.img]; if(!i.closest('.company')){i.tabIndex=0;i.dataset.full=i.dataset.img}});
   document.title=(p?p.title+' | ':'')+'Teneris Wiki';
   nav.querySelectorAll('a').forEach(a=>{const on=a.getAttribute('href')===(p?href(p.id):'#/');if(on){a.setAttribute('aria-current','page');const d=a.closest('details');if(d)d.open=true}else a.removeAttribute('aria-current')});
   nav.classList.remove('open'); $('#menu').setAttribute('aria-expanded','false'); peek.hidden=true; box.innerHTML=''; scrollTo(0,0);
 }
 
-nav.innerHTML=`<ul><li><a href="#/">Ana sayfa</a></li></ul>`+DATA.groups.map(g=>`<details ${['Hikâye','Karakterler'].includes(g[0])?'open':''}><summary>${g[0]}</summary><ul>${g[1].map(i=>`<li><a href="${href(i)}">${esc(byId[i].title)}</a></li>`).join('')}</ul></details>`).join('');
+const face=i=>byId[i].thumb?`<img src="${DATA.images[byId[i].thumb]}" alt="">`:'';
+nav.innerHTML=`<ul><li><a href="#/">Ana sayfa</a></li></ul>`+DATA.groups.map(g=>`<details ${['Hikâye','Karakterler'].includes(g[0])?'open':''}><summary>${g[0]}</summary><ul>${g[1].map(i=>`<li><a href="${href(i)}">${face(i)}${esc(byId[i].title)}</a></li>`).join('')}</ul></details>`).join('');
 
 let sel=0;
 function search(){
@@ -87,7 +92,8 @@ setLight(saved?saved==='1':matchMedia('(prefers-color-scheme: dark)').matches);
 light.onclick=()=>{const n=document.documentElement.dataset.light!=='night';setLight(n);try{localStorage.setItem('teneris-wiki-gece',n?'1':'0')}catch(e){}};
 if(matchMedia('(hover:hover)').matches){
   main.addEventListener('mouseover',e=>{const a=e.target.closest('a.wl');if(!a)return;const p=byId[decodeURIComponent(a.getAttribute('href').slice(2))];
-    peek.innerHTML=`<b>${esc(p.title)}</b><p>${esc(p.text.slice(0,170))}${p.text.length>170?'…':''}</p>`;peek.hidden=false;
+    const pic=p.thumb||p.banner||p.img;
+    peek.innerHTML=`${pic?`<img src="${DATA.images[pic]}" alt="">`:''}<b>${esc(p.title)}</b><p>${esc(p.text.slice(0,170))}${p.text.length>170?'…':''}</p>`;peek.hidden=false;
     const r=a.getBoundingClientRect();peek.style.left=Math.min(r.left+scrollX,scrollX+innerWidth-320)+'px';
     peek.style.top=(r.bottom+peek.offsetHeight+10>innerHeight?r.top+scrollY-peek.offsetHeight-8:r.bottom+scrollY+8)+'px'});
   main.addEventListener('mouseout',e=>{if(e.target.closest('a.wl'))peek.hidden=true});

@@ -78,8 +78,8 @@ main{display:flex;height:100vh;height:100dvh}
 .night .cap p{color:#c7ad85}
 .night .cap span{border-color:#c6a052;background:#1a0f0acc}
 .night.live .cap span{background:#c6a052;color:#1a0f0a;text-shadow:none}
-.wall{left:-100px;right:-100px;top:-200px;height:800px;background:var(--planks),#24140c}
-.wall::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 40% 90%,transparent,#000c 70%)}
+.wall{left:0;right:0;top:-200px;height:800px;background:url(../img/s-inn.webp) 50% 100%/1200px auto no-repeat,var(--planks),#24140c}
+.wall::after{content:"";position:absolute;inset:0;background:linear-gradient(#120a07 14%,transparent 42%),radial-gradient(ellipse at 50% 80%,transparent 35%,#000b 75%)}
 .pane{left:760px;top:250px;width:190px;height:230px;border:14px solid #20120a;border-radius:96px 96px 4px 4px;background:linear-gradient(#0b1430,#24345e);box-shadow:0 0 0 3px #4a2c18,0 10px 24px #000a;overflow:hidden}
 .pane::before,.pane::after{content:"";position:absolute;background:#20120a}
 .pane::before{left:50%;top:0;bottom:0;width:7px;margin-left:-3px}.pane::after{top:55%;left:0;right:0;height:7px}

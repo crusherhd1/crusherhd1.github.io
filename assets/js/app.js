@@ -23,7 +23,7 @@ function markdown(src){
   return src.replace(/\n(?=\^ )/g,'\n\n').split(/\n\s*\n/).map(block=>{
     const l=block.split('\n').filter(x=>x.trim()); if(!l.length)return '';
     let m;
-    if((m=l[0].match(/^\{portre:(.+)\}$/)))return `<img class="paste portrait" data-img="ink:${m[1]}" data-full="color:${m[1]}" alt="Soren'in karakalemi">`+markdown(l.slice(1).join('\n'));
+    if((m=l[0].match(/^\{resim:([^|}]+)\|([^|}]+)(?:\|([^}]*))?\}$/)))return `<figure class="taped${m[1].startsWith('k-')&&!/-(altar|combat|falls|inn|leech|wall|twins|drums|forest|creature)$/.test(m[1])||m[1].endsWith('karakalem')||m[1]==='k-forest'?' tall':''}"><img data-img="${m[1]}" data-full="${m[2]}" alt="${esc(m[3]||'Soren\'in çizimi')}">${m[3]?`<figcaption>${inline(m[3])}</figcaption>`:''}</figure>`+markdown(l.slice(1).join('\n'));
     if(l[0]==='{daireler}')return CIRCLES+markdown(l.slice(1).join('\n'));
     if(l[0]==='---')return '<hr>'+markdown(l.slice(1).join('\n'));
     if(l.every(x=>/^\s*- /.test(x)))return '<ul>'+l.map(x=>`<li>${inline(x.replace(/^\s*- /,''))}</li>`).join('')+'</ul>';

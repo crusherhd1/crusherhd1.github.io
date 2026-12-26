@@ -8,7 +8,7 @@ A D&D campaign site with a two-sided landing page and two versions. The menu on 
 | `wiki.html` | **Teneris Wiki**: every article, written as an encyclopedia |
 | `seyahatname.html` | **Soren'in Seyahatnamesi**: only what Soren knows, in his own notes |
 
-Old links of the form `/#/Article` are forwarded to the wiki. `assets/img/ekran.jpg` is the picture on the tablet screen.
+Old links of the form `/#/Article` are forwarded to the wiki. `assets/img/ekran.jpg` is the picture on the tablet screen. The paintings in `assets/img/*.webp` are crops of the campaign artwork; the `k-` files are pencil-style versions used in the notebook. In `defter/` entries, `{resim:k-altar|s-altar|caption}` tapes a drawing into the page.
 
 ## Folders
 

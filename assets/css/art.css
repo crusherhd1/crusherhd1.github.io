@@ -1,0 +1,40 @@
+/* The paintings: wiki banners, cards and gallery; taped drawings in the notebook. */
+.banner,.hero{display:flex;gap:18px;align-items:flex-end;background:#17213c center/cover;margin:-30px calc(-1*clamp(16px,4vw,52px)) 26px;padding:0 clamp(16px,4vw,52px) 18px;min-height:clamp(220px,34vw,370px);position:relative;color:#f6ecc9;box-shadow:inset 0 -130px 90px -50px #0b1022f2;border-bottom:3px double #c6a052}
+.hero{min-height:clamp(250px,40vw,440px)}
+.banner h1,.hero h1{color:#fbf1cf;text-shadow:0 2px 12px #000}
+.hero h1{font-size:clamp(2.3rem,5vw,3.6rem)}
+.banner .from,.hero p{color:#e9ddb8;margin:4px 0 0;font:.98rem Source,sans-serif;text-shadow:0 1px 6px #000}
+.banner .pennant,.hero .pennant{position:absolute;top:0;margin:0}
+.banner>div,.hero>div{position:relative}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards a{display:flex;align-items:flex-end;min-height:170px;background:#17213c center/cover;border:1px solid #c6a052;text-decoration:none;color:#fbf1cf;box-shadow:inset 0 -90px 60px -30px #0b1022ee;transition:translate .25s,box-shadow .25s,filter .25s}
+.cards.two a{min-height:210px}
+.cards a:hover{translate:0 -4px;filter:brightness(1.14);box-shadow:inset 0 -90px 60px -30px #0b1022ee,0 14px 26px #0005}
+.cards span{display:block;padding:10px 14px;text-shadow:0 1px 8px #000}
+.cards b{display:block;font:700 1.08rem/1.25 Pagella,serif}
+.cards small{font:.85rem Source,sans-serif;color:#e4d5a8}
+figure.art{margin:1em 0 1.4em;display:flow-root}
+figure.art img{display:block;max-width:100%;max-height:520px;width:auto;height:auto;border:1px solid var(--brass);padding:4px;background:var(--panel);cursor:zoom-in;transition:filter .3s}
+figure.art img:hover{filter:brightness(1.1) saturate(1.1)}
+figure.art figcaption{font:italic .95rem Crimson,serif;color:var(--soft);margin-top:4px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 16px;align-items:end;display:grid;clear:none}
+.pair figure.art img{width:100%;max-height:420px;object-fit:cover}
+.gallery{columns:2 280px;column-gap:16px}
+.gallery figure.art{margin:0 0 14px;break-inside:avoid}
+.gallery figure.art img{width:100%;max-height:none}
+.shell nav a img{width:24px;height:24px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;border:1px solid var(--brass)}
+#peek img{display:block;width:100%;height:120px;object-fit:cover;object-position:50% 30%;margin-bottom:8px}
+@media(max-width:900px){.cards,.cards.two{grid-template-columns:1fr}.banner,.hero{margin-top:-30px}.banner .pennant,.hero .pennant{display:none}}
+
+/* notebook */
+.taped{position:relative;width:fit-content;max-width:94%;margin:8px auto 18px;padding:18px 7px 6px;background:#f4ecd6;box-shadow:0 4px 12px #0005;rotate:-1.3deg;break-inside:avoid;transition:rotate .25s,scale .25s,box-shadow .25s}
+.taped:nth-of-type(even){rotate:1.4deg}
+.taped::before{content:"";position:absolute;left:50%;top:2px;width:86px;height:18px;margin-left:-43px;background:#e6d39ab8;box-shadow:0 1px 3px #0003;rotate:-3deg}
+.taped:hover{rotate:0deg;scale:1.025;box-shadow:0 12px 24px #0006}
+.flow .taped img{display:block;max-width:100%;max-height:calc(var(--ph) * .42);width:auto;cursor:zoom-in}
+.flow .taped.tall img{max-height:calc(var(--ph) * .5)}
+.taped figcaption{text-align:center;font-size:.85em;color:var(--soft);line-height:1.2;padding-top:3px}
+.desk~.cover,body:has(.desk){--room:url(../img/bg-inn.webp)}
+body:has(.desk){background:linear-gradient(#0d0806c4,#0d0806e6),var(--room) center/cover fixed,#140e0d}
+.cover{background:linear-gradient(#0d0806b0,#0d0806e0),var(--room,none) center/cover,#140e0d}
