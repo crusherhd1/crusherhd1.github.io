@@ -26,13 +26,13 @@ function home(){
   const list=ids=>'<ul>'+ids.map(i=>`<li>${link(i)}</li>`).join('')+'</ul>';
   const card=(id,art,sub)=>`<a href="${href(id)}" data-art="${art}"><span><b>${esc(byId[id].title)}</b><small>${sub}</small></span></a>`;
   return `<div class="hero" data-art="hero-party">${pennant('Dünya')}<div><h1>Teneris Wiki</h1><p>Sürgün Toprakları kampanyasının ansiklopedisi, 315 ZGS</p></div></div>
-<p class="lead">${link('Teneris')}, ${link('İmparatorluk','Kızıl Kartal İmparatorluğu')}'nun hüküm sürdüğü karanlık bir diyardır. Hikâye, ${link('Akşelale')}'nin güneyindeki ${link('Gümüşgeçit')} kasabasında başlar: pazarda boşanan atlar beş yabancıyı aynı masaya oturtur. Aynı gün kayıp oduncuların peşine düşerler ve ${link('Karakoru')}'nun altında, anahtar deliği olmayan ${link('Mühürlü Kapı','bir kapının')} önüne varırlar.</p>
+<p class="lead">${link('Teneris')}, ${link('İmparatorluk','Kızıl Kartal İmparatorluğu')}'nun hüküm sürdüğü karanlık bir diyardır. Hikâye, ${link('Akşelale')}'nin güneyindeki ${link('Gümüşgeçit')} kasabasında başlar: pazarda boşanan atlar beş yabancıyı aynı masaya oturtur. Aynı gün kayıp oduncuların peşine düşerler ve ${link('Karakoru')}'nun altında, anahtar deliği olmayan ${link('Mühürlü Kapı','bir kapının')} önüne varırlar. Kapının ardından ${link('Sessiz Eller')} çıkagelir; ${link('Soren Faelor','Soren')} kardeşi ${link('Toren Faelor','Toren')}'i onların kampında, ölü bulur.</p>
 <div class="map"><div class="in"><img data-img="map" alt="Sürgün Toprakları haritası">${pins}</div></div>
 <p class="note">Haritadaki işaretler ilgili maddeyi açar. Gümüşgeçit işaretli değildir; Ak Şelale eyaletinin güneyindedir.</p>
 <h2>Grup</h2><ul class="company">${party}</ul>
-<h2>Seanslar</h2><div class="cards two">${card('seans-0','b-karakoru','Pazardan mahzene')}${card('seans-1','s-combat','Tünel, sunak ve kapı')}</div>
+<h2>Seanslar</h2><div class="cards">${card('seans-0','b-karakoru','Pazardan mahzene')}${card('seans-1','s-combat','Tünel, sunak ve kapı')}${card('seans-2','b-gate','Sikke ve Sessiz Eller')}</div>
 <h2>Sahneler</h2><div class="cards">${card('Akşelale','s-falls','Elf etkisindeki güney eyaleti')}${card('Nehirsonu Hanı','s-inn','Herkesin tanıştığı masa')}${card('Galeri','s-twins','Bütün resimler')}</div>
-<div class="cols"><section><h2>Açık görevler</h2><ul><li>${link('Yağız')}'ı bulmak</li><li>${link('Mühürlü Kapı')}'nın ardını öğrenmek</li><li>Kayıp ${link('Karakoru Ormancıları','oduncuların')} akıbetini çözmek</li></ul></section>
+<div class="cols"><section><h2>Açık görevler</h2><ul><li>${link('Toren Faelor','Toren')}'in uyarısının nedenini anlamak</li><li>${link('Mühürlü Kapı')}'nın ardını öğrenmek</li><li>${link('Sessiz Eller Komutanı','Komutanın')} istediği mektup</li></ul></section>
 <section><h2>Çözülmeyenler</h2>${list(['Açık Sorular','Teoriler'])}</section></div>`;
 }
 
@@ -40,7 +40,8 @@ function article(p){
   let toc='';
   if(p.heads.length>1) toc=`<details class="toc" open><summary>İçindekiler</summary>${p.heads.map(h=>`<a href="${href(p.id)}" data-sec="${h[0]}" class="l${h[1]}">${h[2]}</a>`).join('')}</details>`;
   const back=p.back.length?`<div class="back"><h2>Bu maddeye bağlananlar</h2><ul class="chips">${p.back.map(i=>`<li>${link(i)}</li>`).join('')}</ul></div>`:'';
-  const pager=p.id==='seans-0'?`<div class="pager"><span></span><span>Sonraki: ${link('seans-1')}</span></div>`:p.id==='seans-1'?`<div class="pager"><span>Önceki: ${link('seans-0')}</span></div>`:'';
+  const sessions=DATA.pages.filter(x=>x.id.startsWith('seans-')).map(x=>x.id),n=sessions.indexOf(p.id);
+  const pager=n<0?'':`<div class="pager"><span>${n?'Önceki: '+link(sessions[n-1]):''}</span><span>${sessions[n+1]?'Sonraki: '+link(sessions[n+1]):''}</span></div>`;
   const head=`<div>${pennant(p.cat)}<div><h1>${esc(p.title)}</h1><p class="from">${p.cat}, ${p.kind.toLocaleLowerCase('tr')}</p></div></div>`;
   return `${p.banner?head.replace('<div>',`<div class="banner" data-art="${p.banner}" style="background-position:50% ${p.focus*100}%">`):head.replace('<div>','<div class="head">')}${infobox(p)}<div class="body">${toc}${p.html}</div>${pager}${back}`;
 }

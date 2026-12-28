@@ -28,7 +28,7 @@ Old links of the form `/#/Article` are forwarded to the wiki. `assets/img/ekran.
 # Kapının ardı
 tarih: 315 ZGS, sonbahar
 
-Buraya Soren'in yazdıkları. [[Yağız]] gibi adlar bağlantıya döner.
+Buraya Soren'in yazdıkları. [[Toren]] gibi adlar bağlantıya döner.
 ```
 
 2. Add its file name on its own line in `defter/liste.txt`.

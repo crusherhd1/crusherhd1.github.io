@@ -19,7 +19,7 @@ const DATA={
      "<a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a> altındaki taş mahzen"
     ]
    ],
-   "html": "<p>Macera, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a> pazarında atların kontrolden çıkmasıyla başladı ve beş yabancının <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'daki bir mahzende, göğsünden konuşan bir <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratık</a>la yüzleşmesiyle bitti.</p>\n<h2 id=\"b0\">Pazar meydanı</h2>\n<p>Bir pazar sabahı atlar kalabalığın üzerine sürüldü. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> atları durdururken <a class=\"wl\" href=\"#/Kaine\">Kaine</a> küçük bir çocuğu kurtardı; <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ve Lucian da birini ezilmekten aldı. Atları süren yük taşıyıcı tüccar <a class=\"wl\" href=\"#/Edgar\">Edgar</a> düşüp başını çarptı ve bayıldı. Muhafız <a class=\"wl\" href=\"#/Robert\">Robert</a>, yardımlarının karşılığı olarak Logan ve Lucian'ı hana davet etti; adını verirlerse istedikleri kadar içebileceklerdi.</p>\n<p>Kargaşa sırasında <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, Logan'ın kesesinden bir altın aşırdı. Peşine düşen Kaine'e ise on bronz karşılığında şehir çapında bir arama hizmeti sattı.</p>\n<h2 id=\"b1\">Nehirsonu Hanı</h2>\n<p>Soren ve Kaine, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> ile karşılaştıktan sonra birlikte <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'na gittiler. Handa boş masa yoktu; üçü, Logan ile Lucian'ın masasına oturtuldu. Beş kişi ilk kez burada bir araya geldi. Lucian bu emrivakiden hiç hoşlanmadı. Kaine'in notlarında, <a class=\"wl\" href=\"#/Ferdi\">Ferdi</a> diye anılan biriyle yaptığı bir kitap sohbeti de geçer.</p>\n<figure class=\"art\"><img data-img=\"s-inn\" loading=\"lazy\" alt=\"Nehir kasabasında bir han akşamı.\"><figcaption>Nehir kasabasında bir han akşamı.</figcaption></figure><h2 id=\"b2\">Haber ve görev</h2>\n<p>Marangoz çırağı <a class=\"wl\" href=\"#/Elias\">Elias</a> çamur içinde hana dalıp <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> yönünden perişan bir adamın geldiğini anlattı. Adam, ormanda bir şeyin onu sürekli takip ettiğini söylüyordu; muhafız başı <a class=\"wl\" href=\"#/Darius\">Darius</a> onu alıp götürmüştü.</p>\n<p>Ardından orman sorumlusu <a class=\"wl\" href=\"#/Samuel\">Samuel</a> Soren'i buldu. Oduncular kayboluyordu ve araştırmaya gönderdiği <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>, Soren'in ikiz kardeşi, dönmemişti. Samuel ona <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçmemesini tembihlemişti. Gruba korucu <a class=\"wl\" href=\"#/Rowan\">Rowan</a> rehber olarak katıldı.</p>\n<h2 id=\"b3\">Ormanda</h2>\n<p>Açıklıkta kuş sesleri kesilmişti. Geride devrilmiş bir el arabası, ağaca saplı bir ok ve kırık bir fener vardı. Ana yoldan ayrılan grup bir oduncu kampına ulaştı; meşale söndü ve Soren bir ayı kapanına bastı. Kampta karşılarına çıkan oduncular <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a>, Yağız'ın ormana yalnız girmediğini söyleyip kuzey patikasını gösterdiler. Bir gün önce ağaçların arasında insana benzeyen ama fazlasıyla uzun, zayıf ve kambur bir şey gördüklerini de anlattılar. Balthasar, kaybolanların ardında silüet bıraktığına dair bir şey okuduğunu hatırladı.</p>\n<h2 id=\"b4\">İzler ve ölü oduncu</h2>\n<p>Patikada Yağız'ın bilekliği ve ayak izleri bulundu; yaratık bir gün arayla aynı yöne gitmişti. İleride duyulan üç vuruşluk ritmik ses, devrilmiş bir arabanın rüzgârda çarpan tekerleğinden geliyordu. Arabanın altında kayıp üç oduncudan biri ölü yatıyordu. Göğsü, hayvan olmayan pençeli bir şey tarafından içinden bir şey alınmak istercesine parçalanmıştı. Üzerinden bir kese ve aceleyle yazılmış bir not çıktı:</p>\n<blockquote>\n<p>Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum.</p>\n</blockquote>\n<p>Balthasar tehdidin büyük ihtimalle yürüyen bir ölü, küçük ihtimalle bu dünyaya ait olmayan bir varlık olduğunu değerlendirdi.</p>\n<figure class=\"art\"><img data-img=\"s-forest\" loading=\"lazy\" alt=\"Soren ve Yağız, ormanda.\"><figcaption>Soren ve Yağız, ormanda.</figcaption></figure><h2 id=\"b5\">Mahzen</h2>\n<p>Eski kesim binasının yanındaki taş kapıdan aşağı inildi. Karşılarındaki varlık önce “Gidin, gidin!” dedi, sonra başını eğip onları tanımaya çalışır gibi baktı ve göğsünden defalarca <strong>“Soren!”</strong> diye bağırdı. Logan ve Kaine'in notlarında sahne yaratığın bir adım atmasıyla kesilir; Soren'in notlarına göre ise yaratık sisin içinde kayboldu.</p>\n",
+   "html": "<p>Macera, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a> pazarında atların kontrolden çıkmasıyla başladı ve beş yabancının <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'daki bir mahzende, göğsünden konuşan bir <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratık</a>la yüzleşmesiyle bitti.</p>\n<h2 id=\"b0\">Pazar meydanı</h2>\n<p>Bir pazar sabahı atlar kalabalığın üzerine sürüldü. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> atları durdururken <a class=\"wl\" href=\"#/Kaine\">Kaine</a> küçük bir çocuğu kurtardı; <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ve Lucian da birini ezilmekten aldı. Atları süren yük taşıyıcı tüccar <a class=\"wl\" href=\"#/Edgar\">Edgar</a> düşüp başını çarptı ve bayıldı. Muhafız <a class=\"wl\" href=\"#/Robert\">Robert</a>, yardımlarının karşılığı olarak Logan ve Lucian'ı hana davet etti; adını verirlerse istedikleri kadar içebileceklerdi.</p>\n<p>Kargaşa sırasında <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, Logan'ın kesesinden bir altın aşırdı. Peşine düşen Kaine'e ise on bronz karşılığında şehir çapında bir arama hizmeti sattı.</p>\n<h2 id=\"b1\">Nehirsonu Hanı</h2>\n<p>Soren ve Kaine, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> ile karşılaştıktan sonra birlikte <a class=\"wl\" href=\"#/Nehirsonu%20Han%C4%B1\">Nehirsonu Hanı</a>'na gittiler. Handa boş masa yoktu; üçü, Logan ile Lucian'ın masasına oturtuldu. Beş kişi ilk kez burada bir araya geldi. Lucian bu emrivakiden hiç hoşlanmadı. Kaine'in notlarında, <a class=\"wl\" href=\"#/Ferdi\">Ferdi</a> diye anılan biriyle yaptığı bir kitap sohbeti de geçer.</p>\n<figure class=\"art\"><img data-img=\"s-inn\" loading=\"lazy\" alt=\"Nehir kasabasında bir han akşamı.\"><figcaption>Nehir kasabasında bir han akşamı.</figcaption></figure><h2 id=\"b2\">Haber ve görev</h2>\n<p>Marangoz çırağı <a class=\"wl\" href=\"#/Elias\">Elias</a> çamur içinde hana dalıp <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> yönünden perişan bir adamın geldiğini anlattı. Adam, ormanda bir şeyin onu sürekli takip ettiğini söylüyordu; muhafız başı <a class=\"wl\" href=\"#/Darius\">Darius</a> onu alıp götürmüştü.</p>\n<p>Ardından orman sorumlusu <a class=\"wl\" href=\"#/Samuel\">Samuel</a> Soren'i buldu. Oduncular kayboluyordu ve araştırmaya gönderdiği <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>, Soren'in ikiz kardeşi, dönmemişti. Samuel ona <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçmemesini tembihlemişti. Gruba korucu <a class=\"wl\" href=\"#/Rowan\">Rowan</a> rehber olarak katıldı.</p>\n<h2 id=\"b3\">Ormanda</h2>\n<p>Açıklıkta kuş sesleri kesilmişti. Geride devrilmiş bir el arabası, ağaca saplı bir ok ve kırık bir fener vardı. Ana yoldan ayrılan grup bir oduncu kampına ulaştı; meşale söndü ve Soren bir ayı kapanına bastı. Kampta karşılarına çıkan oduncular <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a>, Toren'ın ormana yalnız girmediğini söyleyip kuzey patikasını gösterdiler. Bir gün önce ağaçların arasında insana benzeyen ama fazlasıyla uzun, zayıf ve kambur bir şey gördüklerini de anlattılar. Balthasar, kaybolanların ardında silüet bıraktığına dair bir şey okuduğunu hatırladı.</p>\n<h2 id=\"b4\">İzler ve ölü oduncu</h2>\n<p>Patikada Toren'ın bilekliği ve ayak izleri bulundu; yaratık bir gün arayla aynı yöne gitmişti. İleride duyulan üç vuruşluk ritmik ses, devrilmiş bir arabanın rüzgârda çarpan tekerleğinden geliyordu. Arabanın altında kayıp üç oduncudan biri ölü yatıyordu. Göğsü, hayvan olmayan pençeli bir şey tarafından içinden bir şey alınmak istercesine parçalanmıştı. Üzerinden bir kese ve aceleyle yazılmış bir not çıktı:</p>\n<blockquote>\n<p>Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum.</p>\n</blockquote>\n<p>Balthasar tehdidin büyük ihtimalle yürüyen bir ölü, küçük ihtimalle bu dünyaya ait olmayan bir varlık olduğunu değerlendirdi.</p>\n<figure class=\"art\"><img data-img=\"s-forest\" loading=\"lazy\" alt=\"Soren ve Toren, ormanda.\"><figcaption>Soren ve Toren, ormanda.</figcaption></figure><h2 id=\"b5\">Mahzen</h2>\n<p>Eski kesim binasının yanındaki taş kapıdan aşağı inildi. Karşılarındaki varlık önce “Gidin, gidin!” dedi, sonra başını eğip onları tanımaya çalışır gibi baktı ve göğsünden defalarca <strong>“Soren!”</strong> diye bağırdı. Logan ve Kaine'in notlarında sahne yaratığın bir adım atmasıyla kesilir; Soren'in notlarına göre ise yaratık sisin içinde kayboldu.</p>\n",
    "heads": [
     [
      "b0",
@@ -56,7 +56,7 @@ const DATA={
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Macera, Gümüşgeçit pazarında atların kontrolden çıkmasıyla başladı ve beş yabancının Karakoru'daki bir mahzende, göğsünden konuşan bir yaratık la yüzleşmesiyle bitti. Pazar meydanı Bir pazar sabahı atlar kalabalığın üzerine sürüldü. Lucian atları durdururken Kaine küçük bir çocuğu kurtardı; Logan ve Lucian da birini ezilmekten aldı. Atları süren yük taşıyıcı tüccar Edgar düşüp başını çarptı ve bayıldı. Muhafız Robert, yardımlarının karşılığı olarak Logan ve Lucian'ı hana davet etti; adını verirlerse istedikleri kadar içebileceklerdi. Kargaşa sırasında Soren, Logan'ın kesesinden bir altın aşırdı. Peşine düşen Kaine'e ise on bronz karşılığında şehir çapında bir arama hizmeti sattı. Nehirsonu Hanı Soren ve Kaine, Balthasar ile karşılaştıktan sonra birlikte Nehirsonu Hanı'na gittiler. Handa boş masa yoktu; üçü, Logan ile Lucian'ın masasına oturtuldu. Beş kişi ilk kez burada bir araya geldi. Lucian bu emrivakiden hiç hoşlanmadı. Kaine'in notlarında, Ferdi diye anılan biriyle yaptığı bir kitap sohbeti de geçer. Nehir kasabasında bir han akşamı. Haber ve görev Marangoz çırağı Elias çamur içinde hana dalıp Karakoru yönünden perişan bir adamın geldiğini anlattı. Adam, ormanda bir şeyin onu sürekli takip ettiğini söylüyordu; muhafız başı Darius onu alıp götürmüştü. Ardından orman sorumlusu Samuel Soren'i buldu. Oduncular kayboluyordu ve araştırmaya gönderdiği Yağız, Soren'in ikiz kardeşi, dönmemişti. Samuel ona Kesim Alanı'nı geçmemesini tembihlemişti. Gruba korucu Rowan rehber olarak katıldı. Ormanda Açıklıkta kuş sesleri kesilmişti. Geride devrilmiş bir el arabası, ağaca saplı bir ok ve kırık bir fener vardı. Ana yoldan ayrılan grup bir oduncu kampına ulaştı; meşale söndü ve Soren bir ayı kapanına bastı. Kampta karşılarına çıkan oduncular Harl ve Ovin, Yağız'ın ormana yalnız girmediğini söyleyip kuzey patikasını gösterdiler. Bir gün önce ağaçların arasında insana benzeyen ama fazlasıyla uzun, zayıf ve kambur bir şey gördüklerini de anlattılar. Balthasar, kaybolanların ardında silüet bıraktığına dair bir şey okuduğunu hatırladı. İzler ve ölü oduncu Patikada Yağız'ın bilekliği ve ayak izleri bulundu; yaratık bir gün arayla aynı yöne gitmişti. İleride duyulan üç vuruşluk ritmik ses, devrilmiş bir arabanın rüzgârda çarpan tekerleğinden geliyordu. Arabanın altında kayıp üç oduncudan biri ölü yatıyordu. Göğsü, hayvan olmayan pençeli bir şey tarafından içinden bir şey alınmak istercesine parçalanmıştı. Üzerinden bir kese ve aceleyle yazılmış bir not çıktı: Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum. Balthasar tehdidin büyük ihtimalle yürüyen bir ölü, küçük ihtimalle bu dünyaya ait olmayan bir varlık olduğunu değerlendirdi. Soren ve Yağız, ormanda. Mahzen Eski kesim binasının yanındaki taş kapıdan aşağı inildi. Karşılarındaki varlık önce “Gidin, gidin!” dedi, sonra başını eğip onları tanımaya çalışır gibi baktı ve göğsünden defalarca “Soren!” diye bağırdı. Logan ve Kaine'in notlarında sahne yaratığın bir adım atmasıyla kesilir; Soren'in notlarına göre ise yaratık sisin içinde kayboldu.",
+   "text": "Macera, Gümüşgeçit pazarında atların kontrolden çıkmasıyla başladı ve beş yabancının Karakoru'daki bir mahzende, göğsünden konuşan bir yaratık la yüzleşmesiyle bitti. Pazar meydanı Bir pazar sabahı atlar kalabalığın üzerine sürüldü. Lucian atları durdururken Kaine küçük bir çocuğu kurtardı; Logan ve Lucian da birini ezilmekten aldı. Atları süren yük taşıyıcı tüccar Edgar düşüp başını çarptı ve bayıldı. Muhafız Robert, yardımlarının karşılığı olarak Logan ve Lucian'ı hana davet etti; adını verirlerse istedikleri kadar içebileceklerdi. Kargaşa sırasında Soren, Logan'ın kesesinden bir altın aşırdı. Peşine düşen Kaine'e ise on bronz karşılığında şehir çapında bir arama hizmeti sattı. Nehirsonu Hanı Soren ve Kaine, Balthasar ile karşılaştıktan sonra birlikte Nehirsonu Hanı'na gittiler. Handa boş masa yoktu; üçü, Logan ile Lucian'ın masasına oturtuldu. Beş kişi ilk kez burada bir araya geldi. Lucian bu emrivakiden hiç hoşlanmadı. Kaine'in notlarında, Ferdi diye anılan biriyle yaptığı bir kitap sohbeti de geçer. Nehir kasabasında bir han akşamı. Haber ve görev Marangoz çırağı Elias çamur içinde hana dalıp Karakoru yönünden perişan bir adamın geldiğini anlattı. Adam, ormanda bir şeyin onu sürekli takip ettiğini söylüyordu; muhafız başı Darius onu alıp götürmüştü. Ardından orman sorumlusu Samuel Soren'i buldu. Oduncular kayboluyordu ve araştırmaya gönderdiği Toren, Soren'in ikiz kardeşi, dönmemişti. Samuel ona Kesim Alanı'nı geçmemesini tembihlemişti. Gruba korucu Rowan rehber olarak katıldı. Ormanda Açıklıkta kuş sesleri kesilmişti. Geride devrilmiş bir el arabası, ağaca saplı bir ok ve kırık bir fener vardı. Ana yoldan ayrılan grup bir oduncu kampına ulaştı; meşale söndü ve Soren bir ayı kapanına bastı. Kampta karşılarına çıkan oduncular Harl ve Ovin, Toren'ın ormana yalnız girmediğini söyleyip kuzey patikasını gösterdiler. Bir gün önce ağaçların arasında insana benzeyen ama fazlasıyla uzun, zayıf ve kambur bir şey gördüklerini de anlattılar. Balthasar, kaybolanların ardında silüet bıraktığına dair bir şey okuduğunu hatırladı. İzler ve ölü oduncu Patikada Toren'ın bilekliği ve ayak izleri bulundu; yaratık bir gün arayla aynı yöne gitmişti. İleride duyulan üç vuruşluk ritmik ses, devrilmiş bir arabanın rüzgârda çarpan tekerleğinden geliyordu. Arabanın altında kayıp üç oduncudan biri ölü yatıyordu. Göğsü, hayvan olmayan pençeli bir şey tarafından içinden bir şey alınmak istercesine parçalanmıştı. Üzerinden bir kese ve aceleyle yazılmış bir not çıktı: Onları hâlâ kesim alanının altında tutuyorlar. Seslerini hâlâ duyabiliyorum. Balthasar tehdidin büyük ihtimalle yürüyen bir ölü, küçük ihtimalle bu dünyaya ait olmayan bir varlık olduğunu değerlendirdi. Soren ve Toren, ormanda. Mahzen Eski kesim binasının yanındaki taş kapıdan aşağı inildi. Karşılarındaki varlık önce “Gidin, gidin!” dedi, sonra başını eğip onları tanımaya çalışır gibi baktı ve göğsünden defalarca “Soren!” diye bağırdı. Logan ve Kaine'in notlarında sahne yaratığın bir adım atmasıyla kesilir; Soren'in notlarına göre ise yaratık sisin içinde kayboldu.",
    "banner": "b-karakoru",
    "focus": 0.3,
    "back": [
@@ -82,7 +82,7 @@ const DATA={
      "<a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'nın önü"
     ]
    ],
-   "html": "<p>Aynı akşam grup tünelde savaştı, rehberini kaybetti, iki kez kendi içinden vuruldu ve sonunda bir <a class=\"wl\" href=\"#/Sunak\">sunağı</a> uyandırdı.</p>\n<h2 id=\"b0\">Tünelde savaş</h2>\n<p><a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Yaratık</a> <a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ın üzerine atlayıp onu parçaladı. Ardından <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e dönüp “Seni hatırlıyorum” dedi; karnında dişli bir ağız açıldı ve <strong>“Sessizlik!”</strong> çığlığı grubun zihnini yaktı. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> çatışmadan çekildi, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in ateşi dostlarını da yakaladı, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> en önde durdu. Soren büyüsünü el çabukluğu gibi göstererek yaratığın ayağına ip doladı. Yaratık ağır yaralanınca “Henüz değil, <strong>KAPI!</strong>” diye bağırdı; Kaine ipi bağlayıp onu bayılttı.</p>\n<figure class=\"art\"><img data-img=\"s-combat\" loading=\"lazy\" alt=\"Yaratığın çığlığı tüneli sarsarken.\"><figcaption>Yaratığın çığlığı tüneli sarsarken.</figcaption></figure><h2 id=\"b1\">Sülükler</h2>\n<p>Ortaya dişli <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülükler</a> çıktı. Kaine ateşli yumruğuyla tüneli aydınlatınca ucunda aşağı inen bir çukur görüldü. Bir sülük Logan'ın zihnine “Buradan kimsenin geçmesine izin verme, kapıyı koru” diye fısıldadı ve zehriyle onu yere serecek hâle getirdi. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> sülüğü rapierinin kabzasıyla ezip Logan'ı tokatlayarak ayılttı. Logan ayılınca ozanın üstüne kustu.</p>\n<figure class=\"art\"><img data-img=\"s-leech\" loading=\"lazy\" alt=\"Logan’ın kolundaki sülükler.\"><figcaption>Logan’ın kolundaki sülükler.</figcaption></figure><h2 id=\"b2\">Bağlı beden</h2>\n<p>Balthasar, Rowan'dan kalan ipi Soren'e verdi ve beden sıkıca bağlandı. Bu, oduncu kıyafetli, <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a> nişanı taşıyan bir insandı; göğsündeki kara dokuların arasında hâlâ canlı dokular vardı. Balthasar onu uyandırdı, Lucian da itiraza rağmen doğruluk büyüsü yaptı.</p>\n<h2 id=\"b3\">Kontrol kaybı</h2>\n<p>Soren çukurda <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ın oklarını ve pelerinini görünce paniğe kapılıp Logan'ı çağırdı. Tam o anda Logan'ın kafasında “Kardeşini öldürecekler” sesi yankılandı. Bir eliyle kolyesini tutarak Lucian'a kılıç savurdu. Bağlı yaratık yeniden bağırdı ve Lucian ölümün eşiğine geldi. Soren yarasını sarmaya çalışırken kendisi de yıkıldı. Kaine Logan'ı stabilize etti. Logan olanların hiçbirini hatırlamadı.</p>\n<h2 id=\"b4\">İki beden ve illüzyon</h2>\n<p>İleride biri ölü, biri sağ iki oduncu bulundu; hiçbiri Yağız değildi. Ölünün üzerinden paslı bir çakı, bir Karakoru nişanı ve “Aşağıdan sesler geliyor” yazan kirli bir not çıktı. Sağ kalan, “Önce anlamadık, sonra yardım istediler. Ben de annemin sesini duydum” dedi, kapıyı açmamaları için uyardı ve Logan'a paslı bir anahtar verdi. Taş duvarın aslında bir <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a> olduğu anlaşıldı.</p>\n<figure class=\"art\"><img data-img=\"s-wall\" loading=\"lazy\" alt=\"Taş görünümlü yanılsamanın iki yanı.\"><figcaption>Taş görünümlü yanılsamanın iki yanı.</figcaption></figure><h2 id=\"b5\">Sunak ve kapı</h2>\n<p>Duvarın ardında bir <a class=\"wl\" href=\"#/Sunak\">Sunak</a> ve anahtar deliği olmayan bir <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a> vardı. Balthasar merakına yenilip sunağa bir sikke koydu. Zeminde halkalar kapıya doğru ilerledi, üç daire döndü, biri gecikti. Kapının ardından üç darbe ve yaşlı bir ses duyuldu:</p>\n<blockquote>\n<p>Nihayet birileri hatırladı.</p>\n</blockquote>\n<p>Daha yakından ikinci bir söz geldi: “Ama neden... onu geri getirdiniz?” Sunağın altı çatlarken karanlıkta iki göz belirdi. Seans burada bitti.</p>\n<div class=\"pair\"><figure class=\"art\"><img data-img=\"s-altar\" loading=\"lazy\" alt=\"Halkalar dönerken karanlıkta beliren gözler.\"><figcaption>Halkalar dönerken karanlıkta beliren gözler.</figcaption></figure><figure class=\"art\"><img data-img=\"s-party\" loading=\"lazy\" alt=\"Grup, sunağın başında.\"><figcaption>Grup, sunağın başında.</figcaption></figure></div>",
+   "html": "<p>Aynı akşam grup tünelde savaştı, rehberini kaybetti, iki kez kendi içinden vuruldu ve sonunda bir <a class=\"wl\" href=\"#/Sunak\">sunağı</a> uyandırdı.</p>\n<h2 id=\"b0\">Tünelde savaş</h2>\n<p><a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Yaratık</a> <a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ın üzerine atlayıp onu parçaladı. Ardından <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e dönüp “Seni hatırlıyorum” dedi; karnında dişli bir ağız açıldı ve <strong>“Sessizlik!”</strong> çığlığı grubun zihnini yaktı. <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> çatışmadan çekildi, <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in ateşi dostlarını da yakaladı, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> en önde durdu. Soren büyüsünü el çabukluğu gibi göstererek yaratığın ayağına ip doladı. Yaratık ağır yaralanınca “Henüz değil, <strong>KAPI!</strong>” diye bağırdı; Kaine ipi bağlayıp onu bayılttı.</p>\n<figure class=\"art\"><img data-img=\"s-combat\" loading=\"lazy\" alt=\"Yaratığın çığlığı tüneli sarsarken.\"><figcaption>Yaratığın çığlığı tüneli sarsarken.</figcaption></figure><h2 id=\"b1\">Sülükler</h2>\n<p>Ortaya dişli <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülükler</a> çıktı. Kaine ateşli yumruğuyla tüneli aydınlatınca ucunda aşağı inen bir çukur görüldü. Bir sülük Logan'ın zihnine “Buradan kimsenin geçmesine izin verme, kapıyı koru” diye fısıldadı ve zehriyle onu yere serecek hâle getirdi. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> sülüğü rapierinin kabzasıyla ezip Logan'ı tokatlayarak ayılttı. Logan ayılınca ozanın üstüne kustu.</p>\n<figure class=\"art\"><img data-img=\"s-leech\" loading=\"lazy\" alt=\"Logan’ın kolundaki sülükler.\"><figcaption>Logan’ın kolundaki sülükler.</figcaption></figure><h2 id=\"b2\">Bağlı beden</h2>\n<p>Balthasar, Rowan'dan kalan ipi Soren'e verdi ve beden sıkıca bağlandı. Bu, oduncu kıyafetli, <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a> nişanı taşıyan bir insandı; göğsündeki kara dokuların arasında hâlâ canlı dokular vardı. Balthasar onu uyandırdı, Lucian da itiraza rağmen doğruluk büyüsü yaptı.</p>\n<h2 id=\"b3\">Kontrol kaybı</h2>\n<p>Soren çukurda <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>'ın oklarını ve pelerinini görünce paniğe kapılıp Logan'ı çağırdı. Tam o anda Logan'ın kafasında “Kardeşini öldürecekler” sesi yankılandı. Bir eliyle kolyesini tutarak Lucian'a kılıç savurdu. Bağlı yaratık yeniden bağırdı ve Lucian ölümün eşiğine geldi. Soren yarasını sarmaya çalışırken kendisi de yıkıldı. Kaine Logan'ı stabilize etti. Logan olanların hiçbirini hatırlamadı.</p>\n<h2 id=\"b4\">İki beden ve illüzyon</h2>\n<p>İleride biri ölü, biri sağ iki oduncu bulundu; hiçbiri Toren değildi. Ölünün üzerinden paslı bir çakı, bir Karakoru nişanı ve “Aşağıdan sesler geliyor” yazan kirli bir not çıktı. Sağ kalan, “Önce anlamadık, sonra yardım istediler. Ben de annemin sesini duydum” dedi, kapıyı açmamaları için uyardı ve Logan'a paslı bir anahtar verdi. Taş duvarın aslında bir <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a> olduğu anlaşıldı.</p>\n<figure class=\"art\"><img data-img=\"s-wall\" loading=\"lazy\" alt=\"Taş görünümlü yanılsamanın iki yanı.\"><figcaption>Taş görünümlü yanılsamanın iki yanı.</figcaption></figure><h2 id=\"b5\">Sunak ve kapı</h2>\n<p>Duvarın ardında bir <a class=\"wl\" href=\"#/Sunak\">Sunak</a> ve anahtar deliği olmayan bir <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a> vardı. Balthasar merakına yenilip sunağa bir sikke koydu. Zeminde halkalar kapıya doğru ilerledi, üç daire döndü, biri gecikti. Kapının ardından üç darbe ve yaşlı bir ses duyuldu:</p>\n<blockquote>\n<p>Nihayet birileri hatırladı.</p>\n</blockquote>\n<p>Daha yakından ikinci bir söz geldi: “Ama neden... onu geri getirdiniz?” Sunağın altı çatlarken karanlıkta iki göz belirdi. Seans burada bitti.</p>\n<div class=\"pair\"><figure class=\"art\"><img data-img=\"s-altar\" loading=\"lazy\" alt=\"Halkalar dönerken karanlıkta beliren gözler.\"><figcaption>Halkalar dönerken karanlıkta beliren gözler.</figcaption></figure><figure class=\"art\"><img data-img=\"s-party\" loading=\"lazy\" alt=\"Grup, sunağın başında.\"><figcaption>Grup, sunağın başında.</figcaption></figure></div>",
    "heads": [
     [
      "b0",
@@ -119,11 +119,97 @@ const DATA={
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Aynı akşam grup tünelde savaştı, rehberini kaybetti, iki kez kendi içinden vuruldu ve sonunda bir sunağı uyandırdı. Tünelde savaş Yaratık Rowan'ın üzerine atlayıp onu parçaladı. Ardından Soren'e dönüp “Seni hatırlıyorum” dedi; karnında dişli bir ağız açıldı ve “Sessizlik!” çığlığı grubun zihnini yaktı. Balthasar çatışmadan çekildi, Kaine'in ateşi dostlarını da yakaladı, Logan en önde durdu. Soren büyüsünü el çabukluğu gibi göstererek yaratığın ayağına ip doladı. Yaratık ağır yaralanınca “Henüz değil, KAPI! ” diye bağırdı; Kaine ipi bağlayıp onu bayılttı. Yaratığın çığlığı tüneli sarsarken. Sülükler Ortaya dişli sülükler çıktı. Kaine ateşli yumruğuyla tüneli aydınlatınca ucunda aşağı inen bir çukur görüldü. Bir sülük Logan'ın zihnine “Buradan kimsenin geçmesine izin verme, kapıyı koru” diye fısıldadı ve zehriyle onu yere serecek hâle getirdi. Lucian sülüğü rapierinin kabzasıyla ezip Logan'ı tokatlayarak ayılttı. Logan ayılınca ozanın üstüne kustu. Logan’ın kolundaki sülükler. Bağlı beden Balthasar, Rowan'dan kalan ipi Soren'e verdi ve beden sıkıca bağlandı. Bu, oduncu kıyafetli, Karakoru Ormancıları nişanı taşıyan bir insandı; göğsündeki kara dokuların arasında hâlâ canlı dokular vardı. Balthasar onu uyandırdı, Lucian da itiraza rağmen doğruluk büyüsü yaptı. Kontrol kaybı Soren çukurda Yağız'ın oklarını ve pelerinini görünce paniğe kapılıp Logan'ı çağırdı. Tam o anda Logan'ın kafasında “Kardeşini öldürecekler” sesi yankılandı. Bir eliyle kolyesini tutarak Lucian'a kılıç savurdu. Bağlı yaratık yeniden bağırdı ve Lucian ölümün eşiğine geldi. Soren yarasını sarmaya çalışırken kendisi de yıkıldı. Kaine Logan'ı stabilize etti. Logan olanların hiçbirini hatırlamadı. İki beden ve illüzyon İleride biri ölü, biri sağ iki oduncu bulundu; hiçbiri Yağız değildi. Ölünün üzerinden paslı bir çakı, bir Karakoru nişanı ve “Aşağıdan sesler geliyor” yazan kirli bir not çıktı. Sağ kalan, “Önce anlamadık, sonra yardım istediler. Ben de annemin sesini duydum” dedi, kapıyı açmamaları için uyardı ve Logan'a paslı bir anahtar verdi. Taş duvarın aslında bir İllüzyon Duvarı olduğu anlaşıldı. Taş görünümlü yanılsamanın iki yanı. Sunak ve kapı Duvarın ardında bir Sunak ve anahtar deliği olmayan bir Mühürlü Kapı vardı. Balthasar merakına yenilip sunağa bir sikke koydu. Zeminde halkalar kapıya doğru ilerledi, üç daire döndü, biri gecikti. Kapının ardından üç darbe ve yaşlı bir ses duyuldu: Nihayet birileri hatırladı. Daha yakından ikinci bir söz geldi: “Ama neden... onu geri getirdiniz?” Sunağın altı çatlarken karanlıkta iki göz belirdi. Seans burada bitti. Halkalar dönerken karanlıkta beliren gözler. Grup, sunağın başında.",
+   "text": "Aynı akşam grup tünelde savaştı, rehberini kaybetti, iki kez kendi içinden vuruldu ve sonunda bir sunağı uyandırdı. Tünelde savaş Yaratık Rowan'ın üzerine atlayıp onu parçaladı. Ardından Soren'e dönüp “Seni hatırlıyorum” dedi; karnında dişli bir ağız açıldı ve “Sessizlik!” çığlığı grubun zihnini yaktı. Balthasar çatışmadan çekildi, Kaine'in ateşi dostlarını da yakaladı, Logan en önde durdu. Soren büyüsünü el çabukluğu gibi göstererek yaratığın ayağına ip doladı. Yaratık ağır yaralanınca “Henüz değil, KAPI! ” diye bağırdı; Kaine ipi bağlayıp onu bayılttı. Yaratığın çığlığı tüneli sarsarken. Sülükler Ortaya dişli sülükler çıktı. Kaine ateşli yumruğuyla tüneli aydınlatınca ucunda aşağı inen bir çukur görüldü. Bir sülük Logan'ın zihnine “Buradan kimsenin geçmesine izin verme, kapıyı koru” diye fısıldadı ve zehriyle onu yere serecek hâle getirdi. Lucian sülüğü rapierinin kabzasıyla ezip Logan'ı tokatlayarak ayılttı. Logan ayılınca ozanın üstüne kustu. Logan’ın kolundaki sülükler. Bağlı beden Balthasar, Rowan'dan kalan ipi Soren'e verdi ve beden sıkıca bağlandı. Bu, oduncu kıyafetli, Karakoru Ormancıları nişanı taşıyan bir insandı; göğsündeki kara dokuların arasında hâlâ canlı dokular vardı. Balthasar onu uyandırdı, Lucian da itiraza rağmen doğruluk büyüsü yaptı. Kontrol kaybı Soren çukurda Toren'ın oklarını ve pelerinini görünce paniğe kapılıp Logan'ı çağırdı. Tam o anda Logan'ın kafasında “Kardeşini öldürecekler” sesi yankılandı. Bir eliyle kolyesini tutarak Lucian'a kılıç savurdu. Bağlı yaratık yeniden bağırdı ve Lucian ölümün eşiğine geldi. Soren yarasını sarmaya çalışırken kendisi de yıkıldı. Kaine Logan'ı stabilize etti. Logan olanların hiçbirini hatırlamadı. İki beden ve illüzyon İleride biri ölü, biri sağ iki oduncu bulundu; hiçbiri Toren değildi. Ölünün üzerinden paslı bir çakı, bir Karakoru nişanı ve “Aşağıdan sesler geliyor” yazan kirli bir not çıktı. Sağ kalan, “Önce anlamadık, sonra yardım istediler. Ben de annemin sesini duydum” dedi, kapıyı açmamaları için uyardı ve Logan'a paslı bir anahtar verdi. Taş duvarın aslında bir İllüzyon Duvarı olduğu anlaşıldı. Taş görünümlü yanılsamanın iki yanı. Sunak ve kapı Duvarın ardında bir Sunak ve anahtar deliği olmayan bir Mühürlü Kapı vardı. Balthasar merakına yenilip sunağa bir sikke koydu. Zeminde halkalar kapıya doğru ilerledi, üç daire döndü, biri gecikti. Kapının ardından üç darbe ve yaşlı bir ses duyuldu: Nihayet birileri hatırladı. Daha yakından ikinci bir söz geldi: “Ama neden... onu geri getirdiniz?” Sunağın altı çatlarken karanlıkta iki göz belirdi. Seans burada bitti. Halkalar dönerken karanlıkta beliren gözler. Grup, sunağın başında.",
    "banner": "s-combat",
    "focus": 0.45,
    "back": [
     "Rowan",
+    "Soren Faelor"
+   ]
+  },
+  {
+   "id": "seans-2",
+   "title": "Session 2: Sikke ve Sessiz Eller",
+   "cat": "Hikâye",
+   "kind": "Seans kaydı",
+   "facts": [
+    [
+     "Tarih",
+     "315 ZGS, sonbahar, pazar gecesi ve ertesi gün"
+    ],
+    [
+     "Başlangıç",
+     "<a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a> altındaki tünel"
+    ],
+    [
+     "Bitiş",
+     "<a class=\"wl\" href=\"#/Sessiz%20Eller%20Kamp%C4%B1\">Sessiz Eller Kampı</a>'ndan ayrılış"
+    ]
+   ],
+   "html": "<p>Grup kapının ardından gelen sesle yüzleşti, <a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a>'le tanıştı ve <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a> ikizi <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>'in cesedini buldu.</p>\n<h2 id=\"b0\">Aralık kalan kapı</h2>\n<p><a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'nın ardında tozlu, nemli bir taş tünel görünüyordu: ayak izleri, ince bir çizgi hâlinde parıltılar ve içeriden gelen ritmik metal sesleri. <a class=\"wl\" href=\"#/F%C4%B1s%C4%B1ldayan%20Sikke\">Sikke</a> sunaktan kaldırıldığında kapı tam kapanmadı. İçeriden bir tıkırtı ve bir ses duyuldu: “Yine mi?” <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> çok korkmuştu; sikkeyi alıp üstünde taşımaya başladı.</p>\n<p>Yaralı grup kısa bir dinlenme istedi, Soren çekinerek kabul etti. Diğerlerine tünelin dışında kamp kurmalarını söyledi; kendisi <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>'nın içine saklandı, yalnız başını yanılsamadan geçirip yüzünü küçük bir illüzyonla örttü ve kapıyı gözledi.</p>\n<h2 id=\"b1\">Uyarı notu</h2>\n<p>Grup dışarı çıktığında <a class=\"wl\" href=\"#/Lucian\">Lucian</a> ortada yoktu, yerde boğuşma izleri vardı. Dışarıda bekleyen sağ kalan oduncunun boğazı kesilmişti; göğsünde bir not duruyordu:</p>\n<blockquote>\n<p>Bazı sesler duyulmamalıdır, bazı kapılar kapalı kalmalıdır. Siz ikisini de yaptınız, bir dahaki sefere sizi uyarmayacağız. — Sessiz Eller</p>\n</blockquote>\n<p>Kâğıt ateşe tutulunca arkasında ikinci bir yazı belirdi: “3 şarabı getirdim, handa bulunan biralar aslında orada değil.” Soren bunun hırsız argosu olduğunu anladı: <strong>“Kayıp olan üç kişi bizde, sıradaki sizsiniz.”</strong> Soren, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'teki <a class=\"wl\" href=\"#/Mikey\">Mikey</a>'nin bu konuda bir şey bilebileceğini düşündü.</p>\n<h2 id=\"b2\">Sikkenin sözleri</h2>\n<p><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> dikkati dağıtırken Soren'in sikkeyi Balthasar'dan almasını önerdi. <a class=\"wl\" href=\"#/F%C4%B1s%C4%B1ldayan%20Sikke\">Sikke</a> her dokunana başka bir şey söyledi ve sonunda Balthasar'a döndü.</p>\n<h2 id=\"b3\">İtiraf ve kavga</h2>\n<p>Soren büyücü olduğunu, Logan'dan para çaldığını ve <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'e kardeşini bulma konusunda kolpa attığını itiraf etti. Ardından Balthasar'ın kışkırtmasıyla annesine sövdü; Balthasar karşılık verdi. Logan ve Kaine engel olmaya çalışsa da ikisi kapıştı ve Balthasar Soren'i bayılttı.</p>\n<h2 id=\"b4\">Çalıların arasından</h2>\n<p>Hemen ardından üç arbaletçi çıktı; liderleri yaşlı bir adamdı. “Siz aranızda kapışmaya devam edin, umurumuzda değil. Sizde aradığımız şey var.” Balthasar'ın “abberant mind” büyücüsü olduğu anlaşılınca arbaletler ona çevrildi. Adamlar engizisyoncu olmadıklarını söyledi. Kaine, çalıların içinde kusursuz bir düzenle bekleyen toplam on kişi olduğunu fark etti.</p>\n<p>Balthasar sikkeyi attı. Köpek gibi hareket eden bir adam onu yerden aldı. Logan “Bunun gücünü bilmiyorsunuz” deyince adamlar ona sikkeyi kullandırdı; adam zihnine ağır bir darbe aldı. O sırada Logan, kulağında annesinin sesini duydu: “Kasabamız senin yüzünden yıkıldı, sen bir yüz karasısın.”</p>\n<p>Balthasar onlara <a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a> olup olmadıklarını sordu: “Bir akıllı çıktı.” Ardından eklediler: “Siz malsınız ama en azından kapıyı buldunuz, şaşırdık.” Lucian'ın kampa götürüldüğünü, kampın taş ocağının yakınında olduğunu söylediler. Balthasar'a Soren'i öldürmeyi teklif ettiler; o kabul etmedi. “Sen bize iyilik yaptın” diyerek bir iyileştirme iksiri verdiler.</p>\n<h2 id=\"b5\">Gece</h2>\n<p>Balthasar iksirle Soren'i kaldırdı. Korkudan ağlamaya başlayınca Soren de kendini tutamadı. Soren kardeşinin yerini öğrenince oradan ayrılmayı kabul etti; kamp yeri ararken annesinin durumunu ve neden sinirlendiğini anlattı, Balthasar anlayış gösterdi.</p>\n<p>Kaine nöbette, az önce kavga ettikleri kereste alanından bir karanlığın yükseldiğini gördü. Karanlık “Hatırlıyorum” dedi ve gitti. Kaine grubu uyandırdı; uzun dinlenme yarım kaldı. Aynı gece Kaine kendi uydurduğu maceracı kuralını da söyledi:</p>\n<blockquote>\n<p>Görevi terk eden onursuzdur ama arkadaşlarını terk eden daha onursuzdur.</p>\n</blockquote>\n<h2 id=\"b6\">Sabah ve kampa giden yol</h2>\n<p>Sabah Soren, Balthasar'dan ve bütün gruptan özür diledi, yardım istedi; ani hareketlerinin kardeşi yüzünden olduğunu anlatan içten bir konuşma yaptı. Kampa yaklaşırken Logan ağacın üstünde bir karartı gördü. Dört ayak üstünde, hayvan sesi çıkarmaya çalışan insanlar bağırarak üzerlerine koştu: <a class=\"wl\" href=\"#/K%C3%B6pekle%C5%9Ftirilenler\">Köpekleştirilenler</a>. Soren kampı incelerken yakalandı. Silah bırakılırken bir hançeri gizlemeye çalıştı, fark edildi.</p>\n<h2 id=\"b7\">Kampta</h2>\n<p>İnsan kafesinin yanında Lucian'ın banjosu duruyordu. Tünel çıkışında konuşan adam kampta yoktu. Mağara ağzından çıkan <a class=\"wl\" href=\"#/Sessiz%20Eller%20Komutan%C4%B1\">kamp sorumlusu</a> ne istediklerini sordu; Balthasar ve Logan soruları zihin bağıyla kararlaştırdı. Komutana göre kapıyı açmaya değil, mührün ne yaptığını anlamaya çalışıyorlardı.</p>\n<p>Mağaradan bir araba dolusu ceset getirildi; Toren aralarında yoktu. Komutan onu sonra Soren'e ayrıca gösterdi. Toren ölmeden hemen önce eline <strong>“Soren”</strong> kazımıştı.</p>\n<h2 id=\"b8\">Bedel</h2>\n<p>Lucian ağır yaralı, yüzü morarmış hâlde geri getirildi. Adamlar Logan'ın kılıcını alıp bir askere verdi. Komutan, Balthasar'ın soylu olduğunu öğrenmişti: ailesine mektup yazıp denetimleri gevşetmelerini istedi. Logan, Toren'in cesedini komutanın verdiği el arabasıyla taşımasında Soren'e yardım etti. Grup kamptan ayrıldı.</p>\n",
+   "heads": [
+    [
+     "b0",
+     2,
+     "Aralık kalan kapı"
+    ],
+    [
+     "b1",
+     2,
+     "Uyarı notu"
+    ],
+    [
+     "b2",
+     2,
+     "Sikkenin sözleri"
+    ],
+    [
+     "b3",
+     2,
+     "İtiraf ve kavga"
+    ],
+    [
+     "b4",
+     2,
+     "Çalıların arasından"
+    ],
+    [
+     "b5",
+     2,
+     "Gece"
+    ],
+    [
+     "b6",
+     2,
+     "Sabah ve kampa giden yol"
+    ],
+    [
+     "b7",
+     2,
+     "Kampta"
+    ],
+    [
+     "b8",
+     2,
+     "Bedel"
+    ]
+   ],
+   "img": null,
+   "full": null,
+   "thumb": null,
+   "crest": false,
+   "text": "Grup kapının ardından gelen sesle yüzleşti, Sessiz Eller'le tanıştı ve Soren ikizi Toren'in cesedini buldu. Aralık kalan kapı Mühürlü Kapı'nın ardında tozlu, nemli bir taş tünel görünüyordu: ayak izleri, ince bir çizgi hâlinde parıltılar ve içeriden gelen ritmik metal sesleri. Sikke sunaktan kaldırıldığında kapı tam kapanmadı. İçeriden bir tıkırtı ve bir ses duyuldu: “Yine mi?” Balthasar çok korkmuştu; sikkeyi alıp üstünde taşımaya başladı. Yaralı grup kısa bir dinlenme istedi, Soren çekinerek kabul etti. Diğerlerine tünelin dışında kamp kurmalarını söyledi; kendisi İllüzyon Duvarı'nın içine saklandı, yalnız başını yanılsamadan geçirip yüzünü küçük bir illüzyonla örttü ve kapıyı gözledi. Uyarı notu Grup dışarı çıktığında Lucian ortada yoktu, yerde boğuşma izleri vardı. Dışarıda bekleyen sağ kalan oduncunun boğazı kesilmişti; göğsünde bir not duruyordu: Bazı sesler duyulmamalıdır, bazı kapılar kapalı kalmalıdır. Siz ikisini de yaptınız, bir dahaki sefere sizi uyarmayacağız. — Sessiz Eller Kâğıt ateşe tutulunca arkasında ikinci bir yazı belirdi: “3 şarabı getirdim, handa bulunan biralar aslında orada değil.” Soren bunun hırsız argosu olduğunu anladı: “Kayıp olan üç kişi bizde, sıradaki sizsiniz.” Soren, Gümüşgeçit'teki Mikey'nin bu konuda bir şey bilebileceğini düşündü. Sikkenin sözleri Logan dikkati dağıtırken Soren'in sikkeyi Balthasar'dan almasını önerdi. Sikke her dokunana başka bir şey söyledi ve sonunda Balthasar'a döndü. İtiraf ve kavga Soren büyücü olduğunu, Logan'dan para çaldığını ve Kaine'e kardeşini bulma konusunda kolpa attığını itiraf etti. Ardından Balthasar'ın kışkırtmasıyla annesine sövdü; Balthasar karşılık verdi. Logan ve Kaine engel olmaya çalışsa da ikisi kapıştı ve Balthasar Soren'i bayılttı. Çalıların arasından Hemen ardından üç arbaletçi çıktı; liderleri yaşlı bir adamdı. “Siz aranızda kapışmaya devam edin, umurumuzda değil. Sizde aradığımız şey var.” Balthasar'ın “abberant mind” büyücüsü olduğu anlaşılınca arbaletler ona çevrildi. Adamlar engizisyoncu olmadıklarını söyledi. Kaine, çalıların içinde kusursuz bir düzenle bekleyen toplam on kişi olduğunu fark etti. Balthasar sikkeyi attı. Köpek gibi hareket eden bir adam onu yerden aldı. Logan “Bunun gücünü bilmiyorsunuz” deyince adamlar ona sikkeyi kullandırdı; adam zihnine ağır bir darbe aldı. O sırada Logan, kulağında annesinin sesini duydu: “Kasabamız senin yüzünden yıkıldı, sen bir yüz karasısın.” Balthasar onlara Sessiz Eller olup olmadıklarını sordu: “Bir akıllı çıktı.” Ardından eklediler: “Siz malsınız ama en azından kapıyı buldunuz, şaşırdık.” Lucian'ın kampa götürüldüğünü, kampın taş ocağının yakınında olduğunu söylediler. Balthasar'a Soren'i öldürmeyi teklif ettiler; o kabul etmedi. “Sen bize iyilik yaptın” diyerek bir iyileştirme iksiri verdiler. Gece Balthasar iksirle Soren'i kaldırdı. Korkudan ağlamaya başlayınca Soren de kendini tutamadı. Soren kardeşinin yerini öğrenince oradan ayrılmayı kabul etti; kamp yeri ararken annesinin durumunu ve neden sinirlendiğini anlattı, Balthasar anlayış gösterdi. Kaine nöbette, az önce kavga ettikleri kereste alanından bir karanlığın yükseldiğini gördü. Karanlık “Hatırlıyorum” dedi ve gitti. Kaine grubu uyandırdı; uzun dinlenme yarım kaldı. Aynı gece Kaine kendi uydurduğu maceracı kuralını da söyledi: Görevi terk eden onursuzdur ama arkadaşlarını terk eden daha onursuzdur. Sabah ve kampa giden yol Sabah Soren, Balthasar'dan ve bütün gruptan özür diledi, yardım istedi; ani hareketlerinin kardeşi yüzünden olduğunu anlatan içten bir konuşma yaptı. Kampa yaklaşırken Logan ağacın üstünde bir karartı gördü. Dört ayak üstünde, hayvan sesi çıkarmaya çalışan insanlar bağırarak üzerlerine koştu: Köpekleştirilenler. Soren kampı incelerken yakalandı. Silah bırakılırken bir hançeri gizlemeye çalıştı, fark edildi. Kampta İnsan kafesinin yanında Lucian'ın banjosu duruyordu. Tünel çıkışında konuşan adam kampta yoktu. Mağara ağzından çıkan kamp sorumlusu ne istediklerini sordu; Balthasar ve Logan soruları zihin bağıyla kararlaştırdı. Komutana göre kapıyı açmaya değil, mührün ne yaptığını anlamaya çalışıyorlardı. Mağaradan bir araba dolusu ceset getirildi; Toren aralarında yoktu. Komutan onu sonra Soren'e ayrıca gösterdi. Toren ölmeden hemen önce eline “Soren” kazımıştı. Bedel Lucian ağır yaralı, yüzü morarmış hâlde geri getirildi. Adamlar Logan'ın kılıcını alıp bir askere verdi. Komutan, Balthasar'ın soylu olduğunu öğrenmişti: ailesine mektup yazıp denetimleri gevşetmelerini istedi. Logan, Toren'in cesedini komutanın verdiği el arabasıyla taşımasında Soren'e yardım etti. Grup kamptan ayrıldı.",
+   "banner": "b-gate",
+   "focus": 0.45,
+   "back": [
+    "Balthasar JFK Aldorf Caladorian",
+    "Fısıldayan Sikke",
+    "Kaine",
+    "Karakoru Ormancıları",
+    "Logan Bjorn Grimnar",
+    "Lucian",
+    "Mühürlü Kapı",
+    "Sessiz Eller",
     "Soren Faelor"
    ]
   },
@@ -133,7 +219,7 @@ const DATA={
    "cat": "Hikâye",
    "kind": "Dosya",
    "facts": [],
-   "html": "<p>Grubun henüz cevaplayamadığı sorular ve kayıtlardaki tutarsızlıklar.</p>\n<h2 id=\"b0\">Hikâyedeki sorular</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> nerede, yanındaki kimdi?</li>\n<li><a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Yaratık</a> <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'i nereden tanıyor?</li>\n<li><a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'nın ardındaki sesin “geri getirdiniz” dediği kim?</li>\n<li><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a>'a ne oldu?</li>\n<li><a class=\"wl\" href=\"#/Darius\">Darius</a>'un götürdüğü adam ne gördü?</li>\n<li>Paslı anahtar neyi açıyor?</li>\n<li><a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in gördüğü mor parıltı neydi?</li>\n</ul>\n<h2 id=\"b1\">Netleşmesi gerekenler</h2>\n<ul>\n<li>Session 0 sonunda yaratık sise mi karışıyor, yoksa yalnızca seans mı bitiyor?</li>\n<li><a class=\"wl\" href=\"#/Lucian\">Lucian</a> ölümün eşiğinden nasıl ayağa kalktı?</li>\n<li><a class=\"wl\" href=\"#/Ferdi\">Ferdi</a> kim?</li>\n<li>İmparatorluk Rehberi beş eyalet sayar, ama <a class=\"wl\" href=\"#/Kutsal%20Engizisyon\">Kutsal Engizisyon</a> için altı üstattan söz eder.</li>\n<li><a class=\"wl\" href=\"#/Blackthorn%20Koleji\">Blackthorn Koleji</a> ve <a class=\"wl\" href=\"#/Yitik%20Ova\">Yitik Ova</a> rehberde yer almaz.</li>\n</ul>\n",
+   "html": "<p>Grubun henüz cevaplayamadığı sorular ve kayıtlardaki tutarsızlıklar.</p>\n<h2 id=\"b0\">Hikâyedeki sorular</h2>\n<ul>\n<li><a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a> neden “Kardeşime benden uzak durmasını söyle” dedi?</li>\n<li>Toren ormana girerken yanında kim vardı?</li>\n<li><a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'nın ardındaki sesin “geri getirdiniz” dediği kim?</li>\n<li>Kapıdan “Yine mi?” diyen kim?</li>\n<li>Kereste alanından yükselip “Hatırlıyorum” diyen karanlık neydi?</li>\n<li><a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">Yaratık</a> <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'i nereden tanıyor?</li>\n<li><a class=\"wl\" href=\"#/F%C4%B1s%C4%B1ldayan%20Sikke\">Sikkenin</a> sözünü ettiği “başka el” kimin?</li>\n<li><a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a> mühürle ne yapmayı planlıyor?</li>\n<li><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a>'a ne oldu?</li>\n<li><a class=\"wl\" href=\"#/Darius\">Darius</a>'un götürdüğü adam ne gördü?</li>\n<li>Paslı anahtar neyi açıyor?</li>\n<li><a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in gördüğü mor parıltı neydi?</li>\n</ul>\n<h2 id=\"b1\">Netleşmesi gerekenler</h2>\n<ul>\n<li>Session 0 sonunda yaratık sise mi karışıyor, yoksa yalnızca seans mı bitiyor?</li>\n<li><a class=\"wl\" href=\"#/Lucian\">Lucian</a> ölümün eşiğinden nasıl ayağa kalktı?</li>\n<li><a class=\"wl\" href=\"#/Ferdi\">Ferdi</a> kim?</li>\n<li>İmparatorluk Rehberi beş eyalet sayar, ama <a class=\"wl\" href=\"#/Kutsal%20Engizisyon\">Kutsal Engizisyon</a> için altı üstattan söz eder.</li>\n<li><a class=\"wl\" href=\"#/Blackthorn%20Koleji\">Blackthorn Koleji</a> ve <a class=\"wl\" href=\"#/Yitik%20Ova\">Yitik Ova</a> rehberde yer almaz.</li>\n</ul>\n",
    "heads": [
     [
      "b0",
@@ -150,7 +236,7 @@ const DATA={
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Grubun henüz cevaplayamadığı sorular ve kayıtlardaki tutarsızlıklar. Hikâyedeki sorular Yağız nerede, yanındaki kimdi? Yaratık Soren'i nereden tanıyor? Mühürlü Kapı'nın ardındaki sesin “geri getirdiniz” dediği kim? Aldric Vance'a ne oldu? Darius'un götürdüğü adam ne gördü? Paslı anahtar neyi açıyor? Kaine'in gördüğü mor parıltı neydi? Netleşmesi gerekenler Session 0 sonunda yaratık sise mi karışıyor, yoksa yalnızca seans mı bitiyor? Lucian ölümün eşiğinden nasıl ayağa kalktı? Ferdi kim? İmparatorluk Rehberi beş eyalet sayar, ama Kutsal Engizisyon için altı üstattan söz eder. Blackthorn Koleji ve Yitik Ova rehberde yer almaz.",
+   "text": "Grubun henüz cevaplayamadığı sorular ve kayıtlardaki tutarsızlıklar. Hikâyedeki sorular Toren neden “Kardeşime benden uzak durmasını söyle” dedi? Toren ormana girerken yanında kim vardı? Mühürlü Kapı'nın ardındaki sesin “geri getirdiniz” dediği kim? Kapıdan “Yine mi?” diyen kim? Kereste alanından yükselip “Hatırlıyorum” diyen karanlık neydi? Yaratık Soren'i nereden tanıyor? Sikkenin sözünü ettiği “başka el” kimin? Sessiz Eller mühürle ne yapmayı planlıyor? Aldric Vance'a ne oldu? Darius'un götürdüğü adam ne gördü? Paslı anahtar neyi açıyor? Kaine'in gördüğü mor parıltı neydi? Netleşmesi gerekenler Session 0 sonunda yaratık sise mi karışıyor, yoksa yalnızca seans mı bitiyor? Lucian ölümün eşiğinden nasıl ayağa kalktı? Ferdi kim? İmparatorluk Rehberi beş eyalet sayar, ama Kutsal Engizisyon için altı üstattan söz eder. Blackthorn Koleji ve Yitik Ova rehberde yer almaz.",
    "banner": "s-altar",
    "focus": 0.45,
    "back": []
@@ -161,7 +247,7 @@ const DATA={
    "cat": "Hikâye",
    "kind": "Dosya",
    "facts": [],
-   "html": "<p>Bu maddedekiler doğrulanmış bilgi değil, ipuçlarından çıkarılan tahminlerdir.</p>\n<h2 id=\"b0\">Aşağıdaki şey yaraları kullanıyor olabilir</h2>\n<p>Sağ kalan oduncu annesinin sesini duydu. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> “kardeşini öldürecekler” sözünü işitti; kız kardeşi <a class=\"wl\" href=\"#/Astrid\">Astrid</a>'i koruyamamak onun en derin yarası ve o an elinde Astrid'in muskası vardı.</p>\n<h2 id=\"b1\">Yaratık Soren'i ikizinden tanıyor olabilir</h2>\n<p>“Seni hatırlıyorum” diyen <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratık</a> daha önce <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ı görmüş ve <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'i ona benzetmiş olabilir.</p>\n<h2 id=\"b2\">Sunak İmparatorluk'tan eski olabilir</h2>\n<p><a class=\"wl\" href=\"#/Sunak\">Sunak</a> bilinen İmparatorluk mimarisine ve tanrılarına benzemiyor. Daha eski ya da yabancı bir inanca ait olabilir; <a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Tanrılar</a> maddesindeki Geron, Fraza ve ejder panteonları adaydır. Kanıt yok.</p>\n<h2 id=\"b3\">Babanın izi</h2>\n<p><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> ve <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> aynı akademiyle bağlantılı; Balthasar bir şey biliyor olabilir.</p>\n",
+   "html": "<p>Bu maddedekiler doğrulanmış bilgi değil, ipuçlarından çıkarılan tahminlerdir.</p>\n<h2 id=\"b0\">Aşağıdaki şey yaraları kullanıyor olabilir</h2>\n<p>Sağ kalan oduncu annesinin sesini duydu. <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> “kardeşini öldürecekler” sözünü işitti; kız kardeşi <a class=\"wl\" href=\"#/Astrid\">Astrid</a>'i koruyamamak onun en derin yarası ve o an elinde Astrid'in muskası vardı.</p>\n<h2 id=\"b1\">Yaratık Soren'i ikizinden tanıyor olabilir</h2>\n<p>“Seni hatırlıyorum” diyen <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratık</a> daha önce <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>'ı görmüş ve <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'i ona benzetmiş olabilir.</p>\n<h2 id=\"b2\">Sunak İmparatorluk'tan eski olabilir</h2>\n<p><a class=\"wl\" href=\"#/Sunak\">Sunak</a> bilinen İmparatorluk mimarisine ve tanrılarına benzemiyor. Daha eski ya da yabancı bir inanca ait olabilir; <a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Tanrılar</a> maddesindeki Geron, Fraza ve ejder panteonları adaydır. Kanıt yok.</p>\n<h2 id=\"b3\">Babanın izi</h2>\n<p><a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> ve <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a> aynı akademiyle bağlantılı; Balthasar bir şey biliyor olabilir.</p>\n<h2 id=\"b4\">Yaklaşanlar dönüşüyor olabilir</h2>\n<p><a class=\"wl\" href=\"#/Sessiz%20Eller%20Komutan%C4%B1\">Komutana</a> göre kapıya yaklaşanlar kontrolü kaybediyor. <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>'de de cesetlerdekine benzer deformasyonlar oluşmaya başlamıştı. Tüneldeki yaratıklar bir zamanlar oraya yaklaşan insanlar olabilir. Kanıt yok.</p>\n",
    "heads": [
     [
      "b0",
@@ -182,13 +268,18 @@ const DATA={
      "b3",
      2,
      "Babanın izi"
+    ],
+    [
+     "b4",
+     2,
+     "Yaklaşanlar dönüşüyor olabilir"
     ]
    ],
    "img": null,
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Bu maddedekiler doğrulanmış bilgi değil, ipuçlarından çıkarılan tahminlerdir. Aşağıdaki şey yaraları kullanıyor olabilir Sağ kalan oduncu annesinin sesini duydu. Logan “kardeşini öldürecekler” sözünü işitti; kız kardeşi Astrid'i koruyamamak onun en derin yarası ve o an elinde Astrid'in muskası vardı. Yaratık Soren'i ikizinden tanıyor olabilir “Seni hatırlıyorum” diyen yaratık daha önce Yağız'ı görmüş ve Soren'i ona benzetmiş olabilir. Sunak İmparatorluk'tan eski olabilir Sunak bilinen İmparatorluk mimarisine ve tanrılarına benzemiyor. Daha eski ya da yabancı bir inanca ait olabilir; Tanrılar maddesindeki Geron, Fraza ve ejder panteonları adaydır. Kanıt yok. Babanın izi Aldric Vance ve Balthasar aynı akademiyle bağlantılı; Balthasar bir şey biliyor olabilir.",
+   "text": "Bu maddedekiler doğrulanmış bilgi değil, ipuçlarından çıkarılan tahminlerdir. Aşağıdaki şey yaraları kullanıyor olabilir Sağ kalan oduncu annesinin sesini duydu. Logan “kardeşini öldürecekler” sözünü işitti; kız kardeşi Astrid'i koruyamamak onun en derin yarası ve o an elinde Astrid'in muskası vardı. Yaratık Soren'i ikizinden tanıyor olabilir “Seni hatırlıyorum” diyen yaratık daha önce Toren'ı görmüş ve Soren'i ona benzetmiş olabilir. Sunak İmparatorluk'tan eski olabilir Sunak bilinen İmparatorluk mimarisine ve tanrılarına benzemiyor. Daha eski ya da yabancı bir inanca ait olabilir; Tanrılar maddesindeki Geron, Fraza ve ejder panteonları adaydır. Kanıt yok. Babanın izi Aldric Vance ve Balthasar aynı akademiyle bağlantılı; Balthasar bir şey biliyor olabilir. Yaklaşanlar dönüşüyor olabilir Komutana göre kapıya yaklaşanlar kontrolü kaybediyor. Toren'de de cesetlerdekine benzer deformasyonlar oluşmaya başlamıştı. Tüneldeki yaratıklar bir zamanlar oraya yaklaşan insanlar olabilir. Kanıt yok.",
    "banner": "b-gate",
    "focus": 0.5,
    "back": []
@@ -225,10 +316,10 @@ const DATA={
     ],
     [
      "Aile",
-     "İkizi <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>, babası <a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a>"
+     "İkizi <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a> (öldü), babası <a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a>"
     ]
    ],
-   "html": "<p>Soren Faelor, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'te gündüzleri eşya değerleyip fal bakan, geceleri “Kuzgun” adıyla anılan yarı elf bir gölge operatifidir. Lisanssız büyü yapar ve bunu gizler.</p>\n<h2 id=\"b0\">Geçmişi</h2>\n<p>Babası, Archon büyücüsü <a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> kayboldu; elf bir hancı olan annesi öldü. Geriye kopmaz tek bağı, ikizi <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> kaldı. <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>'nin büyücülere vurduğu damgayı “yaldızlı kölelik” sayıp reddetti. Vatandaş değildir.</p>\n<figure class=\"art\"><img data-img=\"s-twins\" loading=\"lazy\" alt=\"Soren ve Yağız.\"><figcaption>Soren ve Yağız.</figcaption></figure><h2 id=\"b1\">Yetenekleri</h2>\n<p>Karanlıkta görür ve büyülenmeye dirençlidir. İllüzyon ve efsun ağırlıklı büyü kullanır; görünmez bir Büyücü Eli'ni el çabukluğu gibi gösterir, gerektiğinde fısıltıyı uzağa taşır. Sinsi saldırıda ustadır. Koyu mor başlık, mat siyah deri ve zifiri dövmeleriyle tanınır.</p>\n<figure class=\"art\"><img data-img=\"s-illusion\" loading=\"lazy\" alt=\"Soren ve sessiz sureti.\"><figcaption>Soren ve sessiz sureti.</figcaption></figure><h2 id=\"b2\">Tehlike</h2>\n<p><a class=\"wl\" href=\"#/B%C3%BCy%C3%BC%20ve%20Yasalar\">İmparatorluk yasaları</a> gereği lisanssız büyü, onu <a class=\"wl\" href=\"#/Kutsal%20Engizisyon\">Kutsal Engizisyon</a>'un hedefi yapabilir. Büyüsünün inkâr edilebilir kalması gerekir. Tünelde <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'a fısıldadığı “Aramızda kalır umarım” sözünün bununla ilgili olduğu düşünülüyor.</p>\n<div class=\"pair\"><figure class=\"art\"><img data-img=\"s-daily\" loading=\"lazy\" alt=\"Gündüz: maskesiz, başlıksız.\"><figcaption>Gündüz: maskesiz, başlıksız.</figcaption></figure><figure class=\"art\"><img data-img=\"s-masked\" loading=\"lazy\" alt=\"Gece: Kuzgun.\"><figcaption>Gece: Kuzgun.</figcaption></figure></div><h2 id=\"b3\">Macerada</h2>\n<p><a class=\"wl\" href=\"#/seans-0\">İlk gün</a> <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın bir altınını aşırdı, kardeşinin kayıp olduğunu <a class=\"wl\" href=\"#/Samuel\">Samuel</a>'den öğrendi, ayı kapanına bastı ve bir yaratığın kendi adını haykırdığını duydu. <a class=\"wl\" href=\"#/seans-1\">O akşam</a> yaratığın ayağına ip doladı, bir <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülüğü</a> öldürdü, çukurda Yağız'ın eşyalarını görünce dağıldı ve <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'yı inceledi.</p>\n<figure class=\"art\"><img data-img=\"s-drums\" loading=\"lazy\" alt=\"Davulun başında. Kayıtlarda “Alet” diye geçer.\"><figcaption>Davulun başında. Kayıtlarda “Alet” diye geçer.</figcaption></figure>",
+   "html": "<p>Soren Faelor, <a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>'te gündüzleri eşya değerleyip fal bakan, geceleri “Kuzgun” adıyla anılan yarı elf bir gölge operatifidir. Lisanssız büyü yapar ve bunu gizler.</p>\n<h2 id=\"b0\">Geçmişi</h2>\n<p>Babası, Archon büyücüsü <a class=\"wl\" href=\"#/Aldric%20Vance\">Aldric Vance</a> kayboldu; elf bir hancı olan annesi öldü. Geriye kopmaz tek bağı, ikizi <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a> kaldı; onu <a class=\"wl\" href=\"#/seans-2\">Session 2</a>'de kaybetti. <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>'nin büyücülere vurduğu damgayı “yaldızlı kölelik” sayıp reddetti. Vatandaş değildir.</p>\n<figure class=\"art\"><img data-img=\"s-twins\" loading=\"lazy\" alt=\"Soren ve Toren.\"><figcaption>Soren ve Toren.</figcaption></figure><h2 id=\"b1\">Yetenekleri</h2>\n<p>Karanlıkta görür ve büyülenmeye dirençlidir. İllüzyon ve efsun ağırlıklı büyü kullanır; görünmez bir Büyücü Eli'ni el çabukluğu gibi gösterir, gerektiğinde fısıltıyı uzağa taşır. Sinsi saldırıda ustadır. Koyu mor başlık, mat siyah deri ve zifiri dövmeleriyle tanınır.</p>\n<figure class=\"art\"><img data-img=\"s-illusion\" loading=\"lazy\" alt=\"Soren ve sessiz sureti.\"><figcaption>Soren ve sessiz sureti.</figcaption></figure><h2 id=\"b2\">Tehlike</h2>\n<p><a class=\"wl\" href=\"#/B%C3%BCy%C3%BC%20ve%20Yasalar\">İmparatorluk yasaları</a> gereği lisanssız büyü, onu <a class=\"wl\" href=\"#/Kutsal%20Engizisyon\">Kutsal Engizisyon</a>'un hedefi yapabilir. Büyüsünün inkâr edilebilir kalması gerekir. Tünelde <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'a fısıldadığı “Aramızda kalır umarım” sözünün bununla ilgili olduğu düşünülüyor.</p>\n<div class=\"pair\"><figure class=\"art\"><img data-img=\"s-daily\" loading=\"lazy\" alt=\"Gündüz: maskesiz, başlıksız.\"><figcaption>Gündüz: maskesiz, başlıksız.</figcaption></figure><figure class=\"art\"><img data-img=\"s-masked\" loading=\"lazy\" alt=\"Gece: Kuzgun.\"><figcaption>Gece: Kuzgun.</figcaption></figure></div><h2 id=\"b3\">Macerada</h2>\n<p><a class=\"wl\" href=\"#/seans-0\">İlk gün</a> <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın bir altınını aşırdı, kardeşinin kayıp olduğunu <a class=\"wl\" href=\"#/Samuel\">Samuel</a>'den öğrendi, ayı kapanına bastı ve bir yaratığın kendi adını haykırdığını duydu. <a class=\"wl\" href=\"#/seans-1\">O akşam</a> yaratığın ayağına ip doladı, bir <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülüğü</a> öldürdü, çukurda Toren'in eşyalarını görünce dağıldı ve <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'yı inceledi. <a class=\"wl\" href=\"#/seans-2\">Kapının ardından</a> büyücü olduğunu itiraf etti, <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'la kavga edip bayıldı, sabah gruptan özür diledi ve kardeşinin cesedini <a class=\"wl\" href=\"#/Sessiz%20Eller%20Kamp%C4%B1\">Sessiz Eller Kampı</a>'ndan çıkardı.</p>\n<figure class=\"art\"><img data-img=\"s-drums\" loading=\"lazy\" alt=\"Davulun başında. Kayıtlarda “Alet” diye geçer.\"><figcaption>Davulun başında. Kayıtlarda “Alet” diye geçer.</figcaption></figure>",
    "heads": [
     [
      "b0",
@@ -255,7 +346,7 @@ const DATA={
    "full": "soren-faelor-dosya",
    "thumb": "p-soren",
    "crest": false,
-   "text": "Soren Faelor, Gümüşgeçit'te gündüzleri eşya değerleyip fal bakan, geceleri “Kuzgun” adıyla anılan yarı elf bir gölge operatifidir. Lisanssız büyü yapar ve bunu gizler. Geçmişi Babası, Archon büyücüsü Aldric Vance kayboldu; elf bir hancı olan annesi öldü. Geriye kopmaz tek bağı, ikizi Yağız kaldı. Archon Akademisi'nin büyücülere vurduğu damgayı “yaldızlı kölelik” sayıp reddetti. Vatandaş değildir. Soren ve Yağız. Yetenekleri Karanlıkta görür ve büyülenmeye dirençlidir. İllüzyon ve efsun ağırlıklı büyü kullanır; görünmez bir Büyücü Eli'ni el çabukluğu gibi gösterir, gerektiğinde fısıltıyı uzağa taşır. Sinsi saldırıda ustadır. Koyu mor başlık, mat siyah deri ve zifiri dövmeleriyle tanınır. Soren ve sessiz sureti. Tehlike İmparatorluk yasaları gereği lisanssız büyü, onu Kutsal Engizisyon'un hedefi yapabilir. Büyüsünün inkâr edilebilir kalması gerekir. Tünelde Balthasar'a fısıldadığı “Aramızda kalır umarım” sözünün bununla ilgili olduğu düşünülüyor. Gündüz: maskesiz, başlıksız. Gece: Kuzgun. Macerada İlk gün Logan'ın bir altınını aşırdı, kardeşinin kayıp olduğunu Samuel'den öğrendi, ayı kapanına bastı ve bir yaratığın kendi adını haykırdığını duydu. O akşam yaratığın ayağına ip doladı, bir sülüğü öldürdü, çukurda Yağız'ın eşyalarını görünce dağıldı ve Mühürlü Kapı'yı inceledi. Davulun başında. Kayıtlarda “Alet” diye geçer.",
+   "text": "Soren Faelor, Gümüşgeçit'te gündüzleri eşya değerleyip fal bakan, geceleri “Kuzgun” adıyla anılan yarı elf bir gölge operatifidir. Lisanssız büyü yapar ve bunu gizler. Geçmişi Babası, Archon büyücüsü Aldric Vance kayboldu; elf bir hancı olan annesi öldü. Geriye kopmaz tek bağı, ikizi Toren kaldı; onu Session 2'de kaybetti. Archon Akademisi'nin büyücülere vurduğu damgayı “yaldızlı kölelik” sayıp reddetti. Vatandaş değildir. Soren ve Toren. Yetenekleri Karanlıkta görür ve büyülenmeye dirençlidir. İllüzyon ve efsun ağırlıklı büyü kullanır; görünmez bir Büyücü Eli'ni el çabukluğu gibi gösterir, gerektiğinde fısıltıyı uzağa taşır. Sinsi saldırıda ustadır. Koyu mor başlık, mat siyah deri ve zifiri dövmeleriyle tanınır. Soren ve sessiz sureti. Tehlike İmparatorluk yasaları gereği lisanssız büyü, onu Kutsal Engizisyon'un hedefi yapabilir. Büyüsünün inkâr edilebilir kalması gerekir. Tünelde Balthasar'a fısıldadığı “Aramızda kalır umarım” sözünün bununla ilgili olduğu düşünülüyor. Gündüz: maskesiz, başlıksız. Gece: Kuzgun. Macerada İlk gün Logan'ın bir altınını aşırdı, kardeşinin kayıp olduğunu Samuel'den öğrendi, ayı kapanına bastı ve bir yaratığın kendi adını haykırdığını duydu. O akşam yaratığın ayağına ip doladı, bir sülüğü öldürdü, çukurda Toren'in eşyalarını görünce dağıldı ve Mühürlü Kapı'yı inceledi. Kapının ardından büyücü olduğunu itiraf etti, Balthasar'la kavga edip bayıldı, sabah gruptan özür diledi ve kardeşinin cesedini Sessiz Eller Kampı'ndan çıkardı. Davulun başında. Kayıtlarda “Alet” diye geçer.",
    "banner": "b-soren",
    "focus": 0.4,
    "back": [
@@ -264,16 +355,20 @@ const DATA={
     "Açık Sorular",
     "Balthasar JFK Aldorf Caladorian",
     "Edgar",
+    "Fısıldayan Sikke",
     "Garren",
     "Göğsünden Bağıran Yaratık",
     "Gümüşgeçit",
     "Kaine",
+    "Mikey",
     "Rowan",
     "Samuel",
     "seans-0",
     "seans-1",
+    "seans-2",
+    "Sessiz Eller Komutanı",
     "Teoriler",
-    "Yağız"
+    "Toren Faelor"
    ]
   },
   {
@@ -315,7 +410,7 @@ const DATA={
      "Kervan muhafızı"
     ]
    ],
-   "html": "<p>Logan Bjorn Grimnar, kuzeyin <a class=\"wl\" href=\"#/Wolfar\">Wolfar</a> kırsalından gelen, sırtında beyaz bir kurt postu taşıyan bir savaşçıdır. Güneyde on beş yıldır kervan koruyor.</p>\n<h2 id=\"b0\">Geçmişi</h2>\n<p><a class=\"wl\" href=\"#/K%C4%B1%C5%9Fkurdu%20Klan%C4%B1\">Kışkurdu Klanı</a> içinde büyüdü. On beş yaşında kış avında devasa bir beyaz alfa kurdu öldürdü; postu o günden beri sırtındadır. Yirmi beşinde bir ork baskınında babası <a class=\"wl\" href=\"#/Bj%C3%B8rn\">Bjørn</a> ile kız kardeşi <a class=\"wl\" href=\"#/Astrid\">Astrid</a> öldü. Öfkesine yenilip kardeşini koruyamadığı için kendini suçlar. Şamanın kehaneti üzerine güneye indi. İki yıldır <a class=\"wl\" href=\"#/Lucian\">Lucian</a> ile yol arkadaşıdır. Aradığı şey, kanından olmayan yeni bir sürüdür.</p>\n<h2 id=\"b1\">Kehanet</h2>\n<blockquote>\n<p>Kuzeyin karı senin kemiklerini örtmeyecek, Kurt Oğlu... Sırtında taşıdığın ölülerin ağırlığı seni nehirlerin güneye aktığı topraklara sürükleyecek.</p>\n</blockquote>\n<blockquote>\n<p>Orada kanından olmayan bir sürü bulacaksın; kurdun öfkesiyle değil, ayının pençesiyle ayakta kalırsan borcunu ödersin.</p>\n</blockquote>\n<p>Kurt, öfkeyi temsil eden Great Wolf'tur; ayı ise korumayı temsil eden Ursa. Bkz. <a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Tanrılar</a>.</p>\n<h2 id=\"b2\">Teçhizatı</h2>\n<p>Çift elli büyük balta, <a class=\"wl\" href=\"#/Astrid\">Astrid</a>'in tahta Ursa muskası, babasının içki boynuzu, beyaz kurt postu ve bir tıbbi kit. Savaşta öfkeye kapılır ve pervasızca saldırır.</p>\n<h2 id=\"b3\">Macerada</h2>\n<p>Pazarda birini kurtardı. Tünelde en önde savaştı. Bir <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülük</a> zihnine “kapıyı koru” emrini verdi; ardından “kardeşini öldürecekler” sözünü duyup muskasını tutarak Lucian'a saldırdı ve bunu hatırlamadı. Sağ kalan oduncudan paslı bir anahtar aldı.</p>\n",
+   "html": "<p>Logan Bjorn Grimnar, kuzeyin <a class=\"wl\" href=\"#/Wolfar\">Wolfar</a> kırsalından gelen, sırtında beyaz bir kurt postu taşıyan bir savaşçıdır. Güneyde on beş yıldır kervan koruyor.</p>\n<h2 id=\"b0\">Geçmişi</h2>\n<p><a class=\"wl\" href=\"#/K%C4%B1%C5%9Fkurdu%20Klan%C4%B1\">Kışkurdu Klanı</a> içinde büyüdü. On beş yaşında kış avında devasa bir beyaz alfa kurdu öldürdü; postu o günden beri sırtındadır. Yirmi beşinde bir ork baskınında babası <a class=\"wl\" href=\"#/Bj%C3%B8rn\">Bjørn</a> ile kız kardeşi <a class=\"wl\" href=\"#/Astrid\">Astrid</a> öldü. Öfkesine yenilip kardeşini koruyamadığı için kendini suçlar. Şamanın kehaneti üzerine güneye indi. İki yıldır <a class=\"wl\" href=\"#/Lucian\">Lucian</a> ile yol arkadaşıdır. Aradığı şey, kanından olmayan yeni bir sürüdür.</p>\n<h2 id=\"b1\">Kehanet</h2>\n<blockquote>\n<p>Kuzeyin karı senin kemiklerini örtmeyecek, Kurt Oğlu... Sırtında taşıdığın ölülerin ağırlığı seni nehirlerin güneye aktığı topraklara sürükleyecek.</p>\n</blockquote>\n<blockquote>\n<p>Orada kanından olmayan bir sürü bulacaksın; kurdun öfkesiyle değil, ayının pençesiyle ayakta kalırsan borcunu ödersin.</p>\n</blockquote>\n<p>Kurt, öfkeyi temsil eden Great Wolf'tur; ayı ise korumayı temsil eden Ursa. Bkz. <a class=\"wl\" href=\"#/Tanr%C4%B1lar\">Tanrılar</a>.</p>\n<h2 id=\"b2\">Teçhizatı</h2>\n<p>Çift elli büyük balta, <a class=\"wl\" href=\"#/Astrid\">Astrid</a>'in tahta Ursa muskası, babasının içki boynuzu, beyaz kurt postu ve bir tıbbi kit. Savaşta öfkeye kapılır ve pervasızca saldırır.</p>\n<h2 id=\"b3\">Macerada</h2>\n<p>Pazarda birini kurtardı. Tünelde en önde savaştı. Bir <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülük</a> zihnine “kapıyı koru” emrini verdi; ardından “kardeşini öldürecekler” sözünü duyup muskasını tutarak Lucian'a saldırdı ve bunu hatırlamadı. Sağ kalan oduncudan paslı bir anahtar aldı. <a class=\"wl\" href=\"#/seans-2\">Ertesi gün</a> <a class=\"wl\" href=\"#/F%C4%B1s%C4%B1ldayan%20Sikke\">sikkeden</a> annesinin sesiyle suçlandı, kılıcını <a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a>'e kaptırdı ve Toren'in cesedini taşımaya yardım etti.</p>\n",
    "heads": [
     [
      "b0",
@@ -342,12 +437,13 @@ const DATA={
    "full": "logan-bjorn-grimnar-dosya",
    "thumb": "logan-bjorn-grimnar-portre",
    "crest": false,
-   "text": "Logan Bjorn Grimnar, kuzeyin Wolfar kırsalından gelen, sırtında beyaz bir kurt postu taşıyan bir savaşçıdır. Güneyde on beş yıldır kervan koruyor. Geçmişi Kışkurdu Klanı içinde büyüdü. On beş yaşında kış avında devasa bir beyaz alfa kurdu öldürdü; postu o günden beri sırtındadır. Yirmi beşinde bir ork baskınında babası Bjørn ile kız kardeşi Astrid öldü. Öfkesine yenilip kardeşini koruyamadığı için kendini suçlar. Şamanın kehaneti üzerine güneye indi. İki yıldır Lucian ile yol arkadaşıdır. Aradığı şey, kanından olmayan yeni bir sürüdür. Kehanet Kuzeyin karı senin kemiklerini örtmeyecek, Kurt Oğlu... Sırtında taşıdığın ölülerin ağırlığı seni nehirlerin güneye aktığı topraklara sürükleyecek. Orada kanından olmayan bir sürü bulacaksın; kurdun öfkesiyle değil, ayının pençesiyle ayakta kalırsan borcunu ödersin. Kurt, öfkeyi temsil eden Great Wolf'tur; ayı ise korumayı temsil eden Ursa. Bkz. Tanrılar. Teçhizatı Çift elli büyük balta, Astrid'in tahta Ursa muskası, babasının içki boynuzu, beyaz kurt postu ve bir tıbbi kit. Savaşta öfkeye kapılır ve pervasızca saldırır. Macerada Pazarda birini kurtardı. Tünelde en önde savaştı. Bir sülük zihnine “kapıyı koru” emrini verdi; ardından “kardeşini öldürecekler” sözünü duyup muskasını tutarak Lucian'a saldırdı ve bunu hatırlamadı. Sağ kalan oduncudan paslı bir anahtar aldı.",
+   "text": "Logan Bjorn Grimnar, kuzeyin Wolfar kırsalından gelen, sırtında beyaz bir kurt postu taşıyan bir savaşçıdır. Güneyde on beş yıldır kervan koruyor. Geçmişi Kışkurdu Klanı içinde büyüdü. On beş yaşında kış avında devasa bir beyaz alfa kurdu öldürdü; postu o günden beri sırtındadır. Yirmi beşinde bir ork baskınında babası Bjørn ile kız kardeşi Astrid öldü. Öfkesine yenilip kardeşini koruyamadığı için kendini suçlar. Şamanın kehaneti üzerine güneye indi. İki yıldır Lucian ile yol arkadaşıdır. Aradığı şey, kanından olmayan yeni bir sürüdür. Kehanet Kuzeyin karı senin kemiklerini örtmeyecek, Kurt Oğlu... Sırtında taşıdığın ölülerin ağırlığı seni nehirlerin güneye aktığı topraklara sürükleyecek. Orada kanından olmayan bir sürü bulacaksın; kurdun öfkesiyle değil, ayının pençesiyle ayakta kalırsan borcunu ödersin. Kurt, öfkeyi temsil eden Great Wolf'tur; ayı ise korumayı temsil eden Ursa. Bkz. Tanrılar. Teçhizatı Çift elli büyük balta, Astrid'in tahta Ursa muskası, babasının içki boynuzu, beyaz kurt postu ve bir tıbbi kit. Savaşta öfkeye kapılır ve pervasızca saldırır. Macerada Pazarda birini kurtardı. Tünelde en önde savaştı. Bir sülük zihnine “kapıyı koru” emrini verdi; ardından “kardeşini öldürecekler” sözünü duyup muskasını tutarak Lucian'a saldırdı ve bunu hatırlamadı. Sağ kalan oduncudan paslı bir anahtar aldı. Ertesi gün sikkeden annesinin sesiyle suçlandı, kılıcını Sessiz Eller'e kaptırdı ve Toren'in cesedini taşımaya yardım etti.",
    "banner": "b-logan",
    "focus": 0.3,
    "back": [
     "Astrid",
     "Bjørn",
+    "Fısıldayan Sikke",
     "Kaine",
     "Kışkurdu Klanı",
     "Lucian",
@@ -355,8 +451,10 @@ const DATA={
     "Robert",
     "seans-0",
     "seans-1",
+    "seans-2",
     "Soren Faelor",
     "Teoriler",
+    "Toren Faelor",
     "Wolfar"
    ]
   },
@@ -391,7 +489,7 @@ const DATA={
      "Gezgin banjo virtüözü"
     ]
    ],
-   "html": "<p>Lucian, <a class=\"wl\" href=\"#/Yitik%20Ova\">Yitik Ova</a>'dan gelen, banjosu ve gümüş kabzalı rapieriyle dolaşan bir ozan ve halk kahramanıdır.</p>\n<h2 id=\"b0\">Geçmişi</h2>\n<p>At yetiştiricisi eski savaşçı <a class=\"wl\" href=\"#/Henrik\">Henrik</a> ile gezgin ozan <a class=\"wl\" href=\"#/Maren\">Maren</a>'in oğludur. Bir kış fırtınasında ölü doğdu ve ocağın son koru küle dönerken nefes aldı; “Ashborn” adı buradan gelir. Bir soylunun askerleri babasının harasını ve köyü yaktığında köylüleri kurtardı ve yeniden inşaya önderlik etti. Dövmeleri o günden kalan ağır yanık izlerini örter. İki yıldır <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ile birlikte yolculuk ediyor.</p>\n<h2 id=\"b1\">Yetenekleri</h2>\n<p>Dövüşte ilham verir, yaraları sarabilen birkaç ilahi büyü bilir ve doğruyu söyletebilir. Orta zırh ve kalkan kullanır; akrobasi, gösteri ve insan sarraflığı güçlü yanlarıdır. Kısa saçlı, ince bıyıklı ve çene sakallıdır; siyah kadife ve brokar giyer.</p>\n<h2 id=\"b2\">Macerada</h2>\n<p>Pazarda atları durdurdu. Tünelde Logan'daki <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülüğü</a> ezdi, bağlı bedene doğruluk büyüsü yaptı, Logan'ın saldırısıyla ölümün eşiğine geldi ve ölü oduncunun notunu buldu.</p>\n",
+   "html": "<p>Lucian, <a class=\"wl\" href=\"#/Yitik%20Ova\">Yitik Ova</a>'dan gelen, banjosu ve gümüş kabzalı rapieriyle dolaşan bir ozan ve halk kahramanıdır.</p>\n<h2 id=\"b0\">Geçmişi</h2>\n<p>At yetiştiricisi eski savaşçı <a class=\"wl\" href=\"#/Henrik\">Henrik</a> ile gezgin ozan <a class=\"wl\" href=\"#/Maren\">Maren</a>'in oğludur. Bir kış fırtınasında ölü doğdu ve ocağın son koru küle dönerken nefes aldı; “Ashborn” adı buradan gelir. Bir soylunun askerleri babasının harasını ve köyü yaktığında köylüleri kurtardı ve yeniden inşaya önderlik etti. Dövmeleri o günden kalan ağır yanık izlerini örter. İki yıldır <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a> ile birlikte yolculuk ediyor.</p>\n<h2 id=\"b1\">Yetenekleri</h2>\n<p>Dövüşte ilham verir, yaraları sarabilen birkaç ilahi büyü bilir ve doğruyu söyletebilir. Orta zırh ve kalkan kullanır; akrobasi, gösteri ve insan sarraflığı güçlü yanlarıdır. Kısa saçlı, ince bıyıklı ve çene sakallıdır; siyah kadife ve brokar giyer.</p>\n<h2 id=\"b2\">Macerada</h2>\n<p>Pazarda atları durdurdu. Tünelde Logan'daki <a class=\"wl\" href=\"#/Di%C5%9Fli%20S%C3%BCl%C3%BCkler\">sülüğü</a> ezdi, bağlı bedene doğruluk büyüsü yaptı, Logan'ın saldırısıyla ölümün eşiğine geldi ve ölü oduncunun notunu buldu. <a class=\"wl\" href=\"#/seans-2\">Kapının ardından</a> <a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a> tarafından kaçırıldı; <a class=\"wl\" href=\"#/K%C3%B6pekle%C5%9Ftirilenler\">köpeğe</a> çevrilmeye çalışıldı, ağır yaralı hâlde geri verildi.</p>\n",
    "heads": [
     [
      "b0",
@@ -413,7 +511,7 @@ const DATA={
    "full": null,
    "thumb": "lucian-portre",
    "crest": false,
-   "text": "Lucian, Yitik Ova'dan gelen, banjosu ve gümüş kabzalı rapieriyle dolaşan bir ozan ve halk kahramanıdır. Geçmişi At yetiştiricisi eski savaşçı Henrik ile gezgin ozan Maren'in oğludur. Bir kış fırtınasında ölü doğdu ve ocağın son koru küle dönerken nefes aldı; “Ashborn” adı buradan gelir. Bir soylunun askerleri babasının harasını ve köyü yaktığında köylüleri kurtardı ve yeniden inşaya önderlik etti. Dövmeleri o günden kalan ağır yanık izlerini örter. İki yıldır Logan ile birlikte yolculuk ediyor. Yetenekleri Dövüşte ilham verir, yaraları sarabilen birkaç ilahi büyü bilir ve doğruyu söyletebilir. Orta zırh ve kalkan kullanır; akrobasi, gösteri ve insan sarraflığı güçlü yanlarıdır. Kısa saçlı, ince bıyıklı ve çene sakallıdır; siyah kadife ve brokar giyer. Macerada Pazarda atları durdurdu. Tünelde Logan'daki sülüğü ezdi, bağlı bedene doğruluk büyüsü yaptı, Logan'ın saldırısıyla ölümün eşiğine geldi ve ölü oduncunun notunu buldu.",
+   "text": "Lucian, Yitik Ova'dan gelen, banjosu ve gümüş kabzalı rapieriyle dolaşan bir ozan ve halk kahramanıdır. Geçmişi At yetiştiricisi eski savaşçı Henrik ile gezgin ozan Maren'in oğludur. Bir kış fırtınasında ölü doğdu ve ocağın son koru küle dönerken nefes aldı; “Ashborn” adı buradan gelir. Bir soylunun askerleri babasının harasını ve köyü yaktığında köylüleri kurtardı ve yeniden inşaya önderlik etti. Dövmeleri o günden kalan ağır yanık izlerini örter. İki yıldır Logan ile birlikte yolculuk ediyor. Yetenekleri Dövüşte ilham verir, yaraları sarabilen birkaç ilahi büyü bilir ve doğruyu söyletebilir. Orta zırh ve kalkan kullanır; akrobasi, gösteri ve insan sarraflığı güçlü yanlarıdır. Kısa saçlı, ince bıyıklı ve çene sakallıdır; siyah kadife ve brokar giyer. Macerada Pazarda atları durdurdu. Tünelde Logan'daki sülüğü ezdi, bağlı bedene doğruluk büyüsü yaptı, Logan'ın saldırısıyla ölümün eşiğine geldi ve ölü oduncunun notunu buldu. Kapının ardından Sessiz Eller tarafından kaçırıldı; köpeğe çevrilmeye çalışıldı, ağır yaralı hâlde geri verildi.",
    "banner": "b-lucian",
    "focus": 0.25,
    "back": [
@@ -421,11 +519,15 @@ const DATA={
     "Balthasar JFK Aldorf Caladorian",
     "Blackthorn Koleji",
     "Henrik",
+    "Köpekleştirilenler",
     "Logan Bjorn Grimnar",
     "Maren",
     "Robert",
     "seans-0",
     "seans-1",
+    "seans-2",
+    "Sessiz Eller",
+    "Sessiz Eller Kampı",
     "Yitik Ova"
    ]
   },
@@ -444,7 +546,7 @@ const DATA={
      "Kayıtlarda yok"
     ]
    ],
-   "html": "<p>Kaine, yumrukları alev alan ve yanında fener taşıyan bir yol arkadaşıdır. Geçmişine dair henüz yazılı bir dosya yoktur.</p>\n<h2 id=\"b0\">Macerada</h2>\n<p>Pazarda küçük bir çocuğu kurtardı ve <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e arama hizmeti için para verdi. Notlarında <a class=\"wl\" href=\"#/Ferdi\">Ferdi</a> dediği biriyle kitap konuştuğunu ve şu sözü yazdığını görürüz: “16. cilt, 26. sayfa: arkadaşlarının başına bir şey gelirse bağır.” Tünelde yaratığı iple bağlayıp bayılttı, çukuru ortaya çıkardı, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı stabilize etti ve sağ kalan oduncuyu dışarı çıkarıp ona matarasını verdi.</p>\n<h2 id=\"b1\">Açık uçlar</h2>\n<p>Mor bir parıltı gördüğü söyleniyor; ne olduğu bilinmiyor.</p>\n",
+   "html": "<p>Kaine, yumrukları alev alan ve yanında fener taşıyan bir yol arkadaşıdır. Geçmişine dair henüz yazılı bir dosya yoktur.</p>\n<h2 id=\"b0\">Macerada</h2>\n<p>Pazarda küçük bir çocuğu kurtardı ve <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e arama hizmeti için para verdi. Notlarında <a class=\"wl\" href=\"#/Ferdi\">Ferdi</a> dediği biriyle kitap konuştuğunu ve şu sözü yazdığını görürüz: “16. cilt, 26. sayfa: arkadaşlarının başına bir şey gelirse bağır.” Tünelde yaratığı iple bağlayıp bayılttı, çukuru ortaya çıkardı, <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ı stabilize etti ve sağ kalan oduncuyu dışarı çıkarıp ona matarasını verdi. <a class=\"wl\" href=\"#/seans-2\">Gece nöbetinde</a> yükselen karanlığı gördü.</p>\n<h2 id=\"b1\">Maceracı kuralı</h2>\n<blockquote>\n<p>Görevi terk eden onursuzdur ama arkadaşlarını terk eden daha onursuzdur.</p>\n</blockquote>\n<h2 id=\"b2\">Açık uçlar</h2>\n<p>Mor bir parıltı gördüğü söyleniyor; ne olduğu bilinmiyor.</p>\n",
    "heads": [
     [
      "b0",
@@ -454,6 +556,11 @@ const DATA={
     [
      "b1",
      2,
+     "Maceracı kuralı"
+    ],
+    [
+     "b2",
+     2,
      "Açık uçlar"
     ]
    ],
@@ -461,15 +568,17 @@ const DATA={
    "full": null,
    "thumb": "p-kaine",
    "crest": false,
-   "text": "Kaine, yumrukları alev alan ve yanında fener taşıyan bir yol arkadaşıdır. Geçmişine dair henüz yazılı bir dosya yoktur. Macerada Pazarda küçük bir çocuğu kurtardı ve Soren'e arama hizmeti için para verdi. Notlarında Ferdi dediği biriyle kitap konuştuğunu ve şu sözü yazdığını görürüz: “16. cilt, 26. sayfa: arkadaşlarının başına bir şey gelirse bağır.” Tünelde yaratığı iple bağlayıp bayılttı, çukuru ortaya çıkardı, Logan'ı stabilize etti ve sağ kalan oduncuyu dışarı çıkarıp ona matarasını verdi. Açık uçlar Mor bir parıltı gördüğü söyleniyor; ne olduğu bilinmiyor.",
+   "text": "Kaine, yumrukları alev alan ve yanında fener taşıyan bir yol arkadaşıdır. Geçmişine dair henüz yazılı bir dosya yoktur. Macerada Pazarda küçük bir çocuğu kurtardı ve Soren'e arama hizmeti için para verdi. Notlarında Ferdi dediği biriyle kitap konuştuğunu ve şu sözü yazdığını görürüz: “16. cilt, 26. sayfa: arkadaşlarının başına bir şey gelirse bağır.” Tünelde yaratığı iple bağlayıp bayılttı, çukuru ortaya çıkardı, Logan'ı stabilize etti ve sağ kalan oduncuyu dışarı çıkarıp ona matarasını verdi. Gece nöbetinde yükselen karanlığı gördü. Maceracı kuralı Görevi terk eden onursuzdur ama arkadaşlarını terk eden daha onursuzdur. Açık uçlar Mor bir parıltı gördüğü söyleniyor; ne olduğu bilinmiyor.",
    "banner": "b-kaine",
    "focus": 0.3,
    "back": [
     "Açık Sorular",
     "Balthasar JFK Aldorf Caladorian",
     "Ferdi",
+    "Fısıldayan Sikke",
     "seans-0",
-    "seans-1"
+    "seans-1",
+    "seans-2"
    ]
   },
   {
@@ -491,7 +600,7 @@ const DATA={
      "Kayıtlarda yok"
     ]
    ],
-   "html": "<p>Balthasar JFK Aldorf Caladorian, <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a> geçmişi olan, soylu tavırlı bir büyü kullanıcısıdır. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> onun soyluluğuna pek inanmaz.</p>\n<h2 id=\"b0\">Mizacı</h2>\n<p>İlk karşılaşmada yol arkadaşlarının hepsini küçümsedi; hatta okuma yazma bilmelerine şaşırdı. Zamanla <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in işe yarayabileceğini, <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in ise aklı başında olabileceğini düşünmeye başladı.</p>\n<h2 id=\"b1\">Macerada</h2>\n<p>Kaybolanların ardında silüet bıraktığını hatırladı ve tehdidi yürüyen ölü olarak değerlendirdi. Tünelde çatışmadan çekildi; ardından kirli bir notu büyüyle temizledi, <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>'ndan ilk o baktı ve <a class=\"wl\" href=\"#/Sunak\">sunağa</a> sikke koyarak mekanizmayı tetikledi. Büyüleri arasında şok dokunuşu ve akıl tırmalayan fısıltılar vardır.</p>\n<h2 id=\"b2\">Not</h2>\n<p>Lisanslı her Archon büyücüsünün boynunda silinmez bir dövme bulunur. Balthasar'ın bu dövmeyi taşıyıp taşımadığı kayıtlarda yok.</p>\n",
+   "html": "<p>Balthasar JFK Aldorf Caladorian, <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a> geçmişi olan, soylu tavırlı bir büyü kullanıcısıdır. <a class=\"wl\" href=\"#/Lucian\">Lucian</a> onun soyluluğuna pek inanmaz.</p>\n<h2 id=\"b0\">Mizacı</h2>\n<p>İlk karşılaşmada yol arkadaşlarının hepsini küçümsedi; hatta okuma yazma bilmelerine şaşırdı. Zamanla <a class=\"wl\" href=\"#/Kaine\">Kaine</a>'in işe yarayabileceğini, <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in ise aklı başında olabileceğini düşünmeye başladı.</p>\n<h2 id=\"b1\">Macerada</h2>\n<p>Kaybolanların ardında silüet bıraktığını hatırladı ve tehdidi yürüyen ölü olarak değerlendirdi. Tünelde çatışmadan çekildi; ardından kirli bir notu büyüyle temizledi, <a class=\"wl\" href=\"#/%C4%B0ll%C3%BCzyon%20Duvar%C4%B1\">İllüzyon Duvarı</a>'ndan ilk o baktı ve <a class=\"wl\" href=\"#/Sunak\">sunağa</a> sikke koyarak mekanizmayı tetikledi. Büyüleri arasında şok dokunuşu ve akıl tırmalayan fısıltılar vardır. <a class=\"wl\" href=\"#/seans-2\">Kapının ardından</a> <a class=\"wl\" href=\"#/F%C4%B1s%C4%B1ldayan%20Sikke\">sikkeyi</a> taşıdı, Soren'i bayıltıp sonra iksirle kaldırdı ve <a class=\"wl\" href=\"#/Sessiz%20Eller%20Komutan%C4%B1\">komutanın</a> ailesi üzerinden istediği ayrıcalıkla karşı karşıya kaldı. Arbaletçiler onda “abberant mind” büyücülüğü olduğunu fark etti.</p>\n<h2 id=\"b2\">Not</h2>\n<p>Lisanslı her Archon büyücüsünün boynunda silinmez bir dövme bulunur. Balthasar'ın bu dövmeyi taşıyıp taşımadığı kayıtlarda yok.</p>\n",
    "heads": [
     [
      "b0",
@@ -513,24 +622,27 @@ const DATA={
    "full": null,
    "thumb": "p-balthasar",
    "crest": false,
-   "text": "Balthasar JFK Aldorf Caladorian, Archon Akademisi geçmişi olan, soylu tavırlı bir büyü kullanıcısıdır. Lucian onun soyluluğuna pek inanmaz. Mizacı İlk karşılaşmada yol arkadaşlarının hepsini küçümsedi; hatta okuma yazma bilmelerine şaşırdı. Zamanla Kaine'in işe yarayabileceğini, Soren'in ise aklı başında olabileceğini düşünmeye başladı. Macerada Kaybolanların ardında silüet bıraktığını hatırladı ve tehdidi yürüyen ölü olarak değerlendirdi. Tünelde çatışmadan çekildi; ardından kirli bir notu büyüyle temizledi, İllüzyon Duvarı'ndan ilk o baktı ve sunağa sikke koyarak mekanizmayı tetikledi. Büyüleri arasında şok dokunuşu ve akıl tırmalayan fısıltılar vardır. Not Lisanslı her Archon büyücüsünün boynunda silinmez bir dövme bulunur. Balthasar'ın bu dövmeyi taşıyıp taşımadığı kayıtlarda yok.",
+   "text": "Balthasar JFK Aldorf Caladorian, Archon Akademisi geçmişi olan, soylu tavırlı bir büyü kullanıcısıdır. Lucian onun soyluluğuna pek inanmaz. Mizacı İlk karşılaşmada yol arkadaşlarının hepsini küçümsedi; hatta okuma yazma bilmelerine şaşırdı. Zamanla Kaine'in işe yarayabileceğini, Soren'in ise aklı başında olabileceğini düşünmeye başladı. Macerada Kaybolanların ardında silüet bıraktığını hatırladı ve tehdidi yürüyen ölü olarak değerlendirdi. Tünelde çatışmadan çekildi; ardından kirli bir notu büyüyle temizledi, İllüzyon Duvarı'ndan ilk o baktı ve sunağa sikke koyarak mekanizmayı tetikledi. Büyüleri arasında şok dokunuşu ve akıl tırmalayan fısıltılar vardır. Kapının ardından sikkeyi taşıdı, Soren'i bayıltıp sonra iksirle kaldırdı ve komutanın ailesi üzerinden istediği ayrıcalıkla karşı karşıya kaldı. Arbaletçiler onda “abberant mind” büyücülüğü olduğunu fark etti. Not Lisanslı her Archon büyücüsünün boynunda silinmez bir dövme bulunur. Balthasar'ın bu dövmeyi taşıyıp taşımadığı kayıtlarda yok.",
    "banner": "b-balthasar",
    "focus": 0.25,
    "back": [
     "Archon Akademisi",
     "Ferdi",
+    "Fısıldayan Sikke",
     "seans-0",
     "seans-1",
+    "seans-2",
+    "Sessiz Eller Komutanı",
     "Soren Faelor",
     "Sunak",
     "Teoriler"
    ]
   },
   {
-   "id": "Yağız",
-   "title": "Yağız",
+   "id": "Toren Faelor",
+   "title": "Toren Faelor",
    "cat": "Karakterler",
-   "kind": "Kayıp",
+   "kind": "Öldü",
    "facts": [
     [
      "Irk",
@@ -546,10 +658,10 @@ const DATA={
     ],
     [
      "Durum",
-     "Kayıp"
+     "Öldü"
     ]
    ],
-   "html": "<p>Yağız, <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in ikiz kardeşidir ve <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'da kaybolmuştur.</p>\n<h2 id=\"b0\">Kayboluşu</h2>\n<p><a class=\"wl\" href=\"#/Samuel\">Samuel</a> onu kayıp oduncuları araştırmaya gönderdi ve <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçmemesini söyledi. Geri dönmedi.</p>\n<figure class=\"art\"><img data-img=\"s-forest\" loading=\"lazy\" alt=\"Yağız iz sürerken.\"><figcaption>Yağız iz sürerken.</figcaption></figure><h2 id=\"b1\">İzleri</h2>\n<p><a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a> onu gördüklerini, yalnız olmadığını ve kuzey patikasına gittiğini söylediler. Patikada bilekliği ve ayak izleri, tünelin sonundaki çukurda ise okları ve pelerini bulundu. Tünelde rastlanan bedenlerin hiçbiri o değildi.</p>\n<figure class=\"art\"><img data-img=\"s-fire\" loading=\"lazy\" alt=\"Sırt sırta.\"><figcaption>Sırt sırta.</figcaption></figure><h2 id=\"b2\">Açık uçlar</h2>\n<p>Yanındaki kimdi? <a class=\"wl\" href=\"#/M%C3%BCh%C3%BCrl%C3%BC%20Kap%C4%B1\">Mühürlü Kapı</a>'nın ardında mı?</p>\n",
+   "html": "<p>Toren Faelor, <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in ikiz kardeşiydi. <a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'da kayboldu ve <a class=\"wl\" href=\"#/Sessiz%20Eller%20Kamp%C4%B1\">Sessiz Eller Kampı</a>'nda öldü.</p>\n<h2 id=\"b0\">Kayboluşu</h2>\n<p><a class=\"wl\" href=\"#/Samuel\">Samuel</a> onu kayıp oduncuları araştırmaya gönderdi ve <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçmemesini söyledi. Geri dönmedi.</p>\n<figure class=\"art\"><img data-img=\"s-forest\" loading=\"lazy\" alt=\"Toren iz sürerken.\"><figcaption>Toren iz sürerken.</figcaption></figure><h2 id=\"b1\">İzleri</h2>\n<p><a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a> onu gördüklerini, yalnız olmadığını ve kuzey patikasına gittiğini söylediler. Patikada bilekliği ve ayak izleri, tünelin sonundaki çukurda ise okları ve pelerini bulundu.</p>\n<figure class=\"art\"><img data-img=\"s-fire\" loading=\"lazy\" alt=\"Sırt sırta.\"><figcaption>Sırt sırta.</figcaption></figure><h2 id=\"b2\">Kamptaki günleri</h2>\n<p><a class=\"wl\" href=\"#/Sessiz%20Eller%20Komutan%C4%B1\">Kamp sorumlusunun</a> anlattığına göre onlara saldırıyordu. Birkaç gün ondan bilgi almaya çalıştılar, diğerlerinin yanında kafese koydular ve <a class=\"wl\" href=\"#/K%C3%B6pekle%C5%9Ftirilenler\">köpeğe</a> çevirmeye uğraştılar; direndi. Kaçmayı denedi. Geri getirildiğinde tek bir şey söyledi: “Kardeşime benden uzak durmasını söyle.” Ardından bedeninde cesetlerdekine benzer deformasyonlar oluşmaya başladı.</p>\n<h2 id=\"b3\">Ölümü</h2>\n<p>Ölmeden hemen önce eline “Soren” adını kazıdı. Adamlar bedenini ölümsüze dönüştürmeyi denedi; iradesi izin vermedi. Soren cesedini <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'ın yardımıyla kamptan çıkardı.</p>\n<h2 id=\"b4\">Açık uçlar</h2>\n<p>Yanındaki kimdi? Kardeşini neden uzak tutmak istedi?</p>\n",
    "heads": [
     [
      "b0",
@@ -564,15 +676,25 @@ const DATA={
     [
      "b2",
      2,
+     "Kamptaki günleri"
+    ],
+    [
+     "b3",
+     2,
+     "Ölümü"
+    ],
+    [
+     "b4",
+     2,
      "Açık uçlar"
     ]
    ],
-   "img": "p-yagiz",
+   "img": "p-toren",
    "full": null,
-   "thumb": "p-yagiz",
+   "thumb": "p-toren",
    "crest": false,
-   "text": "Yağız, Soren'in ikiz kardeşidir ve Karakoru'da kaybolmuştur. Kayboluşu Samuel onu kayıp oduncuları araştırmaya gönderdi ve Kesim Alanı'nı geçmemesini söyledi. Geri dönmedi. Yağız iz sürerken. İzleri Harl ve Ovin onu gördüklerini, yalnız olmadığını ve kuzey patikasına gittiğini söylediler. Patikada bilekliği ve ayak izleri, tünelin sonundaki çukurda ise okları ve pelerini bulundu. Tünelde rastlanan bedenlerin hiçbiri o değildi. Sırt sırta. Açık uçlar Yanındaki kimdi? Mühürlü Kapı'nın ardında mı?",
-   "banner": "b-yagiz",
+   "text": "Toren Faelor, Soren'in ikiz kardeşiydi. Karakoru'da kayboldu ve Sessiz Eller Kampı'nda öldü. Kayboluşu Samuel onu kayıp oduncuları araştırmaya gönderdi ve Kesim Alanı'nı geçmemesini söyledi. Geri dönmedi. Toren iz sürerken. İzleri Harl ve Ovin onu gördüklerini, yalnız olmadığını ve kuzey patikasına gittiğini söylediler. Patikada bilekliği ve ayak izleri, tünelin sonundaki çukurda ise okları ve pelerini bulundu. Sırt sırta. Kamptaki günleri Kamp sorumlusunun anlattığına göre onlara saldırıyordu. Birkaç gün ondan bilgi almaya çalıştılar, diğerlerinin yanında kafese koydular ve köpeğe çevirmeye uğraştılar; direndi. Kaçmayı denedi. Geri getirildiğinde tek bir şey söyledi: “Kardeşime benden uzak durmasını söyle.” Ardından bedeninde cesetlerdekine benzer deformasyonlar oluşmaya başladı. Ölümü Ölmeden hemen önce eline “Soren” adını kazıdı. Adamlar bedenini ölümsüze dönüştürmeyi denedi; iradesi izin vermedi. Soren cesedini Logan'ın yardımıyla kamptan çıkardı. Açık uçlar Yanındaki kimdi? Kardeşini neden uzak tutmak istedi?",
+   "banner": "b-toren",
    "focus": 0.4,
    "back": [
     "Aldric Vance",
@@ -580,9 +702,13 @@ const DATA={
     "Göğsünden Bağıran Yaratık",
     "Harl",
     "Kesim Alanı",
+    "Köpekleştirilenler",
     "Samuel",
     "seans-0",
     "seans-1",
+    "seans-2",
+    "Sessiz Eller Kampı",
+    "Sessiz Eller Komutanı",
     "Soren Faelor",
     "Teoriler"
    ]
@@ -599,7 +725,7 @@ const DATA={
     ],
     [
      "Çocukları",
-     "<a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>"
+     "<a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>, <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a> (öldü)"
     ]
    ],
    "html": "<p>Aldric Vance, <a class=\"wl\" href=\"#/Archon%20Akademisi\">Archon Akademisi</a>'ne bağlı bir büyücü ve ikizlerin babasıdır. Kaybolmuştur; akıbeti bilinmiyor.</p>\n",
@@ -614,7 +740,7 @@ const DATA={
     "Açık Sorular",
     "Soren Faelor",
     "Teoriler",
-    "Yağız"
+    "Toren Faelor"
    ]
   },
   {
@@ -628,20 +754,20 @@ const DATA={
      "<a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> orman idaresi"
     ]
    ],
-   "html": "<p>Samuel, kayıp oduncuları araştırmak için <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ı gönderen yetkilidir. Yağız dönmeyince <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e ulaştı ve <a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ı rehber olarak verdi. Yağız'ı <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçmemesi için uyarmasının nedeni bilinmiyor. Rowan'ın ölümünden henüz haberi yok.</p>\n",
+   "html": "<p>Samuel, kayıp oduncuları araştırmak için <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>'i gönderen yetkilidir. Toren dönmeyince <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e ulaştı ve <a class=\"wl\" href=\"#/Rowan\">Rowan</a>'ı rehber olarak verdi. Toren'i <a class=\"wl\" href=\"#/Kesim%20Alan%C4%B1\">Kesim Alanı</a>'nı geçmemesi için uyarmasının nedeni bilinmiyor. Rowan'ın ölümünden henüz haberi yok.</p>\n",
    "heads": [],
    "img": null,
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Samuel, kayıp oduncuları araştırmak için Yağız'ı gönderen yetkilidir. Yağız dönmeyince Soren'e ulaştı ve Rowan'ı rehber olarak verdi. Yağız'ı Kesim Alanı'nı geçmemesi için uyarmasının nedeni bilinmiyor. Rowan'ın ölümünden henüz haberi yok.",
+   "text": "Samuel, kayıp oduncuları araştırmak için Toren'i gönderen yetkilidir. Toren dönmeyince Soren'e ulaştı ve Rowan'ı rehber olarak verdi. Toren'i Kesim Alanı'nı geçmemesi için uyarmasının nedeni bilinmiyor. Rowan'ın ölümünden henüz haberi yok.",
    "back": [
     "Karakoru",
     "Kesim Alanı",
     "Rowan",
     "seans-0",
     "Soren Faelor",
-    "Yağız"
+    "Toren Faelor"
    ]
   },
   {
@@ -678,18 +804,18 @@ const DATA={
    "cat": "Kişiler",
    "kind": "Oduncu",
    "facts": [],
-   "html": "<p><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> oduncularından. Arkadaşı <a class=\"wl\" href=\"#/Ovin\">Ovin</a> ile birlikte gruba kuzey patikasını gösterdi; <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'ı ve ağaçların arasındaki <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratığı</a> görmüştü. Üç arkadaşları kayıptı; birinin cesedi grupla birlikte bulundu.</p>\n",
+   "html": "<p><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a> oduncularından. Arkadaşı <a class=\"wl\" href=\"#/Ovin\">Ovin</a> ile birlikte gruba kuzey patikasını gösterdi; <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>'i ve ağaçların arasındaki <a class=\"wl\" href=\"#/G%C3%B6%C4%9Fs%C3%BCnden%20Ba%C4%9F%C4%B1ran%20Yarat%C4%B1k\">yaratığı</a> görmüştü. Üç arkadaşları kayıptı; birinin cesedi grupla birlikte bulundu.</p>\n",
    "heads": [],
    "img": null,
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Karakoru oduncularından. Arkadaşı Ovin ile birlikte gruba kuzey patikasını gösterdi; Yağız'ı ve ağaçların arasındaki yaratığı görmüştü. Üç arkadaşları kayıptı; birinin cesedi grupla birlikte bulundu.",
+   "text": "Karakoru oduncularından. Arkadaşı Ovin ile birlikte gruba kuzey patikasını gösterdi; Toren'i ve ağaçların arasındaki yaratığı görmüştü. Üç arkadaşları kayıptı; birinin cesedi grupla birlikte bulundu.",
    "back": [
     "Karakoru Ormancıları",
     "Ovin",
     "seans-0",
-    "Yağız"
+    "Toren Faelor"
    ]
   },
   {
@@ -709,7 +835,7 @@ const DATA={
     "Harl",
     "Karakoru Ormancıları",
     "seans-0",
-    "Yağız"
+    "Toren Faelor"
    ]
   },
   {
@@ -920,6 +1046,69 @@ const DATA={
    ]
   },
   {
+   "id": "Sessiz Eller Komutanı",
+   "title": "Sessiz Eller Komutanı",
+   "cat": "Kişiler",
+   "kind": "Kamp sorumlusu",
+   "facts": [
+    [
+     "Örgütü",
+     "<a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a>"
+    ],
+    [
+     "Yeri",
+     "<a class=\"wl\" href=\"#/Sessiz%20Eller%20Kamp%C4%B1\">Sessiz Eller Kampı</a>"
+    ]
+   ],
+   "html": "<p>“Ben bu kampın sorumlusuyum” diyen, mağaradan çıkan lider. Adı kayıtlarda yok. <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>'in başına gelenleri <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'e anlattı ve cesedini almasına izin verdi.</p>\n<h2 id=\"b0\">Söyledikleri</h2>\n<p>Kapıyı sıradan bir taş kapı sandıklarını, amaçlarının açmak değil mührü anlamak olduğunu söyledi. Ona göre insanlar yaklaştıkça kontrolü kaybediyor; grup belki de hapsedilmiş bir şeyi uyandırdı.</p>\n<h2 id=\"b1\">Balthasar'dan istediği</h2>\n<p>Adamları <a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'ın ailesinin bölgesinde değerli taşlarla uğraşıyor. Önümüzdeki aylarda ticaret ve nakliye için ailenin denetimleri gevşetmesini istedi: sözünü tutmazsa grubu bulmak onun için kolaydı.</p>\n",
+   "heads": [
+    [
+     "b0",
+     2,
+     "Söyledikleri"
+    ],
+    [
+     "b1",
+     2,
+     "Balthasar'dan istediği"
+    ]
+   ],
+   "img": null,
+   "full": null,
+   "thumb": null,
+   "crest": false,
+   "text": "“Ben bu kampın sorumlusuyum” diyen, mağaradan çıkan lider. Adı kayıtlarda yok. Toren'in başına gelenleri Soren'e anlattı ve cesedini almasına izin verdi. Söyledikleri Kapıyı sıradan bir taş kapı sandıklarını, amaçlarının açmak değil mührü anlamak olduğunu söyledi. Ona göre insanlar yaklaştıkça kontrolü kaybediyor; grup belki de hapsedilmiş bir şeyi uyandırdı. Balthasar'dan istediği Adamları Balthasar'ın ailesinin bölgesinde değerli taşlarla uğraşıyor. Önümüzdeki aylarda ticaret ve nakliye için ailenin denetimleri gevşetmesini istedi: sözünü tutmazsa grubu bulmak onun için kolaydı.",
+   "back": [
+    "Balthasar JFK Aldorf Caladorian",
+    "seans-2",
+    "Sessiz Eller Kampı",
+    "Teoriler",
+    "Toren Faelor"
+   ]
+  },
+  {
+   "id": "Mikey",
+   "title": "Mikey",
+   "cat": "Kişiler",
+   "kind": "Hırsızlar loncası",
+   "facts": [
+    [
+     "Yeri",
+     "<a class=\"wl\" href=\"#/G%C3%BCm%C3%BC%C5%9Fge%C3%A7it\">Gümüşgeçit</a>"
+    ]
+   ],
+   "html": "<p><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in tanıdığı, Gümüşgeçit hırsızlar loncasının başı sayılabilecek biri. Soren, <a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a> hakkında bir şeyler bilebileceğini düşünüyor.</p>\n",
+   "heads": [],
+   "img": null,
+   "full": null,
+   "thumb": null,
+   "crest": false,
+   "text": "Soren'in tanıdığı, Gümüşgeçit hırsızlar loncasının başı sayılabilecek biri. Soren, Sessiz Eller hakkında bir şeyler bilebileceğini düşünüyor.",
+   "back": [
+    "seans-2"
+   ]
+  },
+  {
    "id": "Gümüşgeçit",
    "title": "Gümüşgeçit",
    "cat": "Yerler",
@@ -948,8 +1137,10 @@ const DATA={
    "back": [
     "Akşelale",
     "Darius",
+    "Mikey",
     "Nehirsonu Hanı",
     "seans-0",
+    "seans-2",
     "Soren Faelor"
    ]
   },
@@ -1015,7 +1206,7 @@ const DATA={
     "Ovin",
     "Samuel",
     "seans-0",
-    "Yağız"
+    "Toren Faelor"
    ]
   },
   {
@@ -1042,6 +1233,7 @@ const DATA={
     "Karakoru",
     "Kesim Alanı",
     "seans-1",
+    "seans-2",
     "İllüzyon Duvarı"
    ]
   },
@@ -1056,20 +1248,50 @@ const DATA={
      "<a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>"
     ]
    ],
-   "html": "<p><a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>'nın bulunduğu açıklık. <a class=\"wl\" href=\"#/Samuel\">Samuel</a>, <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a>'a burayı geçmemesini söylemişti. Eski kesim binasının yanındaki taş kapı mahzene iner.</p>\n",
+   "html": "<p><a class=\"wl\" href=\"#/Kereste%20Fabrikas%C4%B1\">Kereste Fabrikası</a>'nın bulunduğu açıklık. <a class=\"wl\" href=\"#/Samuel\">Samuel</a>, <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a>'e burayı geçmemesini söylemişti. Eski kesim binasının yanındaki taş kapı mahzene iner.</p>\n",
    "heads": [],
    "img": null,
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Kereste Fabrikası'nın bulunduğu açıklık. Samuel, Yağız'a burayı geçmemesini söylemişti. Eski kesim binasının yanındaki taş kapı mahzene iner.",
+   "text": "Kereste Fabrikası'nın bulunduğu açıklık. Samuel, Toren'e burayı geçmemesini söylemişti. Eski kesim binasının yanındaki taş kapı mahzene iner.",
    "banner": "b-karakoru",
    "focus": 0.45,
    "back": [
     "Karakoru",
     "Samuel",
     "seans-0",
-    "Yağız"
+    "Toren Faelor"
+   ]
+  },
+  {
+   "id": "Sessiz Eller Kampı",
+   "title": "Sessiz Eller Kampı",
+   "cat": "Yerler",
+   "kind": "Kamp",
+   "facts": [
+    [
+     "Yeri",
+     "Taş ocağının yakını"
+    ],
+    [
+     "Sorumlusu",
+     "<a class=\"wl\" href=\"#/Sessiz%20Eller%20Komutan%C4%B1\">Kamp sorumlusu</a>"
+    ]
+   ],
+   "html": "<p><a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a>'in taş ocağı yakınındaki kampı. İçinde bir mağara ağzı, kamp ateşi ve bir insan kafesi vardır. <a class=\"wl\" href=\"#/K%C3%B6pekle%C5%9Ftirilenler\">Köpekleştirilenler</a> burada tutulur. <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a> burada öldü; <a class=\"wl\" href=\"#/Lucian\">Lucian</a> burada tutuldu.</p>\n",
+   "heads": [],
+   "img": null,
+   "full": null,
+   "thumb": null,
+   "crest": false,
+   "text": "Sessiz Eller'in taş ocağı yakınındaki kampı. İçinde bir mağara ağzı, kamp ateşi ve bir insan kafesi vardır. Köpekleştirilenler burada tutulur. Toren burada öldü; Lucian burada tutuldu.",
+   "back": [
+    "seans-2",
+    "Sessiz Eller",
+    "Sessiz Eller Komutanı",
+    "Soren Faelor",
+    "Toren Faelor"
    ]
   },
   {
@@ -1475,13 +1697,13 @@ const DATA={
    "cat": "Kurumlar",
    "kind": "Oduncular",
    "facts": [],
-   "html": "<p><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'da çalışan, nişan taşıyan oduncular. Bilinen üyeler <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a>. Macerada bir ölü araba altında, bir ölü ve bir sağ kalan tünelde, göğsünde kara dokular olan bir diğeri de bağlanmış hâlde bulundu.</p>\n",
+   "html": "<p><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'da çalışan, nişan taşıyan oduncular. Bilinen üyeler <a class=\"wl\" href=\"#/Harl\">Harl</a> ve <a class=\"wl\" href=\"#/Ovin\">Ovin</a>. Macerada bir ölü araba altında, bir ölü ve bir sağ kalan tünelde, göğsünde kara dokular olan bir diğeri de bağlanmış hâlde bulundu. Sağ kalan oduncu <a class=\"wl\" href=\"#/seans-2\">aynı gece</a> tünelin dışında boğazı kesilmiş bulundu.</p>\n",
    "heads": [],
    "img": null,
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Karakoru'da çalışan, nişan taşıyan oduncular. Bilinen üyeler Harl ve Ovin. Macerada bir ölü araba altında, bir ölü ve bir sağ kalan tünelde, göğsünde kara dokular olan bir diğeri de bağlanmış hâlde bulundu.",
+   "text": "Karakoru'da çalışan, nişan taşıyan oduncular. Bilinen üyeler Harl ve Ovin. Macerada bir ölü araba altında, bir ölü ve bir sağ kalan tünelde, göğsünde kara dokular olan bir diğeri de bağlanmış hâlde bulundu. Sağ kalan oduncu aynı gece tünelin dışında boğazı kesilmiş bulundu.",
    "back": [
     "Göğsünden Bağıran Yaratık",
     "seans-1"
@@ -1503,6 +1725,53 @@ const DATA={
    "back": [
     "Logan Bjorn Grimnar",
     "Wolfar"
+   ]
+  },
+  {
+   "id": "Sessiz Eller",
+   "title": "Sessiz Eller",
+   "cat": "Kurumlar",
+   "kind": "Gizli topluluk",
+   "facts": [
+    [
+     "Bölgesi",
+     "Sınır boyları"
+    ],
+    [
+     "Kampı",
+     "<a class=\"wl\" href=\"#/Sessiz%20Eller%20Kamp%C4%B1\">Sessiz Eller Kampı</a>"
+    ]
+   ],
+   "html": "<p>Eski söylentilere göre sınır bölgelerinde küçük gruplar hâlinde çalışan gizli bir topluluk. Farklı gruplardaki üyeler birbirini pek tanımayabilir; görevlerini aracılar üzerinden alırlar. Üyeler birbirini bir sembolle tanır.</p>\n<h2 id=\"b0\">Yöntemleri</h2>\n<p>Buldukları bir şeyi anlamadan yok etmezler: önce inceler, sonra kontrol altına alırlar. İnsanlara ağır işkence edip onları <a class=\"wl\" href=\"#/K%C3%B6pekle%C5%9Ftirilenler\">köpek gibi</a> eğiterek kullanırlar. Elfleri çok değerli görürler; drowlarla iş yaptıklarını söylerler.</p>\n<h2 id=\"b1\">Grupla teması</h2>\n<p><a class=\"wl\" href=\"#/seans-2\">Session 2</a>'de bir uyarı notu bıraktılar, <a class=\"wl\" href=\"#/Lucian\">Lucian</a>'ı kaçırdılar ve <a class=\"wl\" href=\"#/F%C4%B1s%C4%B1ldayan%20Sikke\">sikkeyi</a> istediler.</p>\n",
+   "heads": [
+    [
+     "b0",
+     2,
+     "Yöntemleri"
+    ],
+    [
+     "b1",
+     2,
+     "Grupla teması"
+    ]
+   ],
+   "img": null,
+   "full": null,
+   "thumb": null,
+   "crest": false,
+   "text": "Eski söylentilere göre sınır bölgelerinde küçük gruplar hâlinde çalışan gizli bir topluluk. Farklı gruplardaki üyeler birbirini pek tanımayabilir; görevlerini aracılar üzerinden alırlar. Üyeler birbirini bir sembolle tanır. Yöntemleri Buldukları bir şeyi anlamadan yok etmezler: önce inceler, sonra kontrol altına alırlar. İnsanlara ağır işkence edip onları köpek gibi eğiterek kullanırlar. Elfleri çok değerli görürler; drowlarla iş yaptıklarını söylerler. Grupla teması Session 2'de bir uyarı notu bıraktılar, Lucian'ı kaçırdılar ve sikkeyi istediler.",
+   "banner": "b-karakoru",
+   "focus": 0.5,
+   "back": [
+    "Açık Sorular",
+    "Fısıldayan Sikke",
+    "Köpekleştirilenler",
+    "Logan Bjorn Grimnar",
+    "Lucian",
+    "Mikey",
+    "seans-2",
+    "Sessiz Eller Kampı",
+    "Sessiz Eller Komutanı"
    ]
   },
   {
@@ -1777,7 +2046,7 @@ const DATA={
      "Büyük olasılıkla yürüyen ölü"
     ]
    ],
-   "html": "<p><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'da görülen; soluk, kurumuş derili, ağzı fazlasıyla geniş ve bacağını sürüyen bir varlık. Sesi göğsünden ve karnından gelir; karnında dişli bir ağız açılabilir. “Sessizlik!” çığlığı zihne zarar verir. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in adını bağırdı ve onu hatırladığını söyledi.</p>\n<h2 id=\"b0\">Açık uçlar</h2>\n<p>Tünelde bağlanan oduncunun bu varlıkla aynı olup olmadığı belli değil. O beden <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a> nişanı taşıyor ve canlı dokular barındırıyordu; yarı elf olmadığı için <a class=\"wl\" href=\"#/Ya%C4%9F%C4%B1z\">Yağız</a> değildi.</p>\n",
+   "html": "<p><a class=\"wl\" href=\"#/Karakoru\">Karakoru</a>'da görülen; soluk, kurumuş derili, ağzı fazlasıyla geniş ve bacağını sürüyen bir varlık. Sesi göğsünden ve karnından gelir; karnında dişli bir ağız açılabilir. “Sessizlik!” çığlığı zihne zarar verir. <a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a>'in adını bağırdı ve onu hatırladığını söyledi.</p>\n<h2 id=\"b0\">Açık uçlar</h2>\n<p>Tünelde bağlanan oduncunun bu varlıkla aynı olup olmadığı belli değil. O beden <a class=\"wl\" href=\"#/Karakoru%20Ormanc%C4%B1lar%C4%B1\">Karakoru Ormancıları</a> nişanı taşıyor ve canlı dokular barındırıyordu; yarı elf olmadığı için <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a> değildi.</p>\n",
    "heads": [
     [
      "b0",
@@ -1789,7 +2058,7 @@ const DATA={
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Karakoru'da görülen; soluk, kurumuş derili, ağzı fazlasıyla geniş ve bacağını sürüyen bir varlık. Sesi göğsünden ve karnından gelir; karnında dişli bir ağız açılabilir. “Sessizlik!” çığlığı zihne zarar verir. Soren'in adını bağırdı ve onu hatırladığını söyledi. Açık uçlar Tünelde bağlanan oduncunun bu varlıkla aynı olup olmadığı belli değil. O beden Karakoru Ormancıları nişanı taşıyor ve canlı dokular barındırıyordu; yarı elf olmadığı için Yağız değildi.",
+   "text": "Karakoru'da görülen; soluk, kurumuş derili, ağzı fazlasıyla geniş ve bacağını sürüyen bir varlık. Sesi göğsünden ve karnından gelir; karnında dişli bir ağız açılabilir. “Sessizlik!” çığlığı zihne zarar verir. Soren'in adını bağırdı ve onu hatırladığını söyledi. Açık uçlar Tünelde bağlanan oduncunun bu varlıkla aynı olup olmadığı belli değil. O beden Karakoru Ormancıları nişanı taşıyor ve canlı dokular barındırıyordu; yarı elf olmadığı için Toren değildi.",
    "banner": "b-creature",
    "focus": 0.3,
    "back": [
@@ -1848,6 +2117,7 @@ const DATA={
     "Kereste Fabrikası",
     "Mühürlü Kapı",
     "seans-1",
+    "seans-2",
     "Sunak"
    ]
   },
@@ -1873,6 +2143,7 @@ const DATA={
    "focus": 0.6,
    "back": [
     "Balthasar JFK Aldorf Caladorian",
+    "Fısıldayan Sikke",
     "Kereste Fabrikası",
     "seans-1",
     "Teoriler",
@@ -1894,7 +2165,7 @@ const DATA={
      "Mekanizma tetiklendi"
     ]
    ],
-   "html": "<p>Anahtar deliği olmayan, altında üç daire bulunan kapı. Daireler döndükten sonra ardından üç darbe ve sesler geldi: “Nihayet birileri hatırladı” ve “Ama neden... onu geri getirdiniz?” Son görülen, karanlıkta iki gözdü. Açılıp açılmadığı bilinmiyor.</p>\n<h2 id=\"b0\">Uyarılar</h2>\n<p>Sağ kalan oduncu kapının açılmamasını istedi. Yaratık “Henüz değil, KAPI!” diye bağırdı; <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'a ise kapıyı koruması fısıldandı.</p>\n",
+   "html": "<p>Anahtar deliği olmayan, altında üç daire bulunan kapı. Daireler döndükten sonra ardından üç darbe ve sesler geldi: “Nihayet birileri hatırladı” ve “Ama neden... onu geri getirdiniz?” Son görülen, karanlıkta iki gözdü. <a class=\"wl\" href=\"#/seans-2\">Session 2</a>'de aralık kaldığı ve ardında tozlu, nemli bir taş tünel olduğu görüldü. Ardından “Yine mi?” diyen bir ses geldi.</p>\n<h2 id=\"b0\">Uyarılar</h2>\n<p>Sağ kalan oduncu kapının açılmamasını istedi. Yaratık “Henüz değil, KAPI!” diye bağırdı; <a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a>'a ise kapıyı koruması fısıldandı.</p>\n",
    "heads": [
     [
      "b0",
@@ -1906,16 +2177,77 @@ const DATA={
    "full": null,
    "thumb": null,
    "crest": false,
-   "text": "Anahtar deliği olmayan, altında üç daire bulunan kapı. Daireler döndükten sonra ardından üç darbe ve sesler geldi: “Nihayet birileri hatırladı” ve “Ama neden... onu geri getirdiniz?” Son görülen, karanlıkta iki gözdü. Açılıp açılmadığı bilinmiyor. Uyarılar Sağ kalan oduncu kapının açılmamasını istedi. Yaratık “Henüz değil, KAPI!” diye bağırdı; Logan'a ise kapıyı koruması fısıldandı.",
+   "text": "Anahtar deliği olmayan, altında üç daire bulunan kapı. Daireler döndükten sonra ardından üç darbe ve sesler geldi: “Nihayet birileri hatırladı” ve “Ama neden... onu geri getirdiniz?” Son görülen, karanlıkta iki gözdü. Session 2'de aralık kaldığı ve ardında tozlu, nemli bir taş tünel olduğu görüldü. Ardından “Yine mi?” diyen bir ses geldi. Uyarılar Sağ kalan oduncu kapının açılmamasını istedi. Yaratık “Henüz değil, KAPI!” diye bağırdı; Logan'a ise kapıyı koruması fısıldandı.",
    "banner": "b-gate",
    "focus": 0.35,
    "back": [
     "Açık Sorular",
     "Kereste Fabrikası",
     "seans-1",
+    "seans-2",
     "Soren Faelor",
-    "Yağız",
     "İllüzyon Duvarı"
+   ]
+  },
+  {
+   "id": "Fısıldayan Sikke",
+   "title": "Fısıldayan Sikke",
+   "cat": "Sırlar ve yaratıklar",
+   "kind": "Büyülü nesne",
+   "facts": [
+    [
+     "İlk görüldüğü yer",
+     "<a class=\"wl\" href=\"#/Sunak\">Sunak</a>"
+    ]
+   ],
+   "html": "<p><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a>'ın sunağa koyduğu sikke. Dokunanın kafasının içinde konuşur.</p>\n<h2 id=\"b0\">Söyledikleri</h2>\n<table>\n<thead>\n<tr>\n<th>Dokunan</th>\n<th>Duyduğu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a class=\"wl\" href=\"#/Soren%20Faelor\">Soren</a></td>\n<td>“Yine mi?”</td>\n</tr>\n<tr>\n<td><a class=\"wl\" href=\"#/Logan%20Bjorn%20Grimnar\">Logan</a></td>\n<td>“Hepiniz aynısınız, birbirinizden alıyorsunuz.”</td>\n</tr>\n<tr>\n<td><a class=\"wl\" href=\"#/Kaine\">Kaine</a></td>\n<td>“Başka bir el, o da aynı şeyi istiyor, o da çalmak istiyor.”</td>\n</tr>\n<tr>\n<td><a class=\"wl\" href=\"#/Balthasar%20JFK%20Aldorf%20Caladorian\">Balthasar</a></td>\n<td>“Beni taşımayı seçtin. Onlarsa senden çalmayı denedi. Hanginizin eli daha kirli?”</td>\n</tr>\n</tbody>\n</table>\n<h2 id=\"b1\">Akıbeti</h2>\n<p><a class=\"wl\" href=\"#/seans-2\">Session 2</a>'de arbaletçiler istedi, Balthasar yere attı ve <a class=\"wl\" href=\"#/K%C3%B6pekle%C5%9Ftirilenler\">köpek gibi davranan</a> bir adam aldı. Artık <a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a>'de.</p>\n",
+   "heads": [
+    [
+     "b0",
+     2,
+     "Söyledikleri"
+    ],
+    [
+     "b1",
+     2,
+     "Akıbeti"
+    ]
+   ],
+   "img": null,
+   "full": null,
+   "thumb": null,
+   "crest": false,
+   "text": "Balthasar'ın sunağa koyduğu sikke. Dokunanın kafasının içinde konuşur. Söyledikleri Dokunan Duyduğu Soren “Yine mi?” Logan “Hepiniz aynısınız, birbirinizden alıyorsunuz.” Kaine “Başka bir el, o da aynı şeyi istiyor, o da çalmak istiyor.” Balthasar “Beni taşımayı seçtin. Onlarsa senden çalmayı denedi. Hanginizin eli daha kirli?” Akıbeti Session 2'de arbaletçiler istedi, Balthasar yere attı ve köpek gibi davranan bir adam aldı. Artık Sessiz Eller'de.",
+   "banner": "s-altar",
+   "focus": 0.6,
+   "back": [
+    "Açık Sorular",
+    "Balthasar JFK Aldorf Caladorian",
+    "Logan Bjorn Grimnar",
+    "seans-2",
+    "Sessiz Eller"
+   ]
+  },
+  {
+   "id": "Köpekleştirilenler",
+   "title": "Köpekleştirilenler",
+   "cat": "Sırlar ve yaratıklar",
+   "kind": "Kurbanlar",
+   "facts": [],
+   "html": "<p><a class=\"wl\" href=\"#/Sessiz%20Eller\">Sessiz Eller</a>'in işkenceyle köpek gibi davranmaya zorladığı insanlar. Dört ayak üstünde koşar, hayvan sesi çıkarmaya çalışırlar. <a class=\"wl\" href=\"#/Toren%20Faelor\">Toren</a> buna direndi; <a class=\"wl\" href=\"#/Lucian\">Lucian</a> da aynı işleme maruz bırakıldı.</p>\n",
+   "heads": [],
+   "img": null,
+   "full": null,
+   "thumb": null,
+   "crest": false,
+   "text": "Sessiz Eller'in işkenceyle köpek gibi davranmaya zorladığı insanlar. Dört ayak üstünde koşar, hayvan sesi çıkarmaya çalışırlar. Toren buna direndi; Lucian da aynı işleme maruz bırakıldı.",
+   "back": [
+    "Fısıldayan Sikke",
+    "Lucian",
+    "seans-2",
+    "Sessiz Eller",
+    "Sessiz Eller Kampı",
+    "Toren Faelor"
    ]
   },
   {
@@ -1958,6 +2290,7 @@ const DATA={
    [
     "seans-0",
     "seans-1",
+    "seans-2",
     "Açık Sorular",
     "Teoriler",
     "Galeri"
@@ -1971,7 +2304,7 @@ const DATA={
     "Lucian",
     "Kaine",
     "Balthasar JFK Aldorf Caladorian",
-    "Yağız"
+    "Toren Faelor"
    ]
   ],
   [
@@ -1992,7 +2325,9 @@ const DATA={
     "Astrid",
     "Bjørn",
     "Henrik",
-    "Maren"
+    "Maren",
+    "Sessiz Eller Komutanı",
+    "Mikey"
    ]
   ],
   [
@@ -2003,6 +2338,7 @@ const DATA={
     "Karakoru",
     "Kereste Fabrikası",
     "Kesim Alanı",
+    "Sessiz Eller Kampı",
     "Fraza Toprakları",
     "Wolfar",
     "Yitik Ova",
@@ -2034,6 +2370,7 @@ const DATA={
     "İmparatorluk Bankası",
     "Karakoru Ormancıları",
     "Kışkurdu Klanı",
+    "Sessiz Eller",
     "Blackthorn Koleji",
     "Fasbarn Koleji",
     "Aydınlanma Koalisyonu",
@@ -2060,7 +2397,9 @@ const DATA={
     "Dişli Sülükler",
     "İllüzyon Duvarı",
     "Sunak",
-    "Mühürlü Kapı"
+    "Mühürlü Kapı",
+    "Fısıldayan Sikke",
+    "Köpekleştirilenler"
    ]
   ]
  ],
@@ -2078,6 +2417,7 @@ const DATA={
   "logan-bjorn-grimnar-dosya": "assets/img/logan-bjorn-grimnar-dosya.jpg",
   "hero-party": "assets/img/hero-party.webp",
   "arma-dag-dibi": "assets/img/arma-dag-dibi.jpg",
+  "b-toren": "assets/img/b-toren.webp",
   "s-illusion": "assets/img/s-illusion.webp",
   "k-balthasar": "assets/img/k-balthasar.webp",
   "b-lucian": "assets/img/b-lucian.webp",
@@ -2091,7 +2431,6 @@ const DATA={
   "k-drums": "assets/img/k-drums.webp",
   "logan-bjorn-grimnar-karakalem": "assets/img/logan-bjorn-grimnar-karakalem.jpg",
   "s-twins": "assets/img/s-twins.webp",
-  "b-yagiz": "assets/img/b-yagiz.webp",
   "b-akselale": "assets/img/b-akselale.webp",
   "b-logan": "assets/img/b-logan.webp",
   "k-soren": "assets/img/k-soren.webp",
@@ -2102,11 +2441,11 @@ const DATA={
   "arma-mermer-taht": "assets/img/arma-mermer-taht.jpg",
   "b-han": "assets/img/b-han.webp",
   "s-fire": "assets/img/s-fire.webp",
+  "k-toren": "assets/img/k-toren.webp",
   "k-leech": "assets/img/k-leech.webp",
   "k-combat": "assets/img/k-combat.webp",
   "s-masked": "assets/img/s-masked.webp",
   "s-daily": "assets/img/s-daily.webp",
-  "p-yagiz": "assets/img/p-yagiz.webp",
   "b-soren": "assets/img/b-soren.webp",
   "p-kaine": "assets/img/p-kaine.webp",
   "s-altar": "assets/img/s-altar.webp",
@@ -2115,7 +2454,6 @@ const DATA={
   "s-leech": "assets/img/s-leech.webp",
   "s-moon": "assets/img/s-moon.webp",
   "bg-inn": "assets/img/bg-inn.webp",
-  "k-yagiz": "assets/img/k-yagiz.webp",
   "s-ref": "assets/img/s-ref.webp",
   "k-forest": "assets/img/k-forest.webp",
   "p-soren": "assets/img/p-soren.webp",
@@ -2125,6 +2463,7 @@ const DATA={
   "s-forest": "assets/img/s-forest.webp",
   "hero-twins": "assets/img/hero-twins.webp",
   "s-combat": "assets/img/s-combat.webp",
+  "p-toren": "assets/img/p-toren.webp",
   "soren-faelor-dosya": "assets/img/soren-faelor-dosya.jpg",
   "logan-bjorn-grimnar-portre": "assets/img/logan-bjorn-grimnar-portre.jpg",
   "arma-mavi-koru": "assets/img/arma-mavi-koru.jpg",
