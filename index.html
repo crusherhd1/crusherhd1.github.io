@@ -8,7 +8,7 @@
 <script>if(location.hash&&location.hash!=='#/'&&location.hash!=='#/toc')location.replace('wiki.html'+location.hash)</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/landing.css">
+<link rel="stylesheet" href="assets/css/landing.css?v=2">
 </head>
 <body>
 <main>
@@ -45,10 +45,14 @@
 </a>
 </main>
 <i class="seam" aria-hidden="true"></i>
-<a class="side-project" href="demo/" aria-label="PROJECT ICY Tech Demo'yu aç">
-<span class="sp-badge">SIDE PROJECT</span>
-<strong class="sp-title">PROJECT ICY</strong>
-<span class="sp-cta">Tech Demo'yu oyna &rarr;</span>
+<a class="demo-panel" href="demo/" aria-label="PROJECT ICY WebGL Tech Demo'yu aç" style="position:fixed;left:0;right:0;bottom:0;height:21vh;min-height:124px;z-index:9;display:flex;align-items:center;justify-content:center;gap:28px;padding:18px 28px;text-decoration:none;background:linear-gradient(180deg,#111c36 0%,#080d1a 100%);border-top:4px solid #38bdf8;box-shadow:0 -10px 36px rgba(0,0,0,.7),inset 0 2px 0 rgba(240,213,140,.85);overflow:hidden;">
+  <div class="dp-glow" aria-hidden="true"></div>
+  <div class="dp-copy">
+    <span class="dp-badge">SIDE PROJECT &middot; WEBGL DEMO</span>
+    <strong class="dp-title">PROJECT ICY</strong>
+    <p class="dp-sub">2D Endless Tower Platformer &mdash; Tarayıcıda hemen test et</p>
+  </div>
+  <span class="dp-cta">Demoyu Oyna &rarr;</span>
 </a>
 <script src="assets/js/landing.js"></script>
 </body>
