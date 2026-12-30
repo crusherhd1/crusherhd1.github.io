@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>PROJECT ICY &middot; Tech Demo</title>
+  <link rel="shortcut icon" href="../favicon.svg" type="image/svg+xml">
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: radial-gradient(circle at 50% 0%, #152242 0%, #090e1c 55%, #060912 100%);
+      color: #e8f4ff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: 14px 16px 24px;
+      gap: 12px;
+    }
+    header {
+      width: min(1280px, 100%);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(13, 19, 36, 0.88);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(240, 213, 140, 0.55);
+      color: #f0d58c;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background 0.2s, color 0.2s;
+    }
+    .back-link:hover { background: #f0d58c; color: #0c1020; }
+    h1 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: 0.08em;
+      color: #5eead4;
+      text-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+    }
+    .badge {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #38bdf8;
+      color: #081020;
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    button {
+      cursor: pointer;
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid #38bdf8;
+      background: rgba(56, 189, 248, 0.16);
+      color: #e8f6ff;
+      font: 700 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      transition: background 0.2s, color 0.2s;
+    }
+    button:hover { background: #38bdf8; color: #081020; }
+    #unity-fullscreen-container {
+      position: relative;
+      width: min(1280px, 100%);
+      aspect-ratio: 16 / 9;
+      background: #070b15;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid rgba(56, 189, 248, 0.6);
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.65), 0 0 32px rgba(56, 189, 248, 0.18);
+    }
+    #unity-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      background: #070b15;
+    }
+    #unity-loading-container {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: #070b15;
+      z-index: 5;
+    }
+    .load-title {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #38bdf8;
+    }
+    .bar-bg {
+      width: min(360px, 75%);
+      height: 14px;
+      border-radius: 999px;
+      background: #131c33;
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      overflow: hidden;
+    }
+    #unity-progress-bar-full {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #38bdf8, #34d399);
+      transition: width 0.15s ease;
+    }
+    #unity-load-pct { font-size: 12px; color: #94a3b8; }
+    #unity-warning { width: min(1280px, 100%); font-size: 12px; }
+    .controls {
+      width: min(1280px, 100%);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      font-size: 12px;
+      color: #9bb4d4;
+    }
+    .controls kbd {
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #131c33;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #e8f6ff;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <a class="back-link" href="../">&larr; Teneris</a>
+      <h1>PROJECT ICY</h1>
+      <span class="badge">WEBGL TECH DEMO</span>
+    </div>
+    <div class="actions">
+      <button id="fullscreen-btn" type="button">Fullscreen</button>
+    </div>
+  </header>
+
+  <div id="unity-fullscreen-container">
+    <canvas id="unity-canvas" width="1280" height="720" tabindex="-1"></canvas>
+    <div id="unity-loading-container">
+      <div class="load-title">LOADING PROJECT ICY...</div>
+      <div class="bar-bg"><div id="unity-progress-bar-full"></div></div>
+      <div id="unity-load-pct">0%</div>
+    </div>
+  </div>
+
+  <div id="unity-warning"></div>
+
+  <div class="controls">
+    <span><kbd>A</kbd> / <kbd>D</kbd> or Arrows: Move</span>
+    <span><kbd>Space</kbd> / <kbd>W</kbd>: Jump &amp; Double Jump</span>
+    <span><kbd>Shift</kbd>: Dash</span>
+    <span><kbd>P</kbd>: Pause</span>
+    <span><kbd>R</kbd>: Instant Retry</span>
+    <span>By Egemen &ldquo;crusherhd1&rdquo; Unsal &amp; Altay Demir</span>
+  </div>
+
+  <script>
+    const canvas = document.querySelector("#unity-canvas");
+    const loadingContainer = document.querySelector("#unity-loading-container");
+    const progressBarFull = document.querySelector("#unity-progress-bar-full");
+    const loadPct = document.querySelector("#unity-load-pct");
+    const fullscreenBtn = document.querySelector("#fullscreen-btn");
+
+    function unityShowBanner(msg, type) {
+      const warningBanner = document.querySelector("#unity-warning");
+      const div = document.createElement("div");
+      div.textContent = msg;
+      div.style.padding = "8px 12px";
+      div.style.borderRadius = "8px";
+      div.style.marginTop = "6px";
+      if (type === "error") {
+        div.style.background = "#7f1d1d";
+        div.style.color = "#fecaca";
+      } else {
+        div.style.background = "#78350f";
+        div.style.color = "#fde68a";
+        setTimeout(() => div.remove(), 5000);
+      }
+      warningBanner.appendChild(div);
+    }
+
+    const buildUrl = "Build";
+    const loaderUrl = buildUrl + "/WebGL.loader.js";
+    const config = {
+      arguments: [],
+      dataUrl: buildUrl + "/WebGL.data.unityweb",
+      frameworkUrl: buildUrl + "/WebGL.framework.js.unityweb",
+      codeUrl: buildUrl + "/WebGL.wasm.unityweb",
+      streamingAssetsUrl: "StreamingAssets",
+      fullscreenElementID: "unity-fullscreen-container",
+      companyName: "crusherhd1",
+      productName: "PROJECT ICY",
+      productVersion: "0.2.5",
+      showBanner: unityShowBanner
+    };
+
+    const script = document.createElement("script");
+    script.src = loaderUrl;
+    script.onload = () => {
+      createUnityInstance(canvas, config, (progress) => {
+        const pct = Math.round(progress * 100);
+        progressBarFull.style.width = pct + "%";
+        loadPct.textContent = pct + "%";
+        if (progress >= 1) {
+          loadingContainer.style.display = "none";
+        }
+      }).then((unityInstance) => {
+        fullscreenBtn.onclick = () => unityInstance.SetFullscreen(1);
+      }).catch((err) => {
+        loadPct.textContent = "Load failed: " + err;
+        unityShowBanner(String(err), "error");
+      });
+    };
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>
