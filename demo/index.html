@@ -13,208 +13,145 @@
     html, body {
       margin: 0;
       padding: 0;
-      width: 100%;
-      height: 100%;
-      min-height: 100dvh;
-      background: radial-gradient(circle at 50% 0%, #152242 0%, #090e1c 58%, #060912 100%);
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      background: #060912;
       color: #e8f4ff;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      overflow-x: hidden;
-    }
-    body {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
-      gap: 8px;
-    }
-    header {
-      width: min(1280px, 100%);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 8px 12px;
-      border-radius: 10px;
-      background: rgba(13, 19, 36, 0.92);
-      border: 1px solid rgba(56, 189, 248, 0.45);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      padding: 6px 10px;
-      border-radius: 7px;
-      border: 1px solid rgba(240, 213, 140, 0.55);
-      color: #f0d58c;
-      text-decoration: none;
-      font-size: 12px;
-      font-weight: 700;
-    }
-    h1 {
-      margin: 0;
-      font-size: 15px;
-      letter-spacing: 0.08em;
-      color: #5eead4;
-      text-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
-    }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-    }
-    button {
-      cursor: pointer;
-      padding: 7px 11px;
-      border-radius: 7px;
-      border: 1px solid #38bdf8;
-      background: rgba(56, 189, 248, 0.16);
-      color: #e8f6ff;
-      font: 700 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      transition: background 0.15s, color 0.15s, border-color 0.15s;
-    }
-    button.active {
-      background: #38bdf8;
-      color: #06101e;
-      border-color: #fff;
-    }
-    button.touch-on {
-      background: #4ade80;
-      color: #05160b;
-      border-color: #fff;
-    }
-    #unity-fullscreen-container {
-      position: relative;
-      width: min(1280px, 100%);
-      aspect-ratio: 16 / 9;
-      max-height: calc(100dvh - 110px);
-      background: #070b15;
-      border-radius: 12px;
       overflow: hidden;
-      border: 2px solid rgba(56, 189, 248, 0.65);
-      box-shadow: 0 14px 42px rgba(0, 0, 0, 0.65), 0 0 28px rgba(56, 189, 248, 0.18);
       touch-action: none;
     }
-    #unity-fullscreen-container.vertical-mode {
-      width: min(500px, 100%);
-      height: calc(100dvh - 112px);
-      aspect-ratio: 9 / 16;
-      border-color: #f0d58c;
+    #unity-fullscreen-container {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100dvh;
+      background: #060912;
+      touch-action: none;
+      overflow: hidden;
     }
     #unity-canvas {
       width: 100%;
       height: 100%;
       display: block;
-      background: #070b15;
+      background: #060912;
       touch-action: none;
       user-select: none;
       -webkit-user-select: none;
     }
+    .floating-bar {
+      position: fixed;
+      top: max(6px, env(safe-area-inset-top));
+      right: max(8px, env(safe-area-inset-right));
+      left: max(8px, env(safe-area-inset-left));
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+      gap: 6px;
+    }
+    .floating-bar > * { pointer-events: auto; }
+    .pill-group {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .back-link, button {
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(10, 15, 30, 0.72);
+      border: 1px solid rgba(56, 189, 248, 0.65);
+      color: #e8f6ff;
+      text-decoration: none;
+      font: 700 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      backdrop-filter: blur(6px);
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .back-link { border-color: rgba(240, 213, 140, 0.75); color: #f0d58c; }
+    button.active { background: #38bdf8; color: #06101e; border-color: #fff; }
+    button.touch-on { background: #4ade80; color: #05160b; border-color: #fff; }
     #unity-loading-container {
-      position: absolute;
+      position: fixed;
       inset: 0;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 14px;
-      background: #070b15;
-      z-index: 5;
+      background: radial-gradient(circle at 50% 35%, #152242 0%, #070b15 70%);
+      z-index: 30;
     }
     .load-title {
-      font-size: 18px;
+      font-size: 20px;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       color: #38bdf8;
+    }
+    .load-sub {
+      font-size: 11px;
+      color: #9bb4d4;
       text-align: center;
-      padding: 0 12px;
+      padding: 0 20px;
     }
     .bar-bg {
-      width: min(320px, 75%);
-      height: 13px;
+      width: min(300px, 76vw);
+      height: 12px;
       border-radius: 999px;
       background: #131c33;
-      border: 1px solid rgba(56, 189, 248, 0.5);
+      border: 1px solid rgba(56, 189, 248, 0.55);
       overflow: hidden;
     }
     #unity-progress-bar-full {
       width: 0%;
       height: 100%;
-      background: linear-gradient(90deg, #38bdf8, #34d399);
+      background: linear-gradient(90deg, #38bdf8, #4ade80);
       transition: width 0.15s ease;
     }
-    #unity-load-pct { font-size: 12px; color: #94a3b8; }
-    #unity-warning { width: min(1280px, 100%); font-size: 12px; }
-    .controls {
-      width: min(1280px, 100%);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
+    #unity-load-pct { font-size: 12px; color: #cbd5e1; }
+    #unity-warning {
+      position: fixed;
+      bottom: 8px;
+      left: 8px;
+      right: 8px;
+      z-index: 40;
       font-size: 11px;
-      color: #9bb4d4;
-      text-align: center;
-    }
-    .controls kbd {
-      padding: 2px 5px;
-      border-radius: 4px;
-      background: #131c33;
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: #e8f6ff;
-      font-weight: 700;
-    }
-    @media (max-width: 700px) {
-      header { padding: 6px 8px; }
-      h1 { font-size: 13px; }
-      .controls { display: none; }
+      pointer-events: none;
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="brand">
-      <a class="back-link" href="../">&larr; Teneris</a>
-      <h1>PROJECT ICY</h1>
-    </div>
-    <div class="actions">
-      <button id="vertical-btn" type="button">&updownarrow; Vertical</button>
-      <button id="touch-btn" type="button">Touch: Auto</button>
-      <button id="fullscreen-btn" type="button">Full</button>
-    </div>
-  </header>
-
   <div id="unity-fullscreen-container">
-    <canvas id="unity-canvas" width="1280" height="720" tabindex="-1"></canvas>
-    <div id="unity-loading-container">
-      <div class="load-title">LOADING PROJECT ICY...</div>
-      <div class="bar-bg"><div id="unity-progress-bar-full"></div></div>
-      <div id="unity-load-pct">0%</div>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+  </div>
+
+  <div class="floating-bar">
+    <a class="back-link" href="../">&larr;</a>
+    <div class="pill-group">
+      <button id="vertical-btn" type="button">CAM</button>
+      <button id="touch-btn" type="button">TOUCH</button>
+      <button id="fullscreen-btn" type="button">FULL</button>
     </div>
+  </div>
+
+  <div id="unity-loading-container">
+    <div class="load-title">PROJECT ICY</div>
+    <div class="bar-bg"><div id="unity-progress-bar-full"></div></div>
+    <div id="unity-load-pct">0%</div>
+    <div class="load-sub">Drag anywhere: Move &middot; Tap anywhere: Up Dash &middot; Auto-Jump</div>
   </div>
 
   <div id="unity-warning"></div>
-
-  <div class="controls">
-    <span><kbd>A</kbd>/<kbd>D</kbd> Move (or Drag Left Half)</span>
-    <span><kbd>Space</kbd>/<kbd>W</kbd> Jump &amp; Superman Double Jump</span>
-    <span><kbd>Shift</kbd> Dash</span>
-    <span><kbd>P</kbd> Pause</span>
-    <span><kbd>R</kbd> Retry</span>
-    <span>Egemen &ldquo;crusherhd1&rdquo; Unsal &amp; Altay Demir</span>
-  </div>
 
   <script>
     const isMobileLike = /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent) ||
       (window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
 
-    const container = document.querySelector("#unity-fullscreen-container");
     const canvas = document.querySelector("#unity-canvas");
     const loadingContainer = document.querySelector("#unity-loading-container");
     const progressBarFull = document.querySelector("#unity-progress-bar-full");
@@ -227,12 +164,11 @@
     let verticalMode = isMobileLike && window.innerHeight > window.innerWidth;
     let touchMode = isMobileLike;
 
-    function syncContainerMode() {
-      container.classList.toggle("vertical-mode", verticalMode);
+    function syncMode() {
       verticalBtn.classList.toggle("active", verticalMode);
-      verticalBtn.textContent = verticalMode ? "CAM: VERT" : "CAM: WIDE";
+      verticalBtn.textContent = verticalMode ? "VERT" : "WIDE";
       touchBtn.classList.toggle("touch-on", touchMode);
-      touchBtn.textContent = touchMode ? "Touch: ON" : "Touch: OFF";
+      touchBtn.textContent = touchMode ? "TOUCH ON" : "TOUCH OFF";
       if (unityInstanceRef) {
         try {
           unityInstanceRef.SendMessage("WebBridge", "SetVerticalFromWeb", verticalMode ? 1 : 0);
@@ -241,36 +177,27 @@
       }
     }
 
-    verticalBtn.onclick = () => {
-      verticalMode = !verticalMode;
-      syncContainerMode();
-    };
-    touchBtn.onclick = () => {
-      touchMode = !touchMode;
-      syncContainerMode();
-    };
-    syncContainerMode();
+    verticalBtn.onclick = () => { verticalMode = !verticalMode; syncMode(); };
+    touchBtn.onclick = () => { touchMode = !touchMode; syncMode(); };
+    syncMode();
 
-    // Prevent browser scrolling/zooming while dragging mobile controls
+    // Prevent browser scrolling/zooming/pull-to-refresh during one-finger drags
+    document.addEventListener("touchmove", (e) => {
+      if (e.target === canvas) e.preventDefault();
+    }, { passive: false });
     canvas.addEventListener("touchstart", (e) => e.preventDefault(), { passive: false });
-    canvas.addEventListener("touchmove", (e) => e.preventDefault(), { passive: false });
 
     function unityShowBanner(msg, type) {
       const warningBanner = document.querySelector("#unity-warning");
       const div = document.createElement("div");
       div.textContent = msg;
-      div.style.padding = "8px 12px";
+      div.style.padding = "7px 10px";
       div.style.borderRadius = "8px";
-      div.style.marginTop = "6px";
-      if (type === "error") {
-        div.style.background = "#7f1d1d";
-        div.style.color = "#fecaca";
-      } else {
-        div.style.background = "#78350f";
-        div.style.color = "#fde68a";
-        setTimeout(() => div.remove(), 5000);
-      }
+      div.style.marginTop = "4px";
+      div.style.background = type === "error" ? "#7f1d1d" : "#78350f";
+      div.style.color = type === "error" ? "#fecaca" : "#fde68a";
       warningBanner.appendChild(div);
+      if (type !== "error") setTimeout(() => div.remove(), 4500);
     }
 
     const buildUrl = "Build";
@@ -284,7 +211,7 @@
       fullscreenElementID: "unity-fullscreen-container",
       companyName: "crusherhd1",
       productName: "PROJECT ICY",
-      productVersion: "0.3.0-mobile",
+      productVersion: "0.3.1-onefinger",
       showBanner: unityShowBanner
     };
 
@@ -295,13 +222,10 @@
         const pct = Math.round(progress * 100);
         progressBarFull.style.width = pct + "%";
         loadPct.textContent = pct + "%";
-        if (progress >= 1) {
-          loadingContainer.style.display = "none";
-        }
+        if (progress >= 1) loadingContainer.style.display = "none";
       }).then((unityInstance) => {
         unityInstanceRef = unityInstance;
-        syncContainerMode();
-        // Send initial state a few times so TestTower receives WebBridge state once navigated from MainMenu
+        syncMode();
         let initPushes = 0;
         const initIv = setInterval(() => {
           if (unityInstanceRef) {
@@ -312,7 +236,14 @@
           }
           if (++initPushes >= 5) clearInterval(initIv);
         }, 2000);
-        fullscreenBtn.onclick = () => unityInstance.SetFullscreen(1);
+        fullscreenBtn.onclick = () => {
+          const el = document.documentElement;
+          if (!document.fullscreenElement) {
+            (el.requestFullscreen || el.webkitRequestFullscreen || (() => unityInstance.SetFullscreen(1))).call(el);
+          } else if (document.exitFullscreen) {
+            document.exitFullscreen();
+          }
+        };
       }).catch((err) => {
         loadPct.textContent = "Load failed: " + err;
         unityShowBanner(String(err), "error");
